@@ -1702,9 +1702,9 @@ typescript@^5.7.2:
   resolved "https://registry.yarnpkg.com/typescript/-/typescript-5.9.3.tgz#5b4f59e15310ab17a216f5d6cf53ee476ede670f"
   integrity sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==
 
-"uniffi-bindgen-react-native@git+https://github.com/jhugman/uniffi-bindgen-react-native#5c01f3f7025d069aac1dd1fd51ca72bb76fdb243":
-  version "0.29.3-1"
-  resolved "git+https://github.com/jhugman/uniffi-bindgen-react-native#5c01f3f7025d069aac1dd1fd51ca72bb76fdb243"
+"uniffi-bindgen-react-native@git+https://github.com/jhugman/uniffi-bindgen-react-native#0.31.0-6":
+  version "0.31.0-6"
+  resolved "git+https://github.com/jhugman/uniffi-bindgen-react-native#3dd1cd1353750dc3bfbbf4bb4d4ccde26b0fbd2e"
 
 update-browserslist-db@^1.1.4:
   version "1.1.4"

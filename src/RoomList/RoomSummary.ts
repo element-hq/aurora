@@ -8,11 +8,13 @@
  */
 
 import type {
-    EventTimelineItem,
+    LatestEventValue,
     RoomInfo,
     RoomInterface,
+    TimelineItemContent as TimelineItemContentType,
 } from "../generated/matrix_sdk_ffi.ts";
 import {
+    LatestEventValue as LatestEventValueEnum,
     Membership,
     MsgLikeKind,
     RoomNotificationMode,
@@ -91,10 +93,28 @@ export interface RoomSummary {
 /**
  * Build a RoomSummary from room info and latest event.
  */
+/**
+ * Extract the message content from a {@link LatestEventValue}, if it carries
+ * one. The `Remote` and `Local` variants carry a `TimelineItemContent`; `None`
+ * and `RemoteInvite` do not.
+ */
+function latestEventContent(
+    latestEvent?: LatestEventValue,
+): TimelineItemContentType | undefined {
+    if (!latestEvent) return undefined;
+    if (
+        LatestEventValueEnum.Remote.instanceOf(latestEvent) ||
+        LatestEventValueEnum.Local.instanceOf(latestEvent)
+    ) {
+        return latestEvent.inner.content;
+    }
+    return undefined;
+}
+
 export function buildRoomSummary(
     room: RoomInterface,
     roomInfo: RoomInfo,
-    latestEvent?: EventTimelineItem,
+    latestEvent?: LatestEventValue,
 ): RoomSummary {
     // numUnreadNotifications = messages that will notify based on user's notification settings
     // numUnreadMentions = messages with mentions/highlights for the user
@@ -120,11 +140,12 @@ export function buildRoomSummary(
     const displayName = roomInfo.displayName?.trim() || roomInfo.id;
     const avatarUrl = roomInfo.avatarUrl;
 
+    const content = latestEventContent(latestEvent);
     const messagePreview =
-        latestEvent &&
-        TimelineItemContent.MsgLike.instanceOf(latestEvent.content) &&
-        MsgLikeKind.Message.instanceOf(latestEvent.content.inner.content.kind)
-            ? latestEvent.content.inner.content.kind.inner.content.body
+        content &&
+        TimelineItemContent.MsgLike.instanceOf(content) &&
+        MsgLikeKind.Message.instanceOf(content.inner.content.kind)
+            ? content.inner.content.kind.inner.content.body
             : undefined;
 
     return {
