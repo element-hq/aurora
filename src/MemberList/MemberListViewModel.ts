@@ -33,10 +33,10 @@ export class MemberListViewModel
         super(props, {
             members: [],
             memberCount: 0,
-            shouldShowInvite: false,
+            shouldShowInvite: true,
             shouldShowSearch: true,
             isLoading: false,
-            canInvite: false,
+            canInvite: true,
         });
 
         const language = "en";
@@ -224,4 +224,11 @@ export class MemberListViewModel
     public search(query: string): void {
         this.run(query);
     }
+
+    invite = async (): Promise<void> => {
+        const userId = window.prompt("Invite (e.g. @bob:example.org)")?.trim();
+        if (!userId) return;
+        await this.props.room.inviteUserById(userId);
+        void this.run();
+    };
 }

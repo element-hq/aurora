@@ -8,6 +8,7 @@
  */
 
 import { BaseViewModel } from "@element-hq/web-shared-components";
+import { Membership, type RoomInfo } from "../index.web";
 import { MemberListViewModel } from "../MemberList/MemberListViewModel";
 import { TimelineViewModel } from "../Timeline/TimelineViewModel";
 import { buildRoomSummary, type RoomSummary } from "../RoomList/RoomSummary";
@@ -26,6 +27,7 @@ export class RoomViewModel extends BaseViewModel<RoomViewSnapshot, Props> {
             memberListViewModel,
             roomHeaderViewModel: undefined, // Will be set asynchronously
             roomId,
+            invited: false,
         });
 
         this.disposables.track(timelineViewModel);
@@ -48,8 +50,12 @@ export class RoomViewModel extends BaseViewModel<RoomViewSnapshot, Props> {
             latestEvent,
         );
 
-        this.snapshot.merge({ roomHeaderViewModel });
+        this.snapshot.merge({ roomHeaderViewModel, ...invited(roomInfo) });
     }
+
+    join = async (): Promise<void> => {
+        await this.props.room.join();
+    };
 
     private subscribeToRoomInfoUpdates(): void {
         // Subscribe to room info updates to keep header reactive
@@ -63,7 +69,10 @@ export class RoomViewModel extends BaseViewModel<RoomViewSnapshot, Props> {
                         roomInfo,
                         latestEvent,
                     );
-                    this.snapshot.merge({ roomHeaderViewModel });
+                    this.snapshot.merge({
+                        roomHeaderViewModel,
+                        ...invited(roomInfo),
+                    });
                 },
             });
 
@@ -71,4 +80,8 @@ export class RoomViewModel extends BaseViewModel<RoomViewSnapshot, Props> {
             roomInfoObservationToken.cancel();
         });
     }
+}
+
+function invited(roomInfo: RoomInfo): { invited: boolean } {
+    return { invited: roomInfo.membership === Membership.Invited };
 }

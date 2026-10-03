@@ -17,6 +17,7 @@ export interface RoomViewSnapshot {
     memberListViewModel: MemberListViewModel;
     roomHeaderViewModel?: RoomSummary;
     roomId: string;
+    invited: boolean;
 }
 
 export interface Props {

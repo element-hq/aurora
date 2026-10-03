@@ -10,12 +10,13 @@ import {
     type RoomListHeaderViewModel as RoomListHeaderViewModelInterface,
     type RoomListHeaderViewSnapshot,
 } from "@element-hq/web-shared-components";
+import type { ClientViewModel } from "../ClientViewModel";
 
 export class RoomListHeaderViewModel
     extends BaseViewModel<RoomListHeaderViewSnapshot, null>
     implements RoomListHeaderViewModelInterface
 {
-    constructor() {
+    constructor(private readonly clientViewModel: ClientViewModel) {
         super(null, {
             title: "Chats",
             displayComposeMenu: true,
@@ -29,13 +30,14 @@ export class RoomListHeaderViewModel
         });
     }
 
-    createChatRoom(): void {
-        // TODO: Implement create chat room logic here
-    }
+    // Arrow functions: the shared header view calls these detached.
+    createChatRoom = (): void => {
+        void this.clientViewModel.createPhotonRoom();
+    };
 
-    createRoom(): void {
-        // TODO: Implement create room logic here
-    }
+    createRoom = (): void => {
+        void this.clientViewModel.createPhotonRoom();
+    };
 
     createVideoRoom(): void {
         // TODO: Implement create video room logic here

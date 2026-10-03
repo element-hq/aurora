@@ -56,9 +56,7 @@ const InviteButton: React.FC<Props> = ({ vm }) => {
                 <Button
                     className="mx_MemberListHeaderView_invite_small"
                     kind="primary"
-                    onClick={(e) => {
-                        // onInviteButtonClick would be on the vm if implemented
-                    }}
+                    onClick={() => void vm.invite()}
                     size="sm"
                     iconOnly={true}
                     Icon={InviteIcon}
@@ -79,9 +77,7 @@ const InviteButton: React.FC<Props> = ({ vm }) => {
                 Icon={UserAddIcon}
                 className="mx_MemberListHeaderView_invite_large"
                 disabled={!canInvite}
-                onClick={(e) => {
-                    // onInviteButtonClick would be on the vm if implemented
-                }}
+                onClick={() => void vm.invite()}
                 type="button"
             >
                 Invite

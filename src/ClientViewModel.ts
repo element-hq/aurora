@@ -507,6 +507,27 @@ export class ClientViewModel
         }
     }
 
+    /** Create a photon room, invite whoever is listed, and open it. */
+    public async createPhotonRoom(): Promise<void> {
+        if (!this.client) return;
+        const name = window.prompt("Photon room name");
+        if (name === null) return;
+        const invitees =
+            window.prompt("Invite (comma-separated, optional)") ?? "";
+        try {
+            const roomId = await this.client.photonCreateRoom(
+                name || undefined,
+            );
+            const room = this.client.getRoom(roomId);
+            for (const userId of invitees.split(",").map((u) => u.trim())) {
+                if (userId) await room?.inviteUserById(userId);
+            }
+            this.openRoom(roomId);
+        } catch (e) {
+            printRustError("creating photon room failed", e);
+        }
+    }
+
     private async sync(): Promise<void> {
         this.registerServiceWorker();
 
@@ -545,6 +566,11 @@ export class ClientViewModel
                     "Failed to set client delegate - no handle returned",
                 );
             }
+
+            // Photon rooms live only on clients: start listening for their
+            // to-device traffic before the first sync delivers any.
+            this.client.photonEnable(true);
+            console.log("photon enabled");
 
             const syncServiceBuilder = this.client.syncService();
             this.syncService = await syncServiceBuilder
