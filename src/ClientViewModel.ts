@@ -320,10 +320,11 @@ export class ClientViewModel
 
             // Validate that we're using native sliding sync (we don't support proxy)
             validateNativeSlidingSync(this.client);
+            // Login bootstraps cross-signing for a new user
+            // (autoEnableCrossSigning). The encryption flow then offers
+            // recovery on that first device, and on any later device confirms
+            // its identity with the recovery key, so photon can trust it.
             await this.startEncryptionSetup();
-            // Photon sets up cross-signing itself (photonEnable), so skip the
-            // interactive identity/recovery flow.
-            await this.continueAfterEncryptionSetup();
         } catch (e) {
             const errorMessage =
                 credentials.type === "password"

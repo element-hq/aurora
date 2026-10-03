@@ -7,9 +7,10 @@
 
 import { BaseViewModel } from "@element-hq/web-shared-components";
 import type { FlowStepViewModel } from "../utils/FlowStepViewModel";
-import type {
-    ClientInterface,
-    EncryptionInterface,
+import {
+    type ClientInterface,
+    type EncryptionInterface,
+    RecoveryState,
 } from "../index.web";
 import { ConfirmIdentityStepViewModel, IdentityConfirmationAction } from "./steps/ConfirmIdentity/ConfirmIdentityStepViewModel";
 import { RecoveryKeyEntryStepViewModel } from "./steps/RecoveryKeyEntry/RecoveryKeyEntryStepViewModel";
@@ -131,6 +132,23 @@ export class EncryptionFlowViewModel
         this.snapshot.merge({ isActive: true, isLoading: true });
 
         try {
+            // Already verified (login bootstrapped our cross-signing): only
+            // offer to set up recovery, so later devices can verify with it.
+            // (`verificationState()` lags right after the bootstrap.)
+            await this.encryption.waitForE2eeInitializationTasks();
+            const own = await this.encryption
+                .userIdentity(this.props.client.userId(), false)
+                .catch(() => undefined);
+            if (own?.isVerified()) {
+                const result =
+                    this.encryption.recoveryState() !== RecoveryState.Enabled
+                        ? await this.runSetupRecoveryFlow()
+                        : ({ type: "success" } as const);
+                this.cleanup();
+                this.props.onComplete?.();
+                return result;
+            }
+
             // Check initial state to determine available options
             const [backupExistsOnServer, hasDevicesToVerifyAgainst] = await Promise.all([
                 this.checkBackupExistsOnServer(),

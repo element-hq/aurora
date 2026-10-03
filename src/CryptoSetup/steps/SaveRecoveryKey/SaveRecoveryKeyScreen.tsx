@@ -51,7 +51,7 @@ export const SaveRecoveryKeyScreen: React.FC<
                     overflowWrap: "break-word",
                 }}
             >
-                {recoveryKey}
+                <span data-testid="recovery-key">{recoveryKey}</span>
             </div>
 
             <div
