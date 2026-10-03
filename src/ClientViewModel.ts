@@ -321,6 +321,9 @@ export class ClientViewModel
             // Validate that we're using native sliding sync (we don't support proxy)
             validateNativeSlidingSync(this.client);
             await this.startEncryptionSetup();
+            // Photon sets up cross-signing itself (photonEnable), so skip the
+            // interactive identity/recovery flow.
+            await this.continueAfterEncryptionSetup();
         } catch (e) {
             const errorMessage =
                 credentials.type === "password"
@@ -569,7 +572,9 @@ export class ClientViewModel
 
             // Photon rooms live only on clients: start listening for their
             // to-device traffic before the first sync delivers any.
-            this.client.photonEnable(true);
+            await this.client
+                .photonEnable(true)
+                .catch((e) => printRustError("photon: cross-signing setup failed", e));
             console.log("photon enabled");
 
             const syncServiceBuilder = this.client.syncService();

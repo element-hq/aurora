@@ -185,14 +185,6 @@ export function getElementCallRequiredPermissions(ownUserId: string, ownDeviceId
     }
     }
 
-/**
- * Sets up logs and the tokio runtime for the current application.
- *
- * If `use_lightweight_tokio_runtime` is set to true, this will set up a
- * lightweight tokio runtime, for processes that have memory limitations (like
- * the NSE process on iOS). Otherwise, this can remain false, in which case a
- * multithreaded tokio runtime will be set up.
- */
 export function initPlatform(config: TracingConfiguration, useLightweightTokioRuntime: boolean): void /*throws*/ {uniffiCaller.rustCallWithError(
             /*liftError:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError),
             /*caller:*/ (callStatus) => { nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_func_init_platform(
@@ -58438,8 +58430,12 @@ export interface ClientLike {
 /**
  * Start handling photon traffic. Call once after login and before
  * syncing, so invites and events arriving over to-device are seen.
+ *
+ * With `require_cross_signed_devices`, also sets up cross-signing if the
+ * account has none yet (which needs no interactive auth for a first
+ * upload), since photon then only talks to cross-signed devices.
  */
-    photonEnable(requireCrossSignedDevices: boolean): void;
+    photonEnable(requireCrossSignedDevices: boolean, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
  * Register a handler for notifications generated from sync responses.
  *
@@ -60785,15 +60781,28 @@ private constructor(pointer: UniffiHandle) {
 /**
  * Start handling photon traffic. Call once after login and before
  * syncing, so invites and events arriving over to-device are seen.
+ *
+ * With `require_cross_signed_devices`, also sets up cross-signing if the
+ * account has none yet (which needs no interactive auth for a first
+ * upload), since photon then only talks to cross-signed devices.
  */
-    photonEnable(requireCrossSignedDevices: boolean): void {uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => { nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_enable(
-                uniffiTypeClientObjectFactory.clonePointer(this),
-        FfiConverterBool.lower(requireCrossSignedDevices, nativeModule().rustbuffer_alloc),
-                callStatus);
+    async photonEnable(requireCrossSignedDevices: boolean, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_enable(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterBool.lower(requireCrossSignedDevices, nativeModule().rustbuffer_alloc)
+                );
             },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-    );
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
     }
     
 /**
@@ -64049,7 +64058,7 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_func_get_element_call_required_permissions() !== 40493) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_func_get_element_call_required_permissions");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_func_init_platform() !== 14462) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_func_init_platform() !== 34834) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_func_init_platform");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_func_is_room_alias_format_valid() !== 32456) {
@@ -64322,7 +64331,7 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room() !== 33884) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable() !== 8386) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable() !== 51723) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_register_notification_handler() !== 39155) {
