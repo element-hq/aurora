@@ -10,8 +10,9 @@
 import { BaseViewModel } from "@element-hq/web-shared-components";
 import { Membership, type RoomInfo } from "../index.web";
 import { MemberListViewModel } from "../MemberList/MemberListViewModel";
-import { TimelineViewModel } from "../Timeline/TimelineViewModel";
 import { buildRoomSummary, type RoomSummary } from "../RoomList/RoomSummary";
+import { TimelineViewModel } from "../Timeline/TimelineViewModel";
+import { printRustError } from "../utils/printRustError";
 import type { Props, RoomViewSnapshot } from "./room-view.types";
 
 export class RoomViewModel extends BaseViewModel<RoomViewSnapshot, Props> {
@@ -27,7 +28,7 @@ export class RoomViewModel extends BaseViewModel<RoomViewSnapshot, Props> {
             memberListViewModel,
             roomHeaderViewModel: undefined, // Will be set asynchronously
             roomId,
-            invited: false,
+            invited: props.room.membership() === Membership.Invited,
         });
 
         this.disposables.track(timelineViewModel);
@@ -54,7 +55,9 @@ export class RoomViewModel extends BaseViewModel<RoomViewSnapshot, Props> {
     }
 
     join = async (): Promise<void> => {
-        await this.props.room.join();
+        await this.props.room
+            .join()
+            .catch((e) => printRustError("joining failed", e));
     };
 
     private subscribeToRoomInfoUpdates(): void {

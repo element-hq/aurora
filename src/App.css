@@ -262,3 +262,16 @@ body {
     font-size: 16px;
     margin: 4px;
 }
+
+/* Photon: typing and read receipts above the composer. */
+.mx_Composer {
+    flex-wrap: wrap;
+}
+
+.mx_TimelineStatus {
+    flex-basis: 100%;
+    min-height: 1.5em;
+    padding: 0 var(--cpd-space-4x);
+    font: var(--cpd-font-body-sm-regular);
+    color: var(--cpd-color-text-secondary);
+}

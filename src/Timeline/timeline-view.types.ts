@@ -19,9 +19,14 @@ export interface TimelineViewSnapshot {
     showTopSpinner: boolean;
     firstItemIndex: number;
     roomId: string;
+    /** Users typing now, excluding us. */
+    typing: string[];
+    /** Users whose read receipt is on the latest event, excluding us. */
+    readBy: string[];
 }
 
 export interface TimelineViewActions {
     sendMessage(msg: string): Promise<void>;
     backPaginate(): Promise<void>;
+    typing(isTyping: boolean): Promise<void>;
 }

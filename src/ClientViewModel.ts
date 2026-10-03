@@ -598,6 +598,14 @@ export class ClientViewModel
             });
             await this.syncService.start();
             console.log("syncing...");
+            // Photon anti-entropy: tell room members our heads now and every
+            // minute, so anyone behind (or a new device) catches up.
+            const resync = () =>
+                this.client
+                    ?.photonResync()
+                    .catch((e) => printRustError("photon resync failed", e));
+            void resync();
+            setInterval(resync, 60_000);
         } catch (e) {
             printRustError("syncing failed", e);
             this.snapshot.merge({ clientState: ClientState.Unknown });

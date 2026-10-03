@@ -325,6 +325,7 @@ export const uniffi_matrix_sdk_ffi_fn_method_checkcodesender_send: (a: bigint, b
 export const uniffi_matrix_sdk_ffi_fn_method_client_delete_pusher: (a: bigint, b: number) => bigint;
 export const uniffi_matrix_sdk_ffi_fn_method_client_ignored_users: (a: bigint) => bigint;
 export const uniffi_matrix_sdk_ffi_fn_method_client_photon_enable: (a: bigint, b: number) => bigint;
+export const uniffi_matrix_sdk_ffi_fn_method_client_photon_resync: (a: bigint) => bigint;
 export const uniffi_matrix_sdk_ffi_fn_method_client_remove_avatar: (a: bigint) => bigint;
 export const uniffi_matrix_sdk_ffi_fn_method_client_space_service: (a: bigint) => bigint;
 export const uniffi_matrix_sdk_ffi_fn_method_client_unignore_user: (a: bigint, b: number) => bigint;
@@ -554,6 +555,7 @@ export const uniffi_matrix_sdk_ffi_checksum_method_checkcodesender_send: () => n
 export const uniffi_matrix_sdk_ffi_checksum_method_client_delete_pusher: () => number;
 export const uniffi_matrix_sdk_ffi_checksum_method_client_ignored_users: () => number;
 export const uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable: () => number;
+export const uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync: () => number;
 export const uniffi_matrix_sdk_ffi_checksum_method_client_remove_avatar: () => number;
 export const uniffi_matrix_sdk_ffi_checksum_method_client_space_service: () => number;
 export const uniffi_matrix_sdk_ffi_checksum_method_client_unignore_user: () => number;
@@ -1636,6 +1638,7 @@ export const ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_optimize_stores: 
 export const ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_pause: () => number;
 export const ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room: () => number;
 export const ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable: () => number;
+export const ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync: () => number;
 export const ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_register_notification_handler: () => number;
 export const ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_remove_avatar: () => number;
 export const ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_request_openid_token: () => number;
@@ -2426,6 +2429,7 @@ export const ubrn_uniffi_matrix_sdk_ffi_fn_method_client_optimize_stores: (a: bi
 export const ubrn_uniffi_matrix_sdk_ffi_fn_method_client_pause: (a: bigint) => bigint;
 export const ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_create_room: (a: bigint, b: number, c: number) => bigint;
 export const ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_enable: (a: bigint, b: number) => bigint;
+export const ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_resync: (a: bigint) => bigint;
 export const ubrn_uniffi_matrix_sdk_ffi_fn_method_client_register_notification_handler: (a: bigint, b: bigint) => bigint;
 export const ubrn_uniffi_matrix_sdk_ffi_fn_method_client_remove_avatar: (a: bigint) => bigint;
 export const ubrn_uniffi_matrix_sdk_ffi_fn_method_client_request_openid_token: (a: bigint) => bigint;

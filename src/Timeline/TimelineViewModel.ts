@@ -12,6 +12,7 @@ import {
     EventOrTransactionId,
     type EventTimelineItem,
     MessageType,
+    ReceiptType,
     type TaskHandleInterface,
     type TimelineDiff,
     TimelineDiff_Tags,
@@ -139,6 +140,7 @@ export class TimelineViewModel
     private timelinePromise: Promise<TimelineInterface>;
     private timelineListener?: TaskHandleInterface;
     private paginationListener?: TaskHandleInterface;
+    private typingListener?: { cancel(): void };
 
     public constructor(props: Props) {
         super(props, {
@@ -146,6 +148,8 @@ export class TimelineViewModel
             showTopSpinner: true,
             firstItemIndex: INITIAL_FIRST_TIME_INDEX,
             roomId: props.room.id(),
+            typing: [],
+            readBy: [],
         });
         this.timelinePromise = this.props.room.timeline();
         this.run();
@@ -217,6 +221,12 @@ export class TimelineViewModel
         } catch (e) {
             printRustError("Failed to send message", e);
         }
+    };
+
+    public typing = async (isTyping: boolean): Promise<void> => {
+        await this.props.room
+            .typingNotice(isTyping)
+            .catch((e) => printRustError("Failed to send typing notice", e));
     };
 
     public backPaginate = async (): Promise<void> => {
@@ -343,10 +353,19 @@ export class TimelineViewModel
             this.firstItemId = findFirstEventItemId(newItems);
         }
 
+        const last = [...newItems].reverse().find(isRealEvent);
+        const me = this.props.room.ownUserId();
         this.snapshot.merge({
             items: newItems,
             firstItemIndex,
+            readBy: last
+                ? [...last.item.readReceipts.keys()].filter((u) => u !== me)
+                : [],
         });
+        // The room is open, so whatever arrived has been seen.
+        this.timelinePromise
+            .then((timeline) => timeline.markAsRead(ReceiptType.Read))
+            .catch((e) => printRustError("Failed to mark as read", e));
     };
 
     private run = (): void => {
@@ -359,6 +378,9 @@ export class TimelineViewModel
                 await timeline.subscribeToBackPaginationStatus({
                     onUpdate: this.onPaginationStatusUpdate,
                 });
+            this.typingListener = this.props.room.subscribeToTypingNotifications(
+                { call: (typing) => this.snapshot.merge({ typing }) },
+            );
             this.running = true;
         })();
 
@@ -366,6 +388,7 @@ export class TimelineViewModel
         this.disposables.track(() => {
             this.timelineListener?.cancel();
             this.paginationListener?.cancel();
+            this.typingListener?.cancel();
             this.running = false;
         });
     };
