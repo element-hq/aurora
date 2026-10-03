@@ -1145,6 +1145,11 @@
   dependencies:
     htmlparser2 "^8.0.0"
 
+"@ubjs/core@0.31.0-6":
+  version "0.31.0-6"
+  resolved "https://registry.yarnpkg.com/@ubjs/core/-/core-0.31.0-6.tgz#bfe1e11bd88e9cea648d07f34ab9242504471181"
+  integrity sha512-pscv6Zj8mVmd5+ikb1Zr6XZ0yqYwKGeIV8HU8rf9sTvs7GW34OARAp03xFJ7rE9XE4R6LgwQhzYW9knAuz5yxA==
+
 "@vector-im/compound-design-tokens@^6.0.0":
   version "6.0.0"
   resolved "https://registry.yarnpkg.com/@vector-im/compound-design-tokens/-/compound-design-tokens-6.0.0.tgz#a07975ee46307fc31c2ec64a216b6be2b3b27fb3"
