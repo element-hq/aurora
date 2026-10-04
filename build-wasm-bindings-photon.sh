@@ -51,7 +51,8 @@ echo "==> Step 6: Fix index.web.ts wasm import (append ?url)..."
 echo "==> Step 7: Optimise wasm (optional; skipped if wasm-opt missing)..."
 WASM_FILE="src/generated/wasm-bindgen/index_bg.wasm"
 if command -v wasm-opt >/dev/null 2>&1 && [ -f "$WASM_FILE" ]; then
-    wasm-opt -Oz "$WASM_FILE" -o "${WASM_FILE}.tmp" && mv "${WASM_FILE}.tmp" "$WASM_FILE"
+    # WASM_NAMES=1 keeps function names, for readable CPU profiles.
+    wasm-opt -Oz ${WASM_NAMES:+-g} "$WASM_FILE" -o "${WASM_FILE}.tmp" && mv "${WASM_FILE}.tmp" "$WASM_FILE"
 else
     echo "    (skipping wasm-opt)"
 fi
