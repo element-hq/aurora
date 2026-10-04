@@ -461,6 +461,9 @@ function approxSize(value: unknown): number {
     if (value instanceof ArrayBuffer) return value.byteLength;
     if (ArrayBuffer.isView(value)) return value.byteLength;
     if (typeof value === "string") return value.length;
+    // Encrypted store values are byte arrays as plain number arrays, millions
+    // long; walking them entry by entry takes minutes.
+    if (Array.isArray(value) && typeof value[0] === "number") return value.length;
     if (typeof value === "object") {
         let n = 0;
         for (const [k, v] of Object.entries(value)) n += k.length + approxSize(v);
