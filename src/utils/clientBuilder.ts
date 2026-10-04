@@ -93,6 +93,8 @@ function generatePassphrase(): string {
 export async function createAuthenticationClient(
     serverNameOrUrl: string,
     sessionDelegate: ClientSessionDelegate,
+    /** Use `serverNameOrUrl` as the homeserver URL, skipping discovery. */
+    exactUrl = false,
 ): Promise<{ client: ClientInterface; passphrase: string; storeId: string }> {
     // Generate passphrase for this authentication session
     const passphrase = generatePassphrase();
@@ -107,15 +109,18 @@ export async function createAuthenticationClient(
     console.log("[createAuthenticationClient] Creating new auth client");
 
     // Create client with unique store and encryption enabled
-    const client = await createBaseClientBuilder({
+    const builder = createBaseClientBuilder({
         sessionDelegate,
         setupEncryption: true,
         slidingSync: "discover",
         passphrase,
         storeName,
-    })
-        .serverNameOrHomeserverUrl(serverNameOrUrl)
-        .build();
+    });
+    const client = await (
+        exactUrl
+            ? builder.homeserverUrl(serverNameOrUrl)
+            : builder.serverNameOrHomeserverUrl(serverNameOrUrl)
+    ).build();
 
     return { client, passphrase, storeId };
 }
