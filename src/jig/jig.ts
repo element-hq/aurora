@@ -22,6 +22,7 @@
  *   window.jig.snapshot(user, roomId?)     membership/PL/name/UTD observation
  *   window.jig.snapshotAll(roomId?)        the same for every ready user
  *   window.jig.storeStats(user)            IndexedDB bytes
+ *   window.jig.exportRoom(user, roomId)    photon DAG + state JSON (debugging)
  */
 
 import {
@@ -405,6 +406,10 @@ class JigUser {
     }
 
     /** Raw IndexedDB scan: values are encrypted blobs, but their sizes are real. */
+    exportRoom(roomId: string): Promise<string> {
+        return this.client.photonExportRoom(roomId);
+    }
+
     async storeStats(): Promise<{
         storeName: string | undefined;
         idbTotalBytes: number;
@@ -539,6 +544,7 @@ declare global {
             snapshot: (user: string, roomId?: string) => Promise<Snapshot>;
             snapshotAll: (roomId?: string) => Promise<Record<string, Snapshot>>;
             storeStats: (user: string) => Promise<unknown>;
+            exportRoom: (user: string, roomId: string) => Promise<string>;
         };
     }
 }
@@ -571,6 +577,8 @@ window.jig = {
         return out;
     },
     storeStats: (user: string) => getUser(user).storeStats(),
+    exportRoom: (user: string, roomId: string) =>
+        getUser(user).exportRoom(roomId),
 };
 
 renderStatus();
