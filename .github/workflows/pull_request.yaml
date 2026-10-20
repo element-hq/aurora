@@ -1,7 +1,8 @@
 name: Aurora Deploy
 on:
-  push:
-    branches: ["main"]
+  # No push trigger: production deploys of the shared netlify site
+  # (aurora-tachyon) come from the dmls-tachyon branch only. PRs still
+  # get preview deploys (pr<N> alias).
   pull_request:
   workflow_dispatch: {}
 concurrency:
