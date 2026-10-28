@@ -58448,6 +58448,11 @@ export interface ClientLike {
  */
     photonResync(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
+ * Fermion: above interval 0, the arbiter also rules as soon as this
+ * many commits have been accepted since its last ruling; 0 for never.
+ */
+    photonSetEpochIntervalCommits(commits: bigint): void;
+/**
  * Fermion: how often the arbiter of the rooms this client creates rules,
  * in ms. 0 (the default) asks it before every commit; above 0 commits
  * go out first and forks are resolved on its rulings.
@@ -60881,6 +60886,20 @@ private constructor(pointer: UniffiHandle) {
             /*asyncOpts:*/ asyncOpts_,
             /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
         );
+    }
+    
+/**
+ * Fermion: above interval 0, the arbiter also rules as soon as this
+ * many commits have been accepted since its last ruling; 0 for never.
+ */
+    photonSetEpochIntervalCommits(commits: bigint): void {uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => { nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_commits(
+                uniffiTypeClientObjectFactory.clonePointer(this),
+        FfiConverterUInt64.lower(commits, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
     }
     
 /**
@@ -64432,6 +64451,9 @@ function uniffiEnsureInitialized() {
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync() !== 63262) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_commits() !== 29590) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_commits");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms() !== 52297) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms");

@@ -485,6 +485,8 @@ export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync(): number;
 
+export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_commits(): number;
+
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms(): number;
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_register_notification_handler(): number;
@@ -2070,6 +2072,8 @@ export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_enable(ptr: b
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_export_room(ptr: bigint, room_id: Uint8Array): bigint;
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_resync(ptr: bigint): bigint;
+
+export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_commits(ptr: bigint, commits: bigint, f_status_: RustCallStatus): void;
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_ms(ptr: bigint, ms: bigint, f_status_: RustCallStatus): void;
 
@@ -4244,6 +4248,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_fn_method_client_enable_send_queue_upload_progress: (a: bigint, b: number, c: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_get_invite_avatars_display_policy: (a: bigint) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_notification_client_with_timeouts: (a: bigint, b: number, c: number) => bigint;
+    readonly uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_commits: (a: bigint, b: bigint, c: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_set_invite_avatars_display_policy: (a: bigint, b: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_subscribe_to_media_preview_config: (a: bigint, b: bigint) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_encryption_has_devices_to_verify_against: (a: bigint) => bigint;
@@ -4398,6 +4403,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_enable_send_queue_upload_progress: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_get_invite_avatars_display_policy: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_notification_client_with_timeouts: () => number;
+    readonly uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_commits: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_set_invite_avatars_display_policy: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_subscribe_to_media_preview_config: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_enablerecoveryprogresslistener_on_update: () => number;
@@ -4755,6 +4761,7 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_room: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync: () => number;
+    readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_commits: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_register_notification_handler: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_remove_avatar: () => number;
@@ -5548,6 +5555,7 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_enable: (a: bigint, b: number) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_export_room: (a: bigint, b: number, c: number) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_resync: (a: bigint) => bigint;
+    readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_commits: (a: bigint, b: bigint, c: number) => void;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_ms: (a: bigint, b: bigint, c: number) => void;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_register_notification_handler: (a: bigint, b: bigint) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_remove_avatar: (a: bigint) => bigint;

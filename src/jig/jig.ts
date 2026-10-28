@@ -73,6 +73,7 @@ const PASSWORD = params.get("password") ?? "secret";
 const RESYNC_MS = Number(params.get("resync") ?? 60) * 1000;
 // Fermion: the arbiter's ruling interval for rooms this jig creates (ms).
 const EPOCH_INTERVAL_MS = Number(params.get("epochInterval") ?? 0);
+const EPOCH_INTERVAL_COMMITS = Number(params.get("epochIntervalCommits") ?? 0);
 
 const statusEl = document.getElementById("status")!;
 
@@ -171,6 +172,9 @@ class JigUser {
         await this.client.photonEnable(true);
         if (EPOCH_INTERVAL_MS > 0) {
             this.client.photonSetEpochIntervalMs(BigInt(EPOCH_INTERVAL_MS));
+            this.client.photonSetEpochIntervalCommits(
+                BigInt(EPOCH_INTERVAL_COMMITS),
+            );
         }
 
         this.syncService = await this.client

@@ -1847,6 +1847,14 @@ export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync(
 /**
  * @returns {number}
  */
+export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_commits() {
+    const ret = wasm.ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_commits();
+    return ret;
+}
+
+/**
+ * @returns {number}
+ */
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms() {
     const ret = wasm.ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms();
     return ret;
@@ -8875,6 +8883,16 @@ export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_export_room(p
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_resync(ptr) {
     const ret = wasm.ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_resync(ptr);
     return BigInt.asUintN(64, ret);
+}
+
+/**
+ * @param {bigint} ptr
+ * @param {bigint} commits
+ * @param {RustCallStatus} f_status_
+ */
+export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_commits(ptr, commits, f_status_) {
+    _assertClass(f_status_, RustCallStatus);
+    wasm.ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_commits(ptr, commits, f_status_.__wbg_ptr);
 }
 
 /**
