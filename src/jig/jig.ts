@@ -93,6 +93,7 @@ type Cmd =
     | { kind: "ban"; roomId: string; target: string }
     | { kind: "unban"; roomId: string; target: string }
     | { kind: "setName"; roomId: string; name: string }
+    | { kind: "rotate"; roomId: string }
     | { kind: "setPower"; roomId: string; target: string; level: number }
     | { kind: "sendMessage"; roomId: string; text: string };
 
@@ -313,6 +314,9 @@ class JigUser {
                     return { ok: true };
                 case "setName":
                     await this.room(cmd.roomId).setName(cmd.name);
+                    return { ok: true };
+                case "rotate":
+                    await this.client.photonRotateLeaf(cmd.roomId);
                     return { ok: true };
                 case "setPower":
                     await this.room(cmd.roomId).updatePowerLevelsForUsers([
