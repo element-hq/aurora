@@ -485,6 +485,8 @@ export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync(): number;
 
+export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms(): number;
+
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_register_notification_handler(): number;
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_remove_avatar(): number;
@@ -2068,6 +2070,8 @@ export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_enable(ptr: b
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_export_room(ptr: bigint, room_id: Uint8Array): bigint;
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_resync(ptr: bigint): bigint;
+
+export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_ms(ptr: bigint, ms: bigint, f_status_: RustCallStatus): void;
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_register_notification_handler(ptr: bigint, listener: bigint): bigint;
 
@@ -4055,6 +4059,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_fn_init_callback_vtable_recoverystatelistener: (a: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_enable_automatic_call_status: (a: bigint, b: number, c: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_is_report_room_api_supported: (a: bigint) => bigint;
+    readonly uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_ms: (a: bigint, b: bigint, c: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_method_clientbuilder_add_root_certificates: (a: bigint, b: number, c: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_encryption_create_dehydrated_device: (a: bigint, b: number, c: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_encryption_delete_dehydrated_device: (a: bigint) => bigint;
@@ -4251,6 +4256,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_checksum_method_backupsteadystatelistener_on_update: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_enable_automatic_call_status: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_is_report_room_api_supported: () => number;
+    readonly uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_add_root_certificates: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_encryption_create_dehydrated_device: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_encryption_delete_dehydrated_device: () => number;
@@ -4749,6 +4755,7 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_room: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync: () => number;
+    readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_register_notification_handler: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_remove_avatar: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_request_openid_token: () => number;
@@ -5541,6 +5548,7 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_enable: (a: bigint, b: number) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_export_room: (a: bigint, b: number, c: number) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_resync: (a: bigint) => bigint;
+    readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_ms: (a: bigint, b: bigint, c: number) => void;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_register_notification_handler: (a: bigint, b: bigint) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_remove_avatar: (a: bigint) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_request_openid_token: (a: bigint) => bigint;

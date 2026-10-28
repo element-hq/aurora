@@ -58448,6 +58448,12 @@ export interface ClientLike {
  */
     photonResync(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
+ * Fermion: how often the arbiter of the rooms this client creates rules,
+ * in ms. 0 (the default) asks it before every commit; above 0 commits
+ * go out first and forks are resolved on its rulings.
+ */
+    photonSetEpochIntervalMs(ms: bigint): void;
+/**
  * Register a handler for notifications generated from sync responses.
  *
  * The handler will be called during sync for each event that triggers a
@@ -60875,6 +60881,21 @@ private constructor(pointer: UniffiHandle) {
             /*asyncOpts:*/ asyncOpts_,
             /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
         );
+    }
+    
+/**
+ * Fermion: how often the arbiter of the rooms this client creates rules,
+ * in ms. 0 (the default) asks it before every commit; above 0 commits
+ * go out first and forks are resolved on its rulings.
+ */
+    photonSetEpochIntervalMs(ms: bigint): void {uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => { nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_ms(
+                uniffiTypeClientObjectFactory.clonePointer(this),
+        FfiConverterUInt64.lower(ms, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
     }
     
 /**
@@ -64411,6 +64432,9 @@ function uniffiEnsureInitialized() {
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync() !== 63262) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms() !== 52297) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_register_notification_handler() !== 39155) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_register_notification_handler");
