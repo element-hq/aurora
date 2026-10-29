@@ -300,8 +300,10 @@ function Pane() {
             if (m.data?.cmd === "focus") setFocus(m.data.roomId || undefined);
             if (m.data?.cmd === "forget") void forgetAll().then(() => location.reload());
         };
+        const onErr = (e: Event) => setError(String((e as CustomEvent).detail).replace(/: unknown error: /, ": "));
         window.addEventListener("message", onMsg);
-        return () => window.removeEventListener("message", onMsg);
+        window.addEventListener("rust-error", onErr);
+        return () => { window.removeEventListener("message", onMsg); window.removeEventListener("rust-error", onErr); };
     }, []);
 
     const run = (label: string, f: () => Promise<unknown>) => () => {

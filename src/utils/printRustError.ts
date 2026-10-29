@@ -10,4 +10,7 @@ export function printRustError(msg: string, e: unknown) {
         console.error(msg, e, e.inner);
     }
     console.error(msg, e);
+    // The cyclotron pane shows these beside its own errors.
+    const inner = (e as { inner?: { msg?: string } })?.inner?.msg;
+    window.dispatchEvent(new CustomEvent("rust-error", { detail: `${msg}: ${inner ?? e}` }));
 }
