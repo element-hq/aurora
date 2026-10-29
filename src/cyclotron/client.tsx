@@ -70,7 +70,8 @@ function report(r: Record<string, unknown>) {
     window.parent?.postMessage({ type: "cyclotron", user: USER, server: SERVER, ...r }, "*");
 }
 
-async function boot(setStatus: (s: string) => void): Promise<{ client: ClientInterface; arch: Arch }> {
+async function boot(setStatusRaw: (s: string) => void): Promise<{ client: ClientInterface; arch: Arch }> {
+    const setStatus = (st: string) => { console.log(`boot ${MXID}: ${st}`); setStatusRaw(st); };
     const store = new SessionStore();
     const delegate: ClientSessionDelegate = {
         retrieveSessionFromKeychain: (userId: string): Session => {
@@ -86,26 +87,10 @@ async function boot(setStatus: (s: string) => void): Promise<{ client: ClientInt
         setStatus("restoring session");
         try {
             client = await restoreClient(existing.session, existing.passphrase, existing.storeId, delegate);
-            // A wiped fleet no longer knows this session: check before syncing.
-            await client.userId();
             await client.encryption().waitForE2eeInitializationTasks();
         } catch (e) {
             console.warn(`session for ${MXID} is dead, forgetting it: ${errStr(e)}`);
             client = undefined;
-        }
-        if (client) {
-            try {
-                await (client as unknown as { accountData: (t: string) => Promise<unknown> }).accountData("m.cyclotron.probe");
-            } catch (e) {
-                // A missing event is fine; a rejected token means the fleet
-                // was wiped and this session is dead.
-                const code = (e as { inner?: { code?: string } }).inner?.code ?? "";
-                if (/UNKNOWN_TOKEN|FORBIDDEN|MISSING_TOKEN/.test(code)) {
-                    console.warn(`session for ${MXID} rejected (${code}), forgetting it`);
-                    await forgetAll();
-                    client = undefined;
-                }
-            }
         }
     }
     if (!client) {
@@ -247,7 +232,18 @@ function Pane() {
     useEffect(() => {
         boot(setStatus)
             .then((b) => { setClient(b.client); setArch(b.arch); setStatus("ready"); })
-            .catch((e) => { setStatus(`error: ${errStr(e)}`); setError(errStr(e)); });
+            .catch(async (e) => {
+                // A wiped fleet no longer knows the stored session: forget
+                // it and start over.
+                if ((e as { inner?: { code?: string } }).inner?.code === "M_UNKNOWN_TOKEN") {
+                    console.warn(`session for ${MXID} rejected, forgetting it`);
+                    await forgetAll();
+                    location.reload();
+                    return;
+                }
+                setStatus(`error: ${errStr(e)}`);
+                setError(errStr(e));
+            });
     }, []);
 
     // Poll for the room and report state: cheap, and immune to missed
