@@ -22,14 +22,18 @@ import {
     initPlatform,
     LogLevel,
     Membership,
+    RoomListLoadingState,
     uniffiInitAsync,
     type ClientInterface,
     type ClientSessionDelegate,
     type RoomInterface,
     type Session,
 } from "../index.web";
-import { RoomView } from "../Room/RoomView";
+import { useViewModel } from "@element-hq/web-shared-components";
+import MemberListView from "../MemberList/MemberListView";
 import { RoomViewModel } from "../Room/RoomViewModel";
+import { Composer } from "../Timeline/Composer";
+import { Timeline } from "../Timeline/Timeline";
 import { SessionStore } from "../SessionStore";
 import {
     createAuthenticationClient,
@@ -87,8 +91,16 @@ async function boot(setStatus: (s: string) => void): Promise<{ client: ClientInt
     else await (anyClient.photonEnable as (b: boolean) => Promise<void>)(true);
     setStatus("syncing");
     const sync = await client.syncService().withOfflineMode().finish();
-    sync.roomListService();
+    const roomList = await sync.roomListService().allRooms();
     await sync.start();
+    // Ready means the first sync has landed: before that the rooms we are
+    // already in are unknown and a reset would leave nothing.
+    await new Promise<void>((resolve) => {
+        const { state, stateStream } = roomList.loadingState({
+            onUpdate: (s) => { if (RoomListLoadingState.Loaded.instanceOf(s)) { resolve(); stateStream.cancel(); } },
+        });
+        if (RoomListLoadingState.Loaded.instanceOf(state)) { resolve(); stateStream.cancel(); }
+    });
     if (arch !== "lepton") {
         const resync = () => (anyClient.photonResync as () => Promise<void>)().catch((e) => console.warn(errStr(e)));
         void resync();
@@ -97,9 +109,14 @@ async function boot(setStatus: (s: string) => void): Promise<{ client: ClientInt
     return { client, arch };
 }
 
-/** The room this pane shows: the one we are joined to or invited to. */
-function currentRoom(client: ClientInterface): RoomInterface | undefined {
-    return client.rooms().find((r) => r.membership() === Membership.Joined || r.membership() === Membership.Invited);
+/**
+ * The room this pane shows: the one the playground points at (the room the
+ * creator's pane shows), else the first we are joined to or invited to.
+ */
+function currentRoom(client: ClientInterface, focus?: string): RoomInterface | undefined {
+    const live = (r?: RoomInterface | null) =>
+        r && (r.membership() === Membership.Joined || r.membership() === Membership.Invited) ? r : undefined;
+    return live(focus ? client.getRoom(focus) : undefined) ?? client.rooms().find((r) => live(r));
 }
 
 async function exportRoom(client: ClientInterface, arch: Arch, roomId: string) {
@@ -107,6 +124,23 @@ async function exportRoom(client: ClientInterface, arch: Arch, roomId: string) {
     const dagJson = arch === "lepton" ? await c.leptonExportRoom?.(roomId) : await c.photonExportRoom?.(roomId);
     const mlsJson = arch === "boson" ? await c.photonExportMls?.(roomId) : undefined;
     return { dag: dagJson ? JSON.parse(dagJson) : undefined, mls: mlsJson ? JSON.parse(mlsJson) : undefined };
+}
+
+/**
+ * The room's members as the client's own DAG resolves them (the playground's
+ * truth), from the export; the SDK's member list is the fallback.
+ */
+function membersFromDag(dag: { events: { event_id: string; type: string; state_key?: string; content?: { membership?: string } }[]; state: [string, string, string][] } | undefined) {
+    if (!dag) return undefined;
+    const byId = new Map(dag.events.map((e) => [e.event_id, e]));
+    const tag = { join: "Join", invite: "Invite", leave: "Leave", ban: "Ban", knock: "Knock" } as Record<string, string>;
+    const out: { userId: string; membership: string }[] = [];
+    for (const [type, key, id] of dag.state) {
+        if (type !== "m.room.member") continue;
+        const m = byId.get(id)?.content?.membership;
+        if (m) out.push({ userId: key, membership: tag[m] ?? m });
+    }
+    return out.sort((a, b) => a.userId.localeCompare(b.userId));
 }
 
 async function members(room: RoomInterface) {
@@ -120,6 +154,26 @@ async function members(room: RoomInterface) {
     return out.sort((a, b) => a.userId.localeCompare(b.userId));
 }
 
+/** Aurora's room view without its header: the pane's bar already names the room. */
+function Room({ vm }: { vm: RoomViewModel }) {
+    const { timelineViewModel, memberListViewModel, invited } = useViewModel(vm);
+    return (
+        <>
+            <main className="mx_MainPanel">
+                <Timeline timelineViewModel={timelineViewModel} />
+                {invited ? (
+                    <div className="mx_InviteBanner">
+                        Invited. <button type="button" onClick={() => void vm.join()}>Accept invite</button>
+                    </div>
+                ) : (
+                    <Composer timelineViewModel={timelineViewModel} />
+                )}
+            </main>
+            <MemberListView vm={memberListViewModel} />
+        </>
+    );
+}
+
 function Pane() {
     const [status, setStatus] = useState("booting");
     const [client, setClient] = useState<ClientInterface>();
@@ -131,6 +185,7 @@ function Pane() {
     const [vm, setVm] = useState<RoomViewModel>();
     const [memberList, setMemberList] = useState<{ userId: string; membership: string }[]>([]);
     const [error, setError] = useState<string>();
+    const [focus, setFocus] = useState<string>();
 
     useEffect(() => {
         boot(setStatus)
@@ -147,7 +202,7 @@ function Pane() {
             if (busy) return;
             busy = true;
             try {
-                const r = currentRoom(client);
+                const r = currentRoom(client, focus);
                 const key = r ? `${r.id()}/${Membership[r.membership()]}` : undefined;
                 if (key !== roomKey) {
                     vm?.dispose?.();
@@ -157,30 +212,33 @@ function Pane() {
                 }
                 let ms: { userId: string; membership: string }[] = [];
                 let exported: { dag?: unknown; mls?: unknown } = {};
+                let resolved: { userId: string; membership: string }[] | undefined;
                 if (r) {
                     if (r.membership() === Membership.Joined) ms = await members(r).catch(() => []);
                     exported = await exportRoom(client, arch, r.id()).catch(() => ({}));
+                    resolved = membersFromDag(exported.dag as Parameters<typeof membersFromDag>[0]);
                 }
+                // Buttons act on the SDK's view of the room (what the server
+                // told us); `resolved` is the client's own resolution, which
+                // lepton may still be verifying.
                 setMemberList(ms);
-                report({ status, roomId: r?.id(), membership: r ? Membership[r.membership()] : undefined, members: ms, ...exported, error });
+                report({ status, roomId: r?.id(), membership: r ? Membership[r.membership()] : undefined, members: ms, resolved, ...exported, error });
             } finally {
                 busy = false;
             }
         };
         const h = setInterval(tick, 1000);
         return () => clearInterval(h);
-    }, [client, roomKey, vm, arch, status, error]);
+    }, [client, roomKey, vm, arch, status, error, focus]);
 
-    // Commands from the playground.
+    // The playground points every pane at the room the creator's pane shows.
     useEffect(() => {
         const onMsg = (m: MessageEvent) => {
-            if (m.data?.cmd === "leaveAll" && client) {
-                for (const r of client.rooms()) if (r.membership() !== Membership.Left) void r.leave().catch(() => {});
-            }
+            if (m.data?.cmd === "focus") setFocus(m.data.roomId || undefined);
         };
         window.addEventListener("message", onMsg);
         return () => window.removeEventListener("message", onMsg);
-    }, [client]);
+    }, []);
 
     const run = (label: string, f: () => Promise<unknown>) => () => {
         setError(undefined);
@@ -188,8 +246,8 @@ function Pane() {
     };
     const createRoom = run("create", async () => {
         const c = client as unknown as Record<string, (...a: unknown[]) => Promise<string>>;
-        if (arch === "lepton") await c.leptonCreateRoom("Cyclotron", []);
-        else await c.photonCreateRoom("Cyclotron");
+        const id = arch === "lepton" ? await c.leptonCreateRoom("Cyclotron", []) : await c.photonCreateRoom("Cyclotron");
+        setFocus(id);
     });
 
     const joined = room?.membership() === Membership.Joined;
@@ -199,7 +257,7 @@ function Pane() {
             <div className="cy_bar">
                 <strong>{MXID}</strong>
                 <span className="cy_status">{status}</span>
-                {client && !room && <button type="button" onClick={createRoom}>create room</button>}
+                {client && <button type="button" onClick={createRoom}>new room</button>}
                 {joined && PEERS.filter((p) => !present.has(p)).map((p) => (
                     <button type="button" key={p} onClick={run("invite", () => room!.inviteUserById(p))}>invite {p.split(":")[0]}</button>
                 ))}
@@ -209,7 +267,7 @@ function Pane() {
                 {joined && <button type="button" onClick={run("leave", () => room!.leave())}>leave</button>}
             </div>
             {error && <div className="cy_error">{error}</div>}
-            {vm ? <div className="cy_room"><RoomView roomViewModel={vm} /></div> : <div className="cy_empty">{client ? "no room: waiting for an invite" : ""}</div>}
+            {vm ? <div className="cy_room"><Room vm={vm} /></div> : <div className="cy_empty">{client ? "no room: start one, or wait for an invite" : ""}</div>}
         </div>
     );
 }
