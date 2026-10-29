@@ -284,4 +284,4 @@ body {
 .cy_room { flex: 1; display: flex; min-height: 0; }
 .cy_room .mx_MainPanel { flex: 1; min-width: 0; }
 .cy_empty { padding: 12px; }
-.cyclotron .mx_BaseCard_header { display: none; }
+.cyclotron .mx_BaseCard_header { display: none !important; }
