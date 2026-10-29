@@ -63,12 +63,20 @@ const errStr = (e: unknown): string => {
     return msg ? msg.replace(/^unknown error: /, "") : String(e);
 };
 
-/** Drop every stored session and store: the fleet was wiped under us. */
-async function forgetAll(): Promise<void> {
+/** Drop every stored session and store: the fleet was wiped under us. The
+ * stores are deleted on the next boot, when nothing holds them open (a
+ * delete now would block on the running client). */
+function forgetAll(): void {
     localStorage.clear();
+    localStorage.setItem("cyclotron-forget", "1");
+    location.reload();
+}
+async function forgetPending(): Promise<void> {
+    if (!localStorage.getItem("cyclotron-forget")) return;
     for (const db of await indexedDB.databases()) {
-        if (db.name) await new Promise<void>((resolve) => { const r = indexedDB.deleteDatabase(db.name!); r.onsuccess = r.onerror = r.onblocked = () => resolve(); });
+        if (db.name) await new Promise<void>((resolve) => { const r = indexedDB.deleteDatabase(db.name!); r.onsuccess = r.onerror = () => resolve(); });
     }
+    localStorage.removeItem("cyclotron-forget");
 }
 
 function report(r: Record<string, unknown>) {
@@ -77,6 +85,7 @@ function report(r: Record<string, unknown>) {
 
 async function boot(setStatusRaw: (s: string) => void): Promise<{ client: ClientInterface; arch: Arch }> {
     const setStatus = (st: string) => { console.log(`boot ${MXID}: ${st}`); setStatusRaw(st); };
+    await forgetPending();
     const store = new SessionStore();
     const delegate: ClientSessionDelegate = {
         retrieveSessionFromKeychain: (userId: string): Session => {
@@ -244,8 +253,7 @@ function Pane() {
                 // it and start over.
                 if ((e as { inner?: { code?: string } }).inner?.code === "M_UNKNOWN_TOKEN") {
                     console.warn(`session for ${MXID} rejected, forgetting it`);
-                    await forgetAll();
-                    location.reload();
+                    forgetAll();
                     return;
                 }
                 setStatus(`error: ${errStr(e)}`);
@@ -298,7 +306,7 @@ function Pane() {
     useEffect(() => {
         const onMsg = (m: MessageEvent) => {
             if (m.data?.cmd === "focus") setFocus(m.data.roomId || undefined);
-            if (m.data?.cmd === "forget") void forgetAll().then(() => location.reload());
+            if (m.data?.cmd === "forget") forgetAll();
         };
         const onErr = (e: Event) => setError(String((e as CustomEvent).detail).replace(/: unknown error: /, ": "));
         window.addEventListener("message", onMsg);
