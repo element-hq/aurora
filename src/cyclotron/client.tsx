@@ -58,9 +58,9 @@ const ARCH = (params.get("arch") ?? "photon") as Arch;
 
 /** An error's text: a uniffi error carries its message in `inner.msg`. */
 const errStr = (e: unknown): string => {
-    const o = e as { name?: string; message?: string; inner?: { msg?: string; details?: string } };
+    const o = e as { message?: string; inner?: { msg?: string } };
     const msg = o?.inner?.msg ?? o?.message;
-    return msg ? `${msg}${o.inner?.details ? ` (${o.inner.details})` : ""}` : String(e);
+    return msg ? msg.replace(/^unknown error: /, "") : String(e);
 };
 
 /** Drop every stored session and store: the fleet was wiped under us. */
