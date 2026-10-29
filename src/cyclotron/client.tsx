@@ -155,7 +155,9 @@ async function crossSign(client: ClientInterface): Promise<void> {
 function currentRoom(client: ClientInterface, focus?: string): RoomInterface | undefined {
     const live = (r?: RoomInterface | null) =>
         r && (r.membership() === Membership.Joined || r.membership() === Membership.Invited) ? r : undefined;
-    return live(focus ? client.getRoom(focus) : undefined) ?? client.rooms().find((r) => live(r));
+    // With a focus room we are not in (yet), show nothing rather than an
+    // older room: an invite is probably on its way.
+    return focus ? live(client.getRoom(focus)) : client.rooms().find((r) => live(r));
 }
 
 async function exportRoom(client: ClientInterface, arch: Arch, roomId: string) {
