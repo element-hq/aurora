@@ -22,7 +22,9 @@ import {
     initPlatform,
     LogLevel,
     Membership,
+    RecoveryState,
     RoomListLoadingState,
+    VerificationState,
     uniffiInitAsync,
     type ClientInterface,
     type ClientSessionDelegate,
@@ -119,10 +121,7 @@ async function boot(setStatus: (s: string) => void): Promise<{ client: ClientInt
     const anyClient = client as unknown as Record<string, unknown>;
     const arch = ARCH;
     if (arch === "lepton") (anyClient.leptonEnable as (b: boolean) => void)(true);
-    // No cross-signing requirement: every login (a second browser, the test
-    // driver) is a fresh device, and only an account's first device ever gets
-    // cross-signed here.
-    else await (anyClient.photonEnable as (b: boolean) => Promise<void>)(false);
+    else await (anyClient.photonEnable as (b: boolean) => Promise<void>)(true);
     setStatus("syncing");
     const sync = await client.syncService().withOfflineMode().finish();
     const roomList = await sync.roomListService().allRooms();
@@ -136,11 +135,32 @@ async function boot(setStatus: (s: string) => void): Promise<{ client: ClientInt
         if (RoomListLoadingState.Loaded.instanceOf(state)) { resolve(); stateStream.cancel(); }
     });
     if (arch !== "lepton") {
+        await crossSign(client).catch((e) => console.warn("cross-signing:", errStr(e)));
         const resync = () => (anyClient.photonResync as () => Promise<void>)().catch((e) => console.warn(errStr(e)));
         void resync();
         setInterval(resync, 60_000);
     }
     return { client, arch };
+}
+
+/**
+ * Cross-sign this device, since photon only talks to cross-signed devices:
+ * an account's first login enables recovery under a fixed passphrase; later
+ * logins (another browser, a wiped profile) recover from it, which signs the
+ * new device. Needs the first sync, which brings the secret storage account
+ * data.
+ */
+async function crossSign(client: ClientInterface): Promise<void> {
+    const enc = client.encryption();
+    for (let i = 0; i < 80 && enc.recoveryState() === RecoveryState.Unknown; i++) await new Promise((r) => setTimeout(r, 250));
+    const state = enc.recoveryState();
+    if (state === RecoveryState.Disabled) {
+        await enc.enableRecovery(false, "cyclotron", { onUpdate: () => {} });
+        console.info("recovery enabled");
+    } else if (enc.verificationState() !== VerificationState.Verified) {
+        await enc.recover("cyclotron");
+        console.info("recovered: device cross-signed");
+    }
 }
 
 /**
