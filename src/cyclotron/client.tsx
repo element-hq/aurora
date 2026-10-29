@@ -123,7 +123,10 @@ async function exportRoom(client: ClientInterface, arch: Arch, roomId: string) {
     const c = client as unknown as Record<string, (id: string) => Promise<string>>;
     const dagJson = arch === "lepton" ? await c.leptonExportRoom?.(roomId) : await c.photonExportRoom?.(roomId);
     const mlsJson = arch === "boson" ? await c.photonExportMls?.(roomId) : undefined;
-    return { dag: dagJson ? JSON.parse(dagJson) : undefined, mls: mlsJson ? JSON.parse(mlsJson) : undefined };
+    const dag = dagJson ? JSON.parse(dagJson) : undefined;
+    // Photon wires carry no event id; the export lists them beside.
+    if (dag?.event_ids) dag.events = dag.events.map((e: object, i: number) => ({ event_id: dag.event_ids[i], ...e }));
+    return { dag, mls: mlsJson ? JSON.parse(mlsJson) : undefined };
 }
 
 /**
