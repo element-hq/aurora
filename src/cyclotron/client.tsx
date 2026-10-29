@@ -56,7 +56,12 @@ type Arch = "photon" | "boson" | "lepton";
 /** Which world this bundle was built for; the playground passes it. */
 const ARCH = (params.get("arch") ?? "photon") as Arch;
 
-const errStr = (e: unknown) => (e instanceof Error ? `${e.name}: ${e.message}` : String(e));
+/** An error's text: a uniffi error carries its message in `inner.msg`. */
+const errStr = (e: unknown): string => {
+    const o = e as { name?: string; message?: string; inner?: { msg?: string; details?: string } };
+    const msg = o?.inner?.msg ?? o?.message;
+    return msg ? `${msg}${o.inner?.details ? ` (${o.inner.details})` : ""}` : String(e);
+};
 
 /** Drop every stored session and store: the fleet was wiped under us. */
 async function forgetAll(): Promise<void> {
@@ -325,7 +330,7 @@ function Pane() {
                 ))}
                 {joined && <button type="button" onClick={run("leave", () => room!.leave())}>leave</button>}
             </div>
-            {error && <div className="cy_error">{error}</div>}
+            {error && <div className="cy_error" title="click to dismiss" onClick={() => setError(undefined)}>{error}</div>}
             {vm ? <div className="cy_room"><Room vm={vm} /></div> : <div className="cy_empty">{client ? "no room: start one, or wait for an invite" : ""}</div>}
         </div>
     );

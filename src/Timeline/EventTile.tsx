@@ -214,7 +214,13 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
                     body =
                         message.kind.inner.content.msgType.inner.content.body;
                 }
+            } else {
+                body = message.kind.inner.content.body || (
+                    <span className="mx_Custom">{message.kind.inner.content.msgType.tag}</span>
+                );
             }
+        } else {
+            body = <span className="mx_Custom">{message.kind.tag}</span>;
         }
     } else if (
         TimelineItemContent.ProfileChange.instanceOf(event.item.content)
@@ -269,7 +275,7 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
     } else if (
         TimelineItemContent.RoomMembership.instanceOf(event.item.content)
     ) {
-        if (event.item.content.inner.change) {
+        if (event.item.content.inner.change != null) {
             subject = event.item.content.inner.userId;
             stateChange = getChangeDescription(event.item.content.inner.change);
             if (subject !== event.item.sender) stateChange += ` by ${event.item.sender}`;
@@ -333,7 +339,7 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
                     </span>
                 </>
             ) : null}
-            <span className="mx_Content">{eventTags(event)}{body || "No content"}</span>
+            <span className="mx_Content">{eventTags(event)}{body}</span>
         </div>
     );
 };
