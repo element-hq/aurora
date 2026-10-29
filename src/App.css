@@ -275,3 +275,12 @@ body {
     font: var(--cpd-font-body-sm-regular);
     color: var(--cpd-color-text-secondary);
 }
+
+/* cyclotron pane */
+.cyclotron { height: 100vh; display: flex; flex-direction: column; }
+.cy_bar { display: flex; gap: 6px; align-items: center; padding: 4px 8px; border-bottom: 1px solid #333; flex-wrap: wrap; font-size: 12px; }
+.cy_status, .cy_empty { color: #8b90a0; }
+.cy_error { color: #e05252; padding: 2px 8px; font-size: 11px; }
+.cy_room { flex: 1; display: flex; min-height: 0; }
+.cy_room .mx_MainPanel { flex: 1; min-width: 0; }
+.cy_empty { padding: 12px; }

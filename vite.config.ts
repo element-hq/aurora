@@ -10,6 +10,12 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 export default defineConfig(async () => ({
     plugins: [react(), topLevelAwait()],
 
+    build: {
+        rollupOptions: {
+            input: { main: "index.html", jig: "jig.html", cyclotron: "cyclotron.html" },
+        },
+    },
+
     define: {
         "process.env": {},
     },
