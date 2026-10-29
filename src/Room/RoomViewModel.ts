@@ -55,9 +55,21 @@ export class RoomViewModel extends BaseViewModel<RoomViewSnapshot, Props> {
     }
 
     join = async (): Promise<void> => {
-        await this.props.room
-            .join()
-            .catch((e) => printRustError("joining failed", e));
+        // A photon invite's Welcome may still be in flight: retry a join
+        // the group refuses for a while.
+        for (let i = 0; ; i++) {
+            try {
+                await this.props.room.join();
+                return;
+            } catch (e) {
+                if (i < 30 && /group yet/.test(`${e} ${JSON.stringify(e)}`)) {
+                    await new Promise((r) => setTimeout(r, 1000));
+                    continue;
+                }
+                printRustError("joining failed", e);
+                return;
+            }
+        }
     };
 
     private subscribeToRoomInfoUpdates(): void {

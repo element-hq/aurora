@@ -39,7 +39,7 @@ export const Timeline: React.FC<TimelineProps> = ({
                             <EventTile item={item} />
                         </li>
                     )}
-                    followOutput={true}
+                    followOutput={() => "auto"}
                     computeItemKey={(i, item) => item.getInternalId()}
                     startReached={timeline.backPaginate}
                 />

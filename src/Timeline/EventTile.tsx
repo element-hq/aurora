@@ -11,6 +11,7 @@ import {
     MessageFormat_Tags,
     MessageType,
     MsgLikeKind,
+    type OtherState,
     ProfileDetails,
     TimelineItemContent,
     VirtualTimelineItem,
@@ -95,6 +96,33 @@ export function getChangeDescription(
     }
 }
 
+
+/** An event type without its experimental prefix. */
+const shortType = (t: unknown): string => {
+    const o = t as { tag?: string; inner?: { eventType?: string } };
+    const name = typeof t === "string" ? t : (o?.inner?.eventType ?? o?.tag ?? String(t));
+    return name.replace(/^org\.matrix\.experimental\./, "");
+};
+
+/** A sentence for a state event other than membership and profile changes. */
+function describeState(state: OtherState, stateKey: string): string {
+    const o = state as { tag: string; inner?: Record<string, unknown> };
+    switch (o.tag) {
+        case "RoomCreate": return "created the room";
+        case "RoomName": return o.inner?.name ? `named the room "${o.inner.name}"` : "removed the room name";
+        case "RoomTopic": return o.inner?.topic ? `set the topic to "${o.inner.topic}"` : "removed the topic";
+        case "RoomJoinRules": return `set join rules to ${((o.inner?.joinRule as { tag?: string })?.tag ?? "unknown").toLowerCase()}`;
+        case "RoomPowerLevels": return "changed the power levels";
+        case "RoomEncryption": return "enabled encryption";
+        case "RoomHistoryVisibility": return "changed the history visibility";
+        case "RoomAvatar": return "changed the room avatar";
+        case "RoomCanonicalAlias": return "changed the room's addresses";
+        case "RoomTombstone": return "upgraded the room";
+        case "Custom": return `set ${shortType(o.inner?.eventType)}${stateKey ? ` (${stateKey})` : ""}`;
+        default: return `changed ${o.tag}`;
+    }
+}
+
 export const EventTile: React.FC<EventTileProp> = ({ item }) => {
     let showAvatar = !item.continuation;
 
@@ -151,6 +179,8 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
             body = "Redacted";
         } else if (MsgLikeKind.UnableToDecrypt.instanceOf(message.kind)) {
             body = "UTD";
+        } else if (MsgLikeKind.Other.instanceOf(message.kind)) {
+            body = <span className="mx_Custom">{shortType(message.kind.inner.eventType)}</span>;
         } else if (MsgLikeKind.Message.instanceOf(message.kind)) {
             if (
                 MessageType.Image.instanceOf(message.kind.inner.content.msgType)
@@ -248,6 +278,8 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
             // } else {
             // 	stateChange = `unknown membership change ${membershipChange.content}`;
         }
+    } else if (TimelineItemContent.State.instanceOf(event.item.content)) {
+        stateChange = describeState(event.item.content.inner.content, event.item.content.inner.stateKey);
     } else {
         body = `Unknown event type ${event.item.content.tag}`;
     }
