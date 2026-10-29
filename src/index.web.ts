@@ -22,7 +22,7 @@ import * as matrix_sdk_ui from './generated/matrix_sdk_ui';
 import * as ruma_events from './generated/ruma_events';
 
 import initAsync from './generated/wasm-bindgen/index.js';
-import wasmPath from './generated/wasm-bindgen/index_bg.wasm?url';
+import wasmPath from './generated/wasm-bindgen/index_bg.wasm';
 
 export async function uniffiInitAsync() {
   await initAsync({ module_or_path: wasmPath })

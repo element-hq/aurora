@@ -22,7 +22,7 @@ interface IProps {
 const MemberListView: React.FC<IProps> = (props: IProps) => {
     const { vm } = props;
 
-    const { members, memberCount } = useViewModel(vm);
+    const { members } = useViewModel(vm);
 
     const getRowComponent = (item: MemberWithSeparator): JSX.Element => {
         if (item === SEPARATOR) {
@@ -44,13 +44,6 @@ const MemberListView: React.FC<IProps> = (props: IProps) => {
              */
             return 2;
         }
-        if (memberCount && index === memberCount) {
-            /**
-             * The empty spacer div rendered at the bottom should
-             * have a height of 32px.
-             */
-            return 32;
-        }
         /**
          * The actual member tiles have a height of 56px.
          */
@@ -64,17 +57,6 @@ const MemberListView: React.FC<IProps> = (props: IProps) => {
         index: number;
         data: MemberWithSeparator;
     }): JSX.Element => {
-        if (index === memberCount) {
-            // We've rendered all the members,
-            // now we render an empty div to add some space to the end of the list.
-            return (
-                <div
-                    key={`key_${index}_spacer`}
-                    style={{ height: getRowHeight({ index }) }}
-                />
-            );
-        }
-
         return (
             <div
                 key={
@@ -107,9 +89,12 @@ const MemberListView: React.FC<IProps> = (props: IProps) => {
                     <Form.Root>
                         <MemberListHeaderView vm={vm} />
                     </Form.Root>
+                    {/* The rows are the members plus the separator, so the
+                        count comes from the data; a fixed total count hid
+                        the last row. */}
                     <Virtuoso
-                        totalCount={memberCount}
                         data={members}
+                        components={{ Footer: () => <div style={{ height: 32 }} /> }}
                         itemContent={(index, data) =>
                             rowRenderer({ index, data })
                         }
