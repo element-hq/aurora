@@ -125,6 +125,9 @@ function Pane() {
     const [client, setClient] = useState<ClientInterface>();
     const [arch, setArch] = useState<Arch>("photon");
     const [room, setRoom] = useState<RoomInterface>();
+    // Compared as primitives: a Room handle's membership() can go stale, and
+    // replacing the view model every tick would tear the pane down.
+    const [roomKey, setRoomKey] = useState<string>();
     const [vm, setVm] = useState<RoomViewModel>();
     const [memberList, setMemberList] = useState<{ userId: string; membership: string }[]>([]);
     const [error, setError] = useState<string>();
@@ -145,9 +148,11 @@ function Pane() {
             busy = true;
             try {
                 const r = currentRoom(client);
-                if (r?.id() !== room?.id() || (r && r.membership() !== room?.membership())) {
+                const key = r ? `${r.id()}/${Membership[r.membership()]}` : undefined;
+                if (key !== roomKey) {
                     vm?.dispose?.();
                     setRoom(r);
+                    setRoomKey(key);
                     setVm(r ? new RoomViewModel({ room: r }) : undefined);
                 }
                 let ms: { userId: string; membership: string }[] = [];
@@ -164,7 +169,7 @@ function Pane() {
         };
         const h = setInterval(tick, 1000);
         return () => clearInterval(h);
-    }, [client, room, vm, arch, status, error]);
+    }, [client, roomKey, vm, arch, status, error]);
 
     // Commands from the playground.
     useEffect(() => {
