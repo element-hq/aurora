@@ -224,6 +224,9 @@ function Pane() {
                 // Buttons act on the SDK's view of the room (what the server
                 // told us); `resolved` is the client's own resolution, which
                 // lepton may still be verifying.
+                // Aurora's member list loads once; nudge it when the room's
+                // membership moved (photon members arrive over the DAG).
+                if (JSON.stringify(ms) !== JSON.stringify(memberList)) vm?.getSnapshot().memberListViewModel.reload();
                 setMemberList(ms);
                 report({ status, roomId: r?.id(), membership: r ? Membership[r.membership()] : undefined, members: ms, resolved, ...exported, error });
             } finally {
@@ -232,7 +235,7 @@ function Pane() {
         };
         const h = setInterval(tick, 1000);
         return () => clearInterval(h);
-    }, [client, roomKey, vm, arch, status, error, focus]);
+    }, [client, roomKey, vm, arch, status, error, focus, memberList]);
 
     // The playground points every pane at the room the creator's pane shows.
     useEffect(() => {

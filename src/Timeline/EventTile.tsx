@@ -116,6 +116,9 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
 
     let body: string | ReactElement | undefined;
     let stateChange: ReactNode[] | ReactNode | undefined = undefined;
+    // Whose state changed: the sender, except for a membership change, which
+    // is about its state key (an invite or kick names the other user).
+    let subject: string = event.item.sender;
     if (TimelineItemContent.MsgLike.instanceOf(event.item.content)) {
         const message = event.item.content.inner.content;
 
@@ -212,7 +215,9 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
         TimelineItemContent.RoomMembership.instanceOf(event.item.content)
     ) {
         if (event.item.content.inner.change) {
+            subject = event.item.content.inner.userId;
             stateChange = getChangeDescription(event.item.content.inner.change);
+            if (subject !== event.item.sender) stateChange += ` by ${event.item.sender}`;
             // } else if (event.item.content.tag) {
             // 	stateChange = `redacted ${membershipChange.content.Redacted?.membership}`;
             // } else {
@@ -236,7 +241,7 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
                     }
                     size="16px"
                 />{" "}
-                {event.item.sender} {stateChange}
+                {subject} {stateChange}
             </div>
         );
     }

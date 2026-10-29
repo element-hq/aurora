@@ -48,6 +48,9 @@ export class MemberListViewModel
         this.run();
     }
 
+    /** Reload the list: the room's membership changed under us. */
+    public reload = (): void => void this.run();
+
     private async run(searchQuery?: string): Promise<void> {
         console.log("Running member list store", this.props.room.id());
         const { joined: joinedSdk, invited: invitedSdk } =
