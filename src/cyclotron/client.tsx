@@ -56,6 +56,14 @@ const ARCH = (params.get("arch") ?? "photon") as Arch;
 
 const errStr = (e: unknown) => (e instanceof Error ? `${e.name}: ${e.message}` : String(e));
 
+/** Drop every stored session and store: the fleet was wiped under us. */
+async function forgetAll(): Promise<void> {
+    localStorage.clear();
+    for (const db of await indexedDB.databases()) {
+        if (db.name) await new Promise<void>((resolve) => { const r = indexedDB.deleteDatabase(db.name!); r.onsuccess = r.onerror = r.onblocked = () => resolve(); });
+    }
+}
+
 function report(r: Record<string, unknown>) {
     window.parent?.postMessage({ type: "cyclotron", user: USER, server: SERVER, ...r }, "*");
 }
@@ -70,12 +78,35 @@ async function boot(setStatus: (s: string) => void): Promise<{ client: ClientInt
         },
         saveSessionInKeychain: (session: Session): void => store.save(session),
     };
-    let client: ClientInterface;
+    let client: ClientInterface | undefined;
     const existing = (await store.load())?.[MXID];
     if (existing) {
         setStatus("restoring session");
-        client = await restoreClient(existing.session, existing.passphrase, existing.storeId, delegate);
-    } else {
+        try {
+            client = await restoreClient(existing.session, existing.passphrase, existing.storeId, delegate);
+            // A wiped fleet no longer knows this session: check before syncing.
+            await client.userId();
+            await client.encryption().waitForE2eeInitializationTasks();
+        } catch (e) {
+            console.warn(`session for ${MXID} is dead, forgetting it: ${errStr(e)}`);
+            client = undefined;
+        }
+        if (client) {
+            try {
+                await (client as unknown as { accountData: (t: string) => Promise<unknown> }).accountData("m.cyclotron.probe");
+            } catch (e) {
+                // A missing event is fine; a rejected token means the fleet
+                // was wiped and this session is dead.
+                const code = (e as { inner?: { code?: string } }).inner?.code ?? "";
+                if (/UNKNOWN_TOKEN|FORBIDDEN|MISSING_TOKEN/.test(code)) {
+                    console.warn(`session for ${MXID} rejected (${code}), forgetting it`);
+                    await forgetAll();
+                    client = undefined;
+                }
+            }
+        }
+    }
+    if (!client) {
         setStatus("logging in");
         const built = await createAuthenticationClient(HS, delegate, true);
         await built.client.login(USER, "secret", "cyclotron", undefined);
@@ -241,6 +272,7 @@ function Pane() {
     useEffect(() => {
         const onMsg = (m: MessageEvent) => {
             if (m.data?.cmd === "focus") setFocus(m.data.roomId || undefined);
+            if (m.data?.cmd === "forget") void forgetAll().then(() => location.reload());
         };
         window.addEventListener("message", onMsg);
         return () => window.removeEventListener("message", onMsg);
