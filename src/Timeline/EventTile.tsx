@@ -310,7 +310,6 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
         >
             {epochTag(event)}
             <span className="mx_Timestamp">
-                {eventTags(event)}
                 {new Date(Number(event.item.timestamp)).toLocaleTimeString()}
             </span>
             {showAvatar ? (
@@ -334,7 +333,7 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
                     </span>
                 </>
             ) : null}
-            <span className="mx_Content">{body || "No content"}</span>
+            <span className="mx_Content">{eventTags(event)}{body || "No content"}</span>
         </div>
     );
 };
