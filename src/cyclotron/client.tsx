@@ -119,7 +119,10 @@ async function boot(setStatus: (s: string) => void): Promise<{ client: ClientInt
     const anyClient = client as unknown as Record<string, unknown>;
     const arch = ARCH;
     if (arch === "lepton") (anyClient.leptonEnable as (b: boolean) => void)(true);
-    else await (anyClient.photonEnable as (b: boolean) => Promise<void>)(true);
+    // No cross-signing requirement: every login (a second browser, the test
+    // driver) is a fresh device, and only an account's first device ever gets
+    // cross-signed here.
+    else await (anyClient.photonEnable as (b: boolean) => Promise<void>)(false);
     setStatus("syncing");
     const sync = await client.syncService().withOfflineMode().finish();
     const roomList = await sync.roomListService().allRooms();

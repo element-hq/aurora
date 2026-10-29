@@ -113,7 +113,6 @@ export const MemberListHeaderView: React.FC<Props> = (props: Props) => {
     const vm = props.vm;
     const { shouldShowSearch, shouldShowInvite, isLoading, memberCount } =
         useViewModel(vm);
-    console.log("memberlist header view render", memberCount);
     let contentJSX: React.ReactNode;
 
     if (shouldShowSearch) {
