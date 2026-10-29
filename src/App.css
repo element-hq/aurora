@@ -285,3 +285,6 @@ body {
 .cy_room .mx_MainPanel { flex: 1; min-width: 0; }
 .cy_empty { padding: 12px; }
 .cyclotron .mx_BaseCard_header { display: none !important; }
+.cyclotron .mx_Epoch { color: #eda100; font-family: monospace; font-size: 10px; }
+.cyclotron .mx_EventId { color: #8b90a0; font-family: monospace; font-size: 10px; }
+.cyclotron .mx_Timestamp { white-space: nowrap; }

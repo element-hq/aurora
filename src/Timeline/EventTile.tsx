@@ -14,6 +14,7 @@ import {
     ProfileDetails,
     TimelineItemContent,
     VirtualTimelineItem,
+    EventOrTransactionId,
     MembershipChange,
 } from "../index.web";
 
@@ -26,6 +27,30 @@ function mxcToUrl(mxcUrl: string, size = 48): string {
             /^mxc:\/\//,
             "https://matrix.org/_matrix/media/v3/thumbnail/",
         ) + `?width=${size}&height=${size}`
+    );
+}
+
+/**
+ * The tags a tile shows before its text: the short event id, and for a
+ * fermion event the DMLS epoch (hex) it was decrypted under, which the SDK
+ * stamps into `unsigned.fermion_epoch`.
+ */
+function eventTags(event: TimelineItem<TimelineItemKind.Event>): ReactNode {
+    const eoT = event.item.eventOrTransactionId;
+    const id = EventOrTransactionId.EventId.instanceOf(eoT) ? eoT.inner.eventId : undefined;
+    let epoch: string | undefined;
+    try {
+        const raw = event.item.lazyProvider.latestJson();
+        const unsigned = raw ? (JSON.parse(raw) as { unsigned?: { fermion_epoch?: string } }).unsigned : undefined;
+        epoch = unsigned?.fermion_epoch;
+    } catch {
+        // No JSON for this item: no epoch to show.
+    }
+    return (
+        <>
+            {epoch && <span className="mx_Epoch" title={`DMLS epoch ${epoch}`}>ep:{epoch.slice(0, 8)} </span>}
+            {id && <span className="mx_EventId" title={id}>{id.slice(0, 9)} </span>}
+        </>
     );
 }
 
@@ -241,7 +266,7 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
                     }
                     size="16px"
                 />{" "}
-                {subject} {stateChange}
+                {eventTags(event)}{subject} {stateChange}
             </div>
         );
     }
@@ -251,6 +276,7 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
             className={`mx_EventTile${item.continuation ? " mx_EventTile_continuation" : ""}`}
         >
             <span className="mx_Timestamp">
+                {eventTags(event)}
                 {new Date(Number(event.item.timestamp)).toLocaleTimeString()}
             </span>
             {showAvatar ? (
