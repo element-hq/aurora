@@ -39,6 +39,11 @@ function mxcToUrl(mxcUrl: string, size = 48): string {
 function eventTags(event: TimelineItem<TimelineItemKind.Event>): ReactNode {
     const eoT = event.item.eventOrTransactionId;
     const id = EventOrTransactionId.EventId.instanceOf(eoT) ? eoT.inner.eventId : undefined;
+    return id && <span className="mx_EventId" title={id}>{id.slice(0, 9)} </span>;
+}
+
+/** The DMLS epoch a fermion event was decrypted under, for the tile's right edge. */
+function epochTag(event: TimelineItem<TimelineItemKind.Event>): ReactNode {
     let epoch: string | undefined;
     try {
         const raw = event.item.lazyProvider.latestJson();
@@ -47,12 +52,7 @@ function eventTags(event: TimelineItem<TimelineItemKind.Event>): ReactNode {
     } catch {
         // No JSON for this item: no epoch to show.
     }
-    return (
-        <>
-            {epoch && <span className="mx_Epoch" title={`DMLS epoch ${epoch}`}>ep:{epoch.slice(0, 8)} </span>}
-            {id && <span className="mx_EventId" title={id}>{id.slice(0, 9)} </span>}
-        </>
-    );
+    return epoch && <span className="mx_Epoch" title={`DMLS epoch ${epoch}`}>ep:{epoch.slice(0, 8)}</span>;
 }
 
 export function getChangeDescription(
@@ -298,6 +298,7 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
                     }
                     size="16px"
                 />{" "}
+                {epochTag(event)}
                 {eventTags(event)}{subject} {stateChange}
             </div>
         );
@@ -307,6 +308,7 @@ export const EventTile: React.FC<EventTileProp> = ({ item }) => {
         <div
             className={`mx_EventTile${item.continuation ? " mx_EventTile_continuation" : ""}`}
         >
+            {epochTag(event)}
             <span className="mx_Timestamp">
                 {eventTags(event)}
                 {new Date(Number(event.item.timestamp)).toLocaleTimeString()}
