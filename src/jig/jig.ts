@@ -71,9 +71,6 @@ const USERS = (params.get("users") ?? "").split(",").filter(Boolean);
 const PASSWORD = params.get("password") ?? "secret";
 /** Anti-entropy period: how often each client tells room members its heads. */
 const RESYNC_MS = Number(params.get("resync") ?? 60) * 1000;
-// Fermion: the arbiter's ruling interval for rooms this jig creates (ms).
-const EPOCH_INTERVAL_MS = Number(params.get("epochInterval") ?? 0);
-const EPOCH_INTERVAL_COMMITS = Number(params.get("epochIntervalCommits") ?? 0);
 
 const statusEl = document.getElementById("status")!;
 
@@ -171,12 +168,6 @@ class JigUser {
         // so photonEnable doesn't race it into a second identity.
         await this.client.encryption().waitForE2eeInitializationTasks();
         await this.client.photonEnable(true);
-        if (EPOCH_INTERVAL_MS > 0) {
-            this.client.photonSetEpochIntervalMs(BigInt(EPOCH_INTERVAL_MS));
-            this.client.photonSetEpochIntervalCommits(
-                BigInt(EPOCH_INTERVAL_COMMITS),
-            );
-        }
 
         this.syncService = await this.client
             .syncService()
