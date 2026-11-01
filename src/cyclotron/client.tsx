@@ -318,9 +318,12 @@ function Pane() {
         setError(undefined);
         f().catch((e) => { console.error(label, e); setError(`${label}: ${errStr(e)}`); });
     };
+    const [vanilla, setVanilla] = useState(false);
     const createRoom = run("create", async () => {
         const c = client as unknown as Record<string, (...a: unknown[]) => Promise<string>>;
-        const id = arch === "lepton" ? await c.leptonCreateRoom("Cyclotron", []) : await c.photonCreateRoom("Cyclotron");
+        const id = arch === "lepton" ? await c.leptonCreateRoom("Cyclotron", [])
+            : arch === "boson" ? await c.photonCreateRoomWith("Cyclotron", vanilla)
+            : await c.photonCreateRoom("Cyclotron");
         setFocus(id);
     });
 
@@ -332,6 +335,7 @@ function Pane() {
                 <strong>{MXID}</strong>
                 <span className="cy_status">{status}</span>
                 {client && <button type="button" onClick={createRoom}>new room</button>}
+                {client && arch === "boson" && <label title="sequenced by the arbiter: no forks, membership frozen without it"><input type="checkbox" checked={vanilla} onChange={(e) => setVanilla(e.target.checked)} /> vanilla MLS</label>}
                 {joined && PEERS.filter((p) => !present.has(p)).map((p) => (
                     <button type="button" key={p} onClick={run("invite", () => room!.inviteUserById(p))}>invite {p.split(":")[0]}</button>
                 ))}
