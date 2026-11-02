@@ -257,6 +257,7 @@ function Pane() {
     const [memberList, setMemberList] = useState<{ userId: string; membership: string }[]>([]);
     const [error, setError] = useState<string>();
     const [focus, setFocus] = useState<string>();
+    const [kind, setKind] = useState<string>();
 
     useEffect(() => {
         boot(setStatus)
@@ -297,6 +298,8 @@ function Pane() {
                 if (r) {
                     if (r.membership() === Membership.Joined) ms = await members(r).catch(() => []);
                     exported = await exportRoom(client, arch, r.id()).catch(() => ({}));
+                    const mls = exported.mls as { vanilla_mls?: boolean } | undefined;
+                    setKind(arch !== "boson" ? undefined : mls ? (mls.vanilla_mls ? "vanilla MLS" : "DMLS") : undefined);
                     resolved = membersFromDag(exported.dag as Parameters<typeof membersFromDag>[0]);
                 }
                 // Buttons act on the SDK's view of the room (what the server
@@ -349,8 +352,9 @@ function Pane() {
             <div className="cy_bar">
                 <strong>{MXID}</strong>
                 <span className="cy_status">{status}</span>
-                {client && <button type="button" onClick={createRoom}>new room</button>}
-                {client && arch === "boson" && <label title="sequenced by the arbiter: no forks, membership frozen without it"><input type="checkbox" checked={vanilla} onChange={(e) => setVanilla(e.target.checked)} /> vanilla MLS</label>}
+                {joined && kind && <span className="cy_status" title="how this room's group is run">{kind}</span>}
+                {client && !joined && <button type="button" onClick={createRoom}>new room</button>}
+                {client && !joined && arch === "boson" && <label title="sequenced by the arbiter: no forks, membership frozen without it"><input type="checkbox" checked={vanilla} onChange={(e) => setVanilla(e.target.checked)} /> vanilla MLS</label>}
                 {joined && PEERS.filter((p) => !present.has(p)).map((p) => (
                     <button type="button" key={p} onClick={run("invite", () => room!.inviteUserById(p))}>invite {p.split(":")[0]}</button>
                 ))}

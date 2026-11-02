@@ -58428,6 +58428,11 @@ export interface ClientLike {
  */
     photonCreateRoom(name: string | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
 /**
+ * [`Self::photon_create_room`], sequenced for vanilla MLS if
+ * `vanilla_mls` (no forks; membership frozen without the arbiter).
+ */
+    photonCreateRoomWith(name: string | undefined, vanillaMls: boolean, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
+/**
  * Start handling photon traffic. Call once after login and before
  * syncing, so invites and events arriving over to-device are seen.
  *
@@ -58459,17 +58464,6 @@ export interface ClientLike {
  * arbiter's rulings are exercised.
  */
     photonRotateLeaf(roomId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
-/**
- * Fermion: above interval 0, the arbiter also rules as soon as this
- * many commits have been accepted since its last ruling; 0 for never.
- */
-    photonSetEpochIntervalCommits(commits: bigint): void;
-/**
- * Fermion: how often the arbiter of the rooms this client creates rules,
- * in ms. 0 (the default) asks it before every commit; above 0 commits
- * go out first and forks are resolved on its rulings.
- */
-    photonSetEpochIntervalMs(ms: bigint): void;
 /**
  * Register a handler for notifications generated from sync responses.
  *
@@ -60813,6 +60807,43 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * [`Self::photon_create_room`], sequenced for vanilla MLS if
+ * `vanilla_mls` (no forks; membership frozen without the arbiter).
+ */
+    async photonCreateRoomWith(name: string | undefined, vanillaMls: boolean, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_create_room_with(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterOptionalString.lower(name, nativeModule().rustbuffer_alloc),FfiConverterBool.lower(vanillaMls, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterString.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
  * Start handling photon traffic. Call once after login and before
  * syncing, so invites and events arriving over to-device are seen.
  *
@@ -60960,35 +60991,6 @@ private constructor(pointer: UniffiHandle) {
             /*asyncOpts:*/ asyncOpts_,
             /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
         );
-    }
-    
-/**
- * Fermion: above interval 0, the arbiter also rules as soon as this
- * many commits have been accepted since its last ruling; 0 for never.
- */
-    photonSetEpochIntervalCommits(commits: bigint): void {uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => { nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_commits(
-                uniffiTypeClientObjectFactory.clonePointer(this),
-        FfiConverterUInt64.lower(commits, nativeModule().rustbuffer_alloc),
-                callStatus);
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-    );
-    }
-    
-/**
- * Fermion: how often the arbiter of the rooms this client creates rules,
- * in ms. 0 (the default) asks it before every commit; above 0 commits
- * go out first and forks are resolved on its rulings.
- */
-    photonSetEpochIntervalMs(ms: bigint): void {uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => { nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_ms(
-                uniffiTypeClientObjectFactory.clonePointer(this),
-        FfiConverterUInt64.lower(ms, nativeModule().rustbuffer_alloc),
-                callStatus);
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-    );
     }
     
 /**
@@ -64517,6 +64519,9 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room() !== 33884) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room_with() !== 49673) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room_with");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable() !== 51723) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable");
     }
@@ -64531,12 +64536,6 @@ function uniffiEnsureInitialized() {
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_rotate_leaf() !== 52131) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_rotate_leaf");
-    }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_commits() !== 29590) {
-        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_commits");
-    }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms() !== 52297) {
-        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_register_notification_handler() !== 39155) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_register_notification_handler");
