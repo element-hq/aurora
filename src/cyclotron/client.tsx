@@ -24,6 +24,7 @@ import {
     Membership,
     RecoveryState,
     RoomListLoadingState,
+    SyncServiceState,
     VerificationState,
     uniffiInitAsync,
     type ClientInterface,
@@ -65,7 +66,8 @@ const errStr = (e: unknown): string => {
 
 /** Drop every stored session and store: the fleet was wiped under us. The
  * stores are deleted on the next boot, when nothing holds them open (a
- * delete now would block on the running client). */
+ * delete now would block on the running client). A pane in
+ * another tab holds them open too: it follows via the storage event. */
 function forgetAll(): void {
     localStorage.clear();
     localStorage.setItem("cyclotron-forget", "1");
@@ -74,9 +76,16 @@ function forgetAll(): void {
 async function forgetPending(): Promise<void> {
     if (!localStorage.getItem("cyclotron-forget")) return;
     for (const db of await indexedDB.databases()) {
-        if (db.name) await new Promise<void>((resolve) => { const r = indexedDB.deleteDatabase(db.name!); r.onsuccess = r.onerror = () => resolve(); });
+        if (db.name) await new Promise<void>((resolve) => { const r = indexedDB.deleteDatabase(db.name!); r.onsuccess = r.onerror = r.onblocked = () => resolve(); });
     }
     localStorage.removeItem("cyclotron-forget");
+}
+
+/** The fleet was wiped under a running pane: the sync service errors once
+ * the server rejects our token. Confirm that is why and start over. */
+async function tokenCheck(client: ClientInterface): Promise<void> {
+    const r = await fetch(`${HS}/_matrix/client/v3/account/whoami`, { headers: { Authorization: `Bearer ${client.session().accessToken}` } }).catch(() => undefined);
+    if (r?.status === 401) { console.warn(`session for ${MXID} rejected, forgetting it`); forgetAll(); }
 }
 
 function report(r: Record<string, unknown>) {
@@ -125,6 +134,10 @@ async function boot(setStatusRaw: (s: string) => void): Promise<{ client: Client
     const sync = await client.syncService().withOfflineMode().finish();
     const roomList = await sync.roomListService().allRooms();
     await sync.start();
+    // Kept on the client: an FFI object nothing references is collected,
+    // which cancels the forwarding task and drops the service.
+    anyClient.syncService = sync;
+    anyClient.syncStateHandle = sync.state({ onUpdate: (s) => { if (s === SyncServiceState.Error) void tokenCheck(client!); } });
     // Ready means the first sync has landed: before that the rooms we are
     // already in are unknown and a reset would leave nothing.
     await new Promise<void>((resolve) => {
@@ -309,9 +322,11 @@ function Pane() {
             if (m.data?.cmd === "forget") forgetAll();
         };
         const onErr = (e: Event) => setError(String((e as CustomEvent).detail).replace(/: unknown error: /, ": "));
+        const onStorage = (e: StorageEvent) => { if (e.key === "cyclotron-forget" && e.newValue) location.reload(); };
         window.addEventListener("message", onMsg);
         window.addEventListener("rust-error", onErr);
-        return () => { window.removeEventListener("message", onMsg); window.removeEventListener("rust-error", onErr); };
+        window.addEventListener("storage", onStorage);
+        return () => { window.removeEventListener("message", onMsg); window.removeEventListener("rust-error", onErr); window.removeEventListener("storage", onStorage); };
     }, []);
 
     const run = (label: string, f: () => Promise<unknown>) => () => {
