@@ -83,7 +83,7 @@ type ExecResult = { ok: boolean; error?: string; roomId?: string };
 
 type Cmd =
     | { kind: "leaveAll" }
-    | { kind: "createRoom"; name: string }
+    | { kind: "createRoom"; name: string; vanillaMls?: boolean }
     | { kind: "acceptInvite"; roomId: string }
     | { kind: "invite"; roomId: string; target: string }
     | { kind: "kick"; roomId: string; target: string }
@@ -275,7 +275,9 @@ class JigUser {
                     return { ok: true };
                 }
                 case "createRoom": {
-                    const roomId = await this.client.photonCreateRoom(cmd.name);
+                    const roomId = cmd.vanillaMls
+                        ? await this.client.photonCreateRoomWith(cmd.name, true)
+                        : await this.client.photonCreateRoom(cmd.name);
                     await this.attachTimeline(roomId);
                     return { ok: true, roomId };
                 }
