@@ -11,6 +11,7 @@ import {
     type ClientInterface,
     type EncryptionInterface,
     RecoveryState,
+    AuthData,
 } from "../index.web";
 import { ConfirmIdentityStepViewModel, IdentityConfirmationAction } from "./steps/ConfirmIdentity/ConfirmIdentityStepViewModel";
 import { RecoveryKeyEntryStepViewModel } from "./steps/RecoveryKeyEntry/RecoveryKeyEntryStepViewModel";
@@ -398,7 +399,9 @@ export class EncryptionFlowViewModel
             }
 
             // Race between OIDC completion and user action on warning screen
-            const oidcPromise = handle.reset(undefined).then(() => ({ type: "oidc-complete" as const })).catch((e) => {
+            const oidcAuth = handle.authType();
+            const oidcSession = oidcAuth.tag === "OAuth" ? oidcAuth.inner.info.session : "";
+            const oidcPromise = handle.reset(AuthData.OAuth.new({ session: oidcSession })).then(() => ({ type: "oidc-complete" as const })).catch((e) => {
                 printRustError("OIDC reset failed", e);
                 return { type: "oidc-failed" as const };
             });

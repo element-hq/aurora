@@ -41,7 +41,7 @@ function createBaseClientBuilder(
     // Add sliding sync configuration
     if (options.slidingSync === "discover") {
         builder = builder.slidingSyncVersionBuilder(
-            SlidingSyncVersionBuilder.DiscoverNative,
+            SlidingSyncVersionBuilder.Discover,
         );
     }
     // Note: for "restored", we don't add slidingSyncVersionBuilder
@@ -142,7 +142,7 @@ export async function restoreClient(
     // Explicitly set the sliding sync version to .native when restoring
     const sessionWithSlidingSync = {
         ...session,
-        slidingSyncVersion: SlidingSyncVersion.Native,
+        slidingSyncVersion: SlidingSyncVersion.Unstable,
     };
 
     // Use the same store name that was created during authentication
@@ -172,7 +172,7 @@ export async function restoreClient(
  */
 export function validateNativeSlidingSync(client: ClientInterface): void {
     const version = client.slidingSyncVersion();
-    if (version !== SlidingSyncVersion.Native) {
+    if (version === SlidingSyncVersion.None) {
         throw new Error(
             "This homeserver does not support native sliding sync. Please contact your homeserver administrator.",
         );

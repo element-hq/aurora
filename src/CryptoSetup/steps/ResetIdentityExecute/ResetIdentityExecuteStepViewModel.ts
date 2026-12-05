@@ -105,9 +105,7 @@ export class ResetIdentityExecuteStepViewModel
                 return;
             }
 
-            // Unknown auth type - try without auth
-            await handle.reset(undefined);
-            this.complete({ outcome: "resetComplete" });
+            throw new Error("identity reset needs an auth type this client does not know");
         } catch (e) {
             printRustError("Failed to reset identity", e);
             this.snapshot.merge({

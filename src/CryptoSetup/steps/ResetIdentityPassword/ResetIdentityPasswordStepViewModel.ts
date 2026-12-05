@@ -79,10 +79,14 @@ export class ResetIdentityPasswordStepViewModel
         this.snapshot.merge({ isResetting: true, error: null });
 
         try {
+            // The UIAA session the reset handle was given.
+            const authType = this.props.resetHandle.authType();
+            const session = authType?.tag === "Uiaa" ? authType.inner.info.session : "";
             // Create password auth data
             const passwordDetails = AuthDataPasswordDetails.create({
                 identifier: this.props.userId,
                 password: password,
+                session,
             });
 
             const authData = AuthData.Password.new({ passwordDetails });
