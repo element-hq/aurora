@@ -70,6 +70,9 @@ const SERVER = params.get("server") ?? "synapse1";
 const USERS = (params.get("users") ?? "").split(",").filter(Boolean);
 const PASSWORD = params.get("password") ?? "secret";
 /** Anti-entropy period: how often each client tells room members its heads. */
+// Hadron with one MLS leaf per user (virtual clients): recovery is set up
+// before the first room, since a leaf needs a succession key.
+const SHARED = params.get("shared") === "1";
 const RESYNC_MS = Number(params.get("resync") ?? 60) * 1000;
 
 const statusEl = document.getElementById("status")!;
@@ -167,7 +170,13 @@ class JigUser {
         // Login bootstraps cross-signing (autoEnableCrossSigning); wait for it
         // so photonEnable doesn't race it into a second identity.
         await this.client.encryption().waitForE2eeInitializationTasks();
+        if (SHARED) this.client.photonShareLeaf();
         await this.client.photonEnable(true);
+        if (SHARED && !existing) {
+            await this.client
+                .encryption()
+                .enableRecovery(false, undefined, { onUpdate: () => {} });
+        }
 
         this.syncService = await this.client
             .syncService()
