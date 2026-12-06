@@ -90,6 +90,19 @@ function generatePassphrase(): string {
  * Each auth session gets a unique store ID
  * Returns the client, passphrase, and storeId to be saved with the session
  */
+/**
+ * Hadron with one MLS leaf per user (virtual clients), for a browser
+ * profile that asks for it (`localStorage["hadron.shared"] = "1"`). Before
+ * anything touches MLS or recovery: setting recovery up is what gives the
+ * leaf its succession key.
+ */
+function shareLeafIfAsked(client: { photonShareLeaf(): void }): void {
+    if (globalThis.localStorage?.getItem("hadron.shared") === "1") {
+        client.photonShareLeaf();
+        console.log("hadron: one leaf per user");
+    }
+}
+
 export async function createAuthenticationClient(
     serverNameOrUrl: string,
     sessionDelegate: ClientSessionDelegate,
@@ -121,6 +134,7 @@ export async function createAuthenticationClient(
             ? builder.homeserverUrl(serverNameOrUrl)
             : builder.serverNameOrHomeserverUrl(serverNameOrUrl)
     ).build();
+    shareLeafIfAsked(client);
 
     return { client, passphrase, storeId };
 }
@@ -159,6 +173,7 @@ export async function restoreClient(
     });
 
     const client = await builder.homeserverUrl(session.homeserverUrl).build();
+    shareLeafIfAsked(client);
 
     console.log("Restoring session...");
     await client.restoreSession(sessionWithSlidingSync);
