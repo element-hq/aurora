@@ -170,10 +170,10 @@ async function crossSign(client: ClientInterface): Promise<void> {
     for (let i = 0; i < 80 && enc.recoveryState() === RecoveryState.Unknown; i++) await new Promise((r) => setTimeout(r, 250));
     const state = enc.recoveryState();
     if (state === RecoveryState.Disabled) {
-        await enc.enableRecovery(false, "cyclotron", { onUpdate: () => {} });
+        await enc.enableRecovery(false, SecretStorageKey.newFromPassphrase("cyclotron"), { onUpdate: () => {} });
         console.info("recovery enabled");
     } else if (enc.verificationState() !== VerificationState.Verified) {
-        await enc.recover(SecretStorageKey.newFromPassphrase("cyclotron"));
+        await enc.recover("cyclotron");
         console.info("recovered: device cross-signed");
     }
 }
