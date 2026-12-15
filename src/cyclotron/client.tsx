@@ -13,7 +13,7 @@
  *
  *   /cyclotron.html?hs=http://localhost:8081&user=alice&server=synapse1&peers=@bob:synapse2,@charlie:synapse3
  *
- * The same page serves the photon, boson and lepton builds (`arch=`).
+ * The same page serves the photon, boson, hadron and lepton builds (`arch=`).
  */
 
 import React, { useEffect, useState } from "react";
@@ -53,7 +53,9 @@ const SERVER = params.get("server") ?? "synapse1";
 const PEERS = (params.get("peers") ?? "").split(",").filter(Boolean);
 const MXID = `@${USER}:${SERVER}`;
 
-type Arch = "photon" | "boson" | "lepton";
+type Arch = "photon" | "boson" | "hadron" | "lepton";
+/** The worlds whose rooms are carried by an MLS group. */
+const hasMls = (arch: Arch) => arch === "boson" || arch === "hadron";
 /** Which world this bundle was built for; the playground passes it. */
 const ARCH = (params.get("arch") ?? "photon") as Arch;
 
@@ -179,9 +181,10 @@ async function crossSign(client: ClientInterface): Promise<void> {
  * The room this pane shows: the one the playground points at (the room the
  * creator's pane shows), else the first we are joined to or invited to.
  */
-function currentRoom(client: ClientInterface, focus?: string): RoomInterface | undefined {
+function currentRoom(client: ClientInterface, focus?: string, devices?: string): RoomInterface | undefined {
+    // Hadron: the user's device group is a room too, but never the room shown.
     const live = (r?: RoomInterface | null) =>
-        r && (r.membership() === Membership.Joined || r.membership() === Membership.Invited) ? r : undefined;
+        r && r.id() !== devices && (r.membership() === Membership.Joined || r.membership() === Membership.Invited) ? r : undefined;
     // With a focus room we are not in (yet), show nothing rather than an
     // older room: an invite is probably on its way.
     return focus ? live(client.getRoom(focus)) : client.rooms().find((r) => live(r));
@@ -190,7 +193,7 @@ function currentRoom(client: ClientInterface, focus?: string): RoomInterface | u
 async function exportRoom(client: ClientInterface, arch: Arch, roomId: string) {
     const c = client as unknown as Record<string, (id: string) => Promise<string>>;
     const dagJson = arch === "lepton" ? await c.leptonExportRoom?.(roomId) : await c.photonExportRoom?.(roomId);
-    const mlsJson = arch === "boson" ? await c.photonExportMls?.(roomId) : undefined;
+    const mlsJson = hasMls(arch) ? await c.photonExportMls?.(roomId) : undefined;
     const dag = dagJson ? JSON.parse(dagJson) : undefined;
     // Photon wires carry no event id; the export lists them beside.
     if (dag?.event_ids) dag.events = dag.events.map((e: object, i: number) => ({ event_id: dag.event_ids[i], ...e }));
@@ -284,7 +287,12 @@ function Pane() {
             if (busy) return;
             busy = true;
             try {
-                const r = currentRoom(client, focus);
+                // Hadron: the user's device group, drawn beside the room's.
+                const c = client as unknown as { photonDeviceGroup?: () => Promise<string | undefined>; photonExportMls?: (id: string) => Promise<string | undefined> };
+                const devicesId = arch === "hadron" ? await c.photonDeviceGroup?.().catch(() => undefined) : undefined;
+                const devicesJson = devicesId ? await c.photonExportMls?.(devicesId).catch(() => undefined) : undefined;
+                const devices = devicesJson ? JSON.parse(devicesJson) : undefined;
+                const r = currentRoom(client, focus, devicesId);
                 const key = r ? `${r.id()}/${Membership[r.membership()]}` : undefined;
                 if (key !== roomKey) {
                     vm?.dispose?.();
@@ -299,7 +307,7 @@ function Pane() {
                     if (r.membership() === Membership.Joined) ms = await members(r).catch(() => []);
                     exported = await exportRoom(client, arch, r.id()).catch(() => ({}));
                     const mls = exported.mls as { vanilla_mls?: boolean } | undefined;
-                    setKind(arch !== "boson" ? undefined : mls ? (mls.vanilla_mls ? "vanilla MLS" : "DMLS") : undefined);
+                    setKind(!hasMls(arch) ? undefined : mls ? (mls.vanilla_mls ? "vanilla MLS" : "DMLS") : undefined);
                     resolved = membersFromDag(exported.dag as Parameters<typeof membersFromDag>[0]);
                 }
                 // Buttons act on the SDK's view of the room (what the server
@@ -309,7 +317,7 @@ function Pane() {
                 // membership moved (photon members arrive over the DAG).
                 if (JSON.stringify(ms) !== JSON.stringify(memberList)) vm?.getSnapshot().memberListViewModel.reload();
                 setMemberList(ms);
-                report({ status, roomId: r?.id(), membership: r ? Membership[r.membership()] : undefined, members: ms, resolved, ...exported, error });
+                report({ status, roomId: r?.id(), membership: r ? Membership[r.membership()] : undefined, members: ms, resolved, ...exported, devices, error });
             } finally {
                 busy = false;
             }
@@ -340,7 +348,7 @@ function Pane() {
     const createRoom = run("create", async () => {
         const c = client as unknown as Record<string, (...a: unknown[]) => Promise<string>>;
         const id = arch === "lepton" ? await c.leptonCreateRoom("Cyclotron", [])
-            : arch === "boson" ? await c.photonCreateRoomWith("Cyclotron", vanilla)
+            : hasMls(arch) ? await c.photonCreateRoomWith("Cyclotron", vanilla)
             : await c.photonCreateRoom("Cyclotron");
         setFocus(id);
     });
@@ -354,7 +362,7 @@ function Pane() {
                 <span className="cy_status">{status}</span>
                 {joined && kind && <span className="cy_status" title="how this room's group is run">{kind}</span>}
                 {client && !joined && <button type="button" onClick={createRoom}>new room</button>}
-                {client && !joined && arch === "boson" && <label title="sequenced by the arbiter: no forks, membership frozen without it"><input type="checkbox" checked={vanilla} onChange={(e) => setVanilla(e.target.checked)} /> vanilla MLS</label>}
+                {client && !joined && hasMls(arch) && <label title="sequenced by the arbiter: no forks, membership frozen without it"><input type="checkbox" checked={vanilla} onChange={(e) => setVanilla(e.target.checked)} /> vanilla MLS</label>}
                 {joined && PEERS.filter((p) => !present.has(p)).map((p) => (
                     <button type="button" key={p} onClick={run("invite", () => room!.inviteUserById(p))}>invite {p.split(":")[0]}</button>
                 ))}
