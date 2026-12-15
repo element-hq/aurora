@@ -1831,14 +1831,6 @@ export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable(
 /**
  * @returns {number}
  */
-export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_mls() {
-    const ret = wasm.ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_mls();
-    return ret;
-}
-
-/**
- * @returns {number}
- */
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_room() {
     const ret = wasm.ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_room();
     return ret;
@@ -1849,14 +1841,6 @@ export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_
  */
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync() {
     const ret = wasm.ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync();
-    return ret;
-}
-
-/**
- * @returns {number}
- */
-export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_rotate_leaf() {
-    const ret = wasm.ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_rotate_leaf();
     return ret;
 }
 
@@ -8885,18 +8869,6 @@ export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_enable(ptr, r
  * @param {Uint8Array} room_id
  * @returns {bigint}
  */
-export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_export_mls(ptr, room_id) {
-    const ptr0 = passArray8ToWasm0(room_id, wasm.__wbindgen_malloc);
-    const len0 = WASM_VECTOR_LEN;
-    const ret = wasm.ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_export_mls(ptr, ptr0, len0);
-    return BigInt.asUintN(64, ret);
-}
-
-/**
- * @param {bigint} ptr
- * @param {Uint8Array} room_id
- * @returns {bigint}
- */
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_export_room(ptr, room_id) {
     const ptr0 = passArray8ToWasm0(room_id, wasm.__wbindgen_malloc);
     const len0 = WASM_VECTOR_LEN;
@@ -8910,18 +8882,6 @@ export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_export_room(p
  */
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_resync(ptr) {
     const ret = wasm.ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_resync(ptr);
-    return BigInt.asUintN(64, ret);
-}
-
-/**
- * @param {bigint} ptr
- * @param {Uint8Array} room_id
- * @returns {bigint}
- */
-export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_rotate_leaf(ptr, room_id) {
-    const ptr0 = passArray8ToWasm0(room_id, wasm.__wbindgen_malloc);
-    const len0 = WASM_VECTOR_LEN;
-    const ret = wasm.ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_rotate_leaf(ptr, ptr0, len0);
     return BigInt.asUintN(64, ret);
 }
 
@@ -17670,32 +17630,32 @@ function __wbg_get_imports() {
             return ret;
         },
         __wbindgen_generic_0000000000000001: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 13607, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 13586, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen__convert__closures_____invoke__ha2433df034f3ceed);
             return ret;
         },
         __wbindgen_generic_0000000000000002: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [NamedExternref("Event")], shim_idx: 7428, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [NamedExternref("Event")], shim_idx: 7405, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen__convert__closures_____invoke__hfc6bb30ea0947f00);
             return ret;
         },
         __wbindgen_generic_0000000000000003: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [NamedExternref("IDBVersionChangeEvent")], shim_idx: 6719, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
-            const ret = makeMutClosure(arg0, arg1, wasm_bindgen__convert__closures_____invoke__h34b583a3f9dbd988);
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [NamedExternref("IDBVersionChangeEvent")], shim_idx: 6564, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
+            const ret = makeMutClosure(arg0, arg1, wasm_bindgen__convert__closures_____invoke__h08d28320f3fff14a);
             return ret;
         },
         __wbindgen_generic_0000000000000004: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 11747, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 11722, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen__convert__closures_____invoke__h37d0e43a1f21d07b);
             return ret;
         },
         __wbindgen_generic_0000000000000005: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 7427, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 7404, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen__convert__closures_____invoke__hf3f004d8b9ff07eb);
             return ret;
         },
         __wbindgen_generic_0000000000000006: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 7791, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 7768, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen__convert__closures_____invoke__h2e011fd57e6df082);
             return ret;
         },
@@ -17768,8 +17728,8 @@ function wasm_bindgen__convert__closures_____invoke__ha2433df034f3ceed(arg0, arg
     }
 }
 
-function wasm_bindgen__convert__closures_____invoke__h34b583a3f9dbd988(arg0, arg1, arg2) {
-    const ret = wasm.wasm_bindgen__convert__closures_____invoke__h34b583a3f9dbd988(arg0, arg1, arg2);
+function wasm_bindgen__convert__closures_____invoke__h08d28320f3fff14a(arg0, arg1, arg2) {
+    const ret = wasm.wasm_bindgen__convert__closures_____invoke__h08d28320f3fff14a(arg0, arg1, arg2);
     if (ret[1]) {
         throw takeFromExternrefTable0(ret[0]);
     }
