@@ -16,7 +16,7 @@
  * The same page serves the photon, boson, hadron and lepton builds (`arch=`).
  */
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import ReactDOM from "react-dom/client";
 import {
     initPlatform,
@@ -53,6 +53,12 @@ const USER = params.get("user") ?? "alice";
 const SERVER = params.get("server") ?? "synapse1";
 const PEERS = (params.get("peers") ?? "").split(",").filter(Boolean);
 const MXID = `@${USER}:${SERVER}`;
+/** Which pane this is: a user may have two (two devices). */
+const PANE = params.get("pane") ?? USER;
+/** Whether this pane is logged out: it was told to log out, or it starts
+ * that way (a second device) and has not been told to log in. */
+const OUT_KEY = "cyclotron-out";
+const loggedOut = () => (localStorage.getItem(OUT_KEY) ?? (params.get("start") === "out" ? "1" : "0")) === "1";
 
 type Arch = "photon" | "boson" | "hadron" | "lepton";
 /** The worlds whose rooms are carried by an MLS group. */
@@ -71,9 +77,10 @@ const errStr = (e: unknown): string => {
  * stores are deleted on the next boot, when nothing holds them open (a
  * delete now would block on the running client). A pane in
  * another tab holds them open too: it follows via the storage event. */
-function forgetAll(): void {
+function forgetAll(out?: boolean): void {
     localStorage.clear();
     localStorage.setItem("cyclotron-forget", "1");
+    if (out !== undefined) localStorage.setItem(OUT_KEY, out ? "1" : "0");
     location.reload();
 }
 async function forgetPending(): Promise<void> {
@@ -92,7 +99,7 @@ async function tokenCheck(client: ClientInterface): Promise<void> {
 }
 
 function report(r: Record<string, unknown>) {
-    window.parent?.postMessage({ type: "cyclotron", user: USER, server: SERVER, ...r }, "*");
+    window.parent?.postMessage({ type: "cyclotron", user: USER, pane: PANE, server: SERVER, ...r }, "*");
 }
 
 async function boot(setStatusRaw: (s: string) => void): Promise<{ client: ClientInterface; arch: Arch }> {
@@ -262,8 +269,17 @@ function Pane() {
     const [error, setError] = useState<string>();
     const [focus, setFocus] = useState<string>();
     const [kind, setKind] = useState<string>();
+    const clientRef = useRef<ClientInterface | undefined>(undefined);
+    clientRef.current = client;
 
     useEffect(() => {
+        if (loggedOut()) {
+            // Whatever an earlier login left is dropped before the next.
+            void forgetPending();
+            setStatus("logged out");
+            const h = setInterval(() => report({ status: "logged out", members: [] }), 1000);
+            return () => clearInterval(h);
+        }
         boot(setStatus)
             .then((b) => { setClient(b.client); setArch(b.arch); setStatus("ready"); })
             .catch(async (e) => {
@@ -332,6 +348,12 @@ function Pane() {
         const onMsg = (m: MessageEvent) => {
             if (m.data?.cmd === "focus") setFocus(m.data.roomId || undefined);
             if (m.data?.cmd === "forget") forgetAll();
+            // Logging in again is a new device: nothing of the old one is kept.
+            if (m.data?.cmd === "login" && loggedOut()) forgetAll(false);
+            if (m.data?.cmd === "logout" && !loggedOut()) {
+                setStatus("logging out");
+                void (clientRef.current?.logout() ?? Promise.resolve()).catch((e) => console.warn("logout:", errStr(e))).then(() => forgetAll(true));
+            }
         };
         const onErr = (e: Event) => setError(String((e as CustomEvent).detail).replace(/: unknown error: /, ": "));
         const onStorage = (e: StorageEvent) => { if (e.key === "cyclotron-forget" && e.newValue) location.reload(); };
@@ -373,7 +395,7 @@ function Pane() {
                 {joined && <button type="button" onClick={run("leave", () => room!.leave())}>leave</button>}
             </div>
             {error && <div className="cy_error" title="click to dismiss" onClick={() => setError(undefined)}>{error}</div>}
-            {vm ? <div className="cy_room"><Room vm={vm} /></div> : <div className="cy_empty">{client ? "no room: start one, or wait for an invite" : ""}</div>}
+            {vm ? <div className="cy_room"><Room vm={vm} /></div> : <div className="cy_empty">{client ? "no room: start one, or wait for an invite" : status === "logged out" ? "logged out" : ""}</div>}
         </div>
     );
 }
