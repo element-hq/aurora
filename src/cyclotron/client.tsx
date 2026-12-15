@@ -24,6 +24,7 @@ import {
     Membership,
     RecoveryState,
     RoomListLoadingState,
+    SecretStorageKey,
     SyncServiceState,
     VerificationState,
     uniffiInitAsync,
@@ -172,7 +173,7 @@ async function crossSign(client: ClientInterface): Promise<void> {
         await enc.enableRecovery(false, "cyclotron", { onUpdate: () => {} });
         console.info("recovery enabled");
     } else if (enc.verificationState() !== VerificationState.Verified) {
-        await enc.recover("cyclotron");
+        await enc.recover(SecretStorageKey.newFromPassphrase("cyclotron"));
         console.info("recovered: device cross-signed");
     }
 }

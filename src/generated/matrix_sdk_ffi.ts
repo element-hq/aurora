@@ -4,9 +4,9 @@
 /* eslint-disable */
 // @ts-nocheck
 import * as wasmBundle from "./wasm-bindgen/index.js";
-import { type UniffiRustFutureContinuationCallback, type UniffiForeignFutureDroppedCallback, type UniffiForeignFutureDroppedCallbackStruct, type UniffiVTableCallbackInterfaceMatrixSdkFfiAccountDataListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiBackupStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiBackupSteadyStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiBeaconInfoListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiCallDeclineListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiClientDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiClientSessionDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiDehydratedDeviceEventListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiDuplicateKeyUploadErrorListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiEnableRecoveryProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiGeneratedQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiGrantGeneratedQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiGrantQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiIdentityStatusChangeListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiIgnoredUsersListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiKnockRequestsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiLiveLocationsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiMediaPreviewConfigListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiNotificationSettingsDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiPaginationStatusListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiProfileListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiProgressWatcher, type UniffiVTableCallbackInterfaceMatrixSdkFfiQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRecoveryStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomAccountDataListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomDirectorySearchEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomInfoListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListLoadingStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListServiceStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListServiceSyncIndicatorListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomStateEventsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSendQueueListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSendQueueRoomErrorListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSendQueueRoomUpdateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSessionVerificationControllerDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceRoomListEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceRoomListPaginationStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceRoomListSpaceListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceServiceJoinedSpacesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceServiceSpaceFiltersListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSyncListenerV2, type UniffiVTableCallbackInterfaceMatrixSdkFfiSyncNotificationListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSyncServiceStateObserver, type UniffiVTableCallbackInterfaceMatrixSdkFfiThreadListEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiThreadListPaginationStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiTimelineListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiToDeviceMessageListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiTypingNotificationsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiUnableToDecryptDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiVerificationStateListener, type UniffiForeignFutureResultRustBuffer, type UniffiForeignFutureCompleterustBuffer, type UniffiVTableCallbackInterfaceMatrixSdkFfiWidgetCapabilitiesProvider,
+import { type UniffiRustFutureContinuationCallback, type UniffiForeignFutureDroppedCallback, type UniffiForeignFutureDroppedCallbackStruct, type UniffiVTableCallbackInterfaceMatrixSdkFfiAccountDataListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiBackupStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiBackupSteadyStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiBeaconInfoListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiCallDeclineListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiClientDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiClientSessionDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiDehydratedDeviceEventListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiDuplicateKeyUploadErrorListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiEffectiveRetentionListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiEnableRecoveryProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiFullyReadEventIdListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiGeneratedQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiGrantGeneratedQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiGrantQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiIdentityStatusChangeListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiIgnoredUsersListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiInvitePermissionListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiKnockRequestsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiLiveLocationsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiMediaPreviewConfigListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiNotificationSettingsDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiPaginationStatusListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiProfileListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiProgressWatcher, type UniffiVTableCallbackInterfaceMatrixSdkFfiQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRecoveryStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomAccountDataListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomDirectorySearchEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomInfoListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListLoadingStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListServiceStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListServiceSyncIndicatorListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomMembersChangesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomMessageLikeEventsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomStateEventsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSendQueueListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSendQueueRoomErrorListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSendQueueRoomUpdateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSessionVerificationControllerDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceRoomListEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceRoomListPaginationStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceRoomListSpaceListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceServiceJoinedSpacesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceServiceSpaceFiltersListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSyncListenerV2, type UniffiVTableCallbackInterfaceMatrixSdkFfiSyncNotificationListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSyncServiceStateObserver, type UniffiVTableCallbackInterfaceMatrixSdkFfiThreadListEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiThreadListPaginationStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiTimelineListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiToDeviceMessageListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiTotalUnreadNotificationsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiTypingNotificationsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiUnableToDecryptDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiVerificationStateListener, type UniffiForeignFutureResultRustBuffer, type UniffiForeignFutureCompleterustBuffer, type UniffiVTableCallbackInterfaceMatrixSdkFfiWidgetCapabilitiesProvider,
 } from "./matrix_sdk_ffi-ffi";
-import { type OAuthAuthorizationDataLike, type RoomPowerLevelChanges, type ServerVendorInfo, type TileServerInfo, type VirtualElementCallWidgetConfig, type VirtualElementCallWidgetProperties, BackupDownloadStrategy, PaginationStatus, RoomMemberRole, SearchBackfillStrategy,
+import { type OAuthAuthorizationDataLike, type RoomPowerLevelChanges, type ServerVendorInfo, type TileServerInfo, type VirtualElementCallWidgetConfig, type VirtualElementCallWidgetProperties, BackupDownloadStrategy, PaginationStatus, QrCodeLoginSupport, RoomKeyImportError, RoomMemberRole, SearchBackfillStrategy,
 } from "./matrix_sdk";
 import { type MediaRetentionPolicy, DmRoomDefinition, EncryptionState,
 } from "./matrix_sdk_base";
@@ -23,7 +23,7 @@ import { MessageLikeEventType, RoomAccountDataEventType, StateEventType,
 import { type FfiConverter, type RustBufferAllocator, type UniffiByteArray, type UniffiDuration, type UniffiGcObject, type UniffiHandle, type UniffiObjectFactory, type UniffiReferenceHolder, type UniffiRustCallStatus, AbstractFfiConverterByteArray, Cursor, FfiConverterArray, FfiConverterArrayBuffer, FfiConverterBool, FfiConverterCallback, FfiConverterDuration, FfiConverterFloat32, FfiConverterFloat64, FfiConverterInt32, FfiConverterInt64, FfiConverterMap, FfiConverterObject, FfiConverterOptional, FfiConverterUInt16, FfiConverterUInt32, FfiConverterUInt64, FfiConverterUInt8, RustBuffer, UniffiAbstractObject, UniffiEnum, UniffiError, UniffiInternalError, UniffiResult, UniffiRustCaller, destructorGuardSymbol, pointerLiteralSymbol, uniffiCreateFfiConverterString, uniffiCreateRecord, uniffiRustCallAsync, uniffiTraitInterfaceCall, uniffiTraitInterfaceCallAsync, uniffiTraitInterfaceCallWithError, uniffiTypeNameSymbol, variantOrdinalSymbol,
 } from "@ubjs/core";
 import uniffiMatrixSdkModule from "./matrix_sdk";
-const { FfiConverterTypeBackupDownloadStrategy, FfiConverterTypeOAuthAuthorizationData, FfiConverterTypePaginationStatus, FfiConverterTypeRoomMemberRole, FfiConverterTypeRoomPowerLevelChanges, FfiConverterTypeSearchBackfillStrategy, FfiConverterTypeServerVendorInfo, FfiConverterTypeTileServerInfo, FfiConverterTypeVirtualElementCallWidgetConfig, FfiConverterTypeVirtualElementCallWidgetProperties } = uniffiMatrixSdkModule.converters;
+const { FfiConverterTypeBackupDownloadStrategy, FfiConverterTypeOAuthAuthorizationData, FfiConverterTypePaginationStatus, FfiConverterTypeQrCodeLoginSupport, FfiConverterTypeRoomKeyImportError, FfiConverterTypeRoomMemberRole, FfiConverterTypeRoomPowerLevelChanges, FfiConverterTypeSearchBackfillStrategy, FfiConverterTypeServerVendorInfo, FfiConverterTypeTileServerInfo, FfiConverterTypeVirtualElementCallWidgetConfig, FfiConverterTypeVirtualElementCallWidgetProperties } = uniffiMatrixSdkModule.converters;
 import uniffiMatrixSdkBaseModule from "./matrix_sdk_base";
 const { FfiConverterTypeDmRoomDefinition, FfiConverterTypeEncryptionState, FfiConverterTypeMediaRetentionPolicy } = uniffiMatrixSdkBaseModule.converters;
 import uniffiMatrixSdkCommonModule from "./matrix_sdk_common";
@@ -280,6 +280,26 @@ export function makeWidgetDriver(settings: WidgetSettings): WidgetDriverAndHandl
     }
 
 /**
+ * Generates a `matrix:` URI permalink to the given room alias.
+ */
+export function matrixRoomAliasPermalink(roomAlias: string): string /*throws*/ {
+    const __rb: Uint8Array = uniffiCaller.rustCallWithError(
+            /*liftError:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError),
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_func_matrix_room_alias_permalink(
+        FfiConverterString.lower(roomAlias, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+    try {
+        return FfiConverterString.lift(__rb);
+    } finally {
+        nativeModule().rustbuffer_free(__rb);
+    }
+    }
+
+/**
  * Generates a `matrix.to` permalink to the given room alias.
  */
 export function matrixToRoomAliasPermalink(roomAlias: string): string /*throws*/ {
@@ -307,6 +327,26 @@ export function matrixToUserPermalink(userId: string): string /*throws*/ {
             /*liftError:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError),
             /*caller:*/ (callStatus) => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_func_matrix_to_user_permalink(
+        FfiConverterString.lower(userId, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+    try {
+        return FfiConverterString.lift(__rb);
+    } finally {
+        nativeModule().rustbuffer_free(__rb);
+    }
+    }
+
+/**
+ * Generates a `matrix:` URI permalink to the given userID.
+ */
+export function matrixUserPermalink(userId: string): string /*throws*/ {
+    const __rb: Uint8Array = uniffiCaller.rustCallWithError(
+            /*liftError:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError),
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_func_matrix_user_permalink(
         FfiConverterString.lower(userId, nativeModule().rustbuffer_alloc),
                 callStatus);
             },
@@ -1160,7 +1200,11 @@ export type AuthDataPasswordDetails = {
     /**
      * The plaintext password.
      */
-    password: string
+    password: string,
+    /**
+     * The UIAA session token.
+     */
+    session: string
 }
 
 /**
@@ -1185,16 +1229,19 @@ const FfiConverterTypeAuthDataPasswordDetails = (() => {
         readFromCursor(c: Cursor): TypeName {
             return {
                 identifier: FfiConverterString.readFromCursor(c), 
-                password: FfiConverterString.readFromCursor(c)
+                password: FfiConverterString.readFromCursor(c), 
+                session: FfiConverterString.readFromCursor(c)
             };
         }
         writeIntoCursor(value: TypeName, c: Cursor): void {
             FfiConverterString.writeIntoCursor(value.identifier, c);
             FfiConverterString.writeIntoCursor(value.password, c);
+            FfiConverterString.writeIntoCursor(value.session, c);
         }
         allocationSize(value: TypeName): number {
             return FfiConverterString.allocationSize(value.identifier) +
-             FfiConverterString.allocationSize(value.password);
+             FfiConverterString.allocationSize(value.password) +
+             FfiConverterString.allocationSize(value.session);
             
         }
     };
@@ -12938,6 +12985,11 @@ export type EventTimelineItem = {
      * Send state of our pending redaction of this event, if any.
      */
     redactionSendState?: EventSendState,
+    /**
+     * The reason given with the redaction of this event, if any: from the
+     * server, or from our own redaction while it is still pending.
+     */
+    redactionReason?: string,
     localCreatedAt?: bigint,
     readReceipts: Map<string, Receipt>,
     origin?: EventItemOrigin,
@@ -12981,6 +13033,7 @@ const FfiConverterTypeEventTimelineItem = (() => {
                 localSendState: FfiConverterOptionalTypeEventSendState.readFromCursor(c), 
                 editSendState: FfiConverterOptionalTypeEventSendState.readFromCursor(c), 
                 redactionSendState: FfiConverterOptionalTypeEventSendState.readFromCursor(c), 
+                redactionReason: FfiConverterOptionalString.readFromCursor(c), 
                 localCreatedAt: FfiConverterOptionalUInt64.readFromCursor(c), 
                 readReceipts: FfiConverterMapStringTypeReceipt.readFromCursor(c), 
                 origin: FfiConverterOptionalTypeEventItemOrigin.readFromCursor(c), 
@@ -13004,6 +13057,7 @@ const FfiConverterTypeEventTimelineItem = (() => {
             FfiConverterOptionalTypeEventSendState.writeIntoCursor(value.localSendState, c);
             FfiConverterOptionalTypeEventSendState.writeIntoCursor(value.editSendState, c);
             FfiConverterOptionalTypeEventSendState.writeIntoCursor(value.redactionSendState, c);
+            FfiConverterOptionalString.writeIntoCursor(value.redactionReason, c);
             FfiConverterOptionalUInt64.writeIntoCursor(value.localCreatedAt, c);
             FfiConverterMapStringTypeReceipt.writeIntoCursor(value.readReceipts, c);
             FfiConverterOptionalTypeEventItemOrigin.writeIntoCursor(value.origin, c);
@@ -13026,6 +13080,7 @@ const FfiConverterTypeEventTimelineItem = (() => {
              FfiConverterOptionalTypeEventSendState.allocationSize(value.localSendState) +
              FfiConverterOptionalTypeEventSendState.allocationSize(value.editSendState) +
              FfiConverterOptionalTypeEventSendState.allocationSize(value.redactionSendState) +
+             FfiConverterOptionalString.allocationSize(value.redactionReason) +
              FfiConverterOptionalUInt64.allocationSize(value.localCreatedAt) +
              FfiConverterMapStringTypeReceipt.allocationSize(value.readReceipts) +
              FfiConverterOptionalTypeEventItemOrigin.allocationSize(value.origin) +
@@ -15505,6 +15560,182 @@ const FfiConverterTypeIgnoredUser = (() => {
 })();
 
 /**
+ * An image of an [`ImagePack`].
+ */
+export type ImagePackImage = {
+    /**
+     * The shortcode of the image, unique within its pack.
+     */
+    shortcode: string,
+    /**
+     * The `mxc://` URL of the image.
+     */
+    url: string,
+    /**
+     * A textual description of the image, falling back to its shortcode as
+     * the spec recommends. To be used as the `alt` of emoticons and the
+     * `body` of stickers.
+     */
+    body: string,
+    /**
+     * Metadata about the image, to be used as the `info` of the `m.sticker`
+     * events it's sent as.
+     */
+    info?: ImageInfo
+}
+
+/**
+ * Generated factory for {@link ImagePackImage} record objects.
+ */
+export const ImagePackImage = (() => {
+    const defaults = () => ({
+    });
+    const create = (() => {
+        return uniffiCreateRecord<ImagePackImage, ReturnType<typeof defaults>>(defaults);
+    })();
+    return Object.freeze({
+        create,
+        new: create,
+        defaults: () => Object.freeze(defaults()) as Partial<ImagePackImage>,
+    });
+})();
+
+const FfiConverterTypeImagePackImage = (() => {
+    type TypeName = ImagePackImage;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            return {
+                shortcode: FfiConverterString.readFromCursor(c), 
+                url: FfiConverterString.readFromCursor(c), 
+                body: FfiConverterString.readFromCursor(c), 
+                info: FfiConverterOptionalTypeImageInfo.readFromCursor(c)
+            };
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            FfiConverterString.writeIntoCursor(value.shortcode, c);
+            FfiConverterString.writeIntoCursor(value.url, c);
+            FfiConverterString.writeIntoCursor(value.body, c);
+            FfiConverterOptionalTypeImageInfo.writeIntoCursor(value.info, c);
+        }
+        allocationSize(value: TypeName): number {
+            return FfiConverterString.allocationSize(value.shortcode) +
+             FfiConverterString.allocationSize(value.url) +
+             FfiConverterString.allocationSize(value.body) +
+             FfiConverterOptionalTypeImageInfo.allocationSize(value.info);
+            
+        }
+    };
+    return new FFIConverter();
+})();
+
+/**
+ * An image pack, holding custom emoticons and/or stickers.
+ */
+export type ImagePack = {
+    /**
+     * The room the pack is defined in.
+     */
+    roomId: string,
+    /**
+     * The state key of the pack's state event, identifying it within its
+     * room.
+     */
+    stateKey: string,
+    /**
+     * The name to display for the pack: its own display name if it has one,
+     * otherwise the name of its room. `None` only if neither has a name.
+     */
+    displayName?: string,
+    /**
+     * The `mxc://` URL of the avatar to display for the pack: its own avatar
+     * if it has one, otherwise the avatar of its room. `None` only if neither
+     * has an avatar.
+     */
+    avatarUrl?: string,
+    /**
+     * Whether the pack's images can be used as inline emoticons.
+     */
+    isEmoticonPack: boolean,
+    /**
+     * Whether the pack's images can be sent as stickers.
+     */
+    isStickerPack: boolean,
+    /**
+     * Whether the user enabled the pack globally, making it usable in all
+     * the rooms.
+     */
+    isEnabledGlobally: boolean,
+    /**
+     * An attribution for the pack, crediting its original author or source
+     * for example.
+     */
+    attribution?: string,
+    /**
+     * The pack's images.
+     */
+    images: Array<ImagePackImage>
+}
+
+/**
+ * Generated factory for {@link ImagePack} record objects.
+ */
+export const ImagePack = (() => {
+    const defaults = () => ({
+    });
+    const create = (() => {
+        return uniffiCreateRecord<ImagePack, ReturnType<typeof defaults>>(defaults);
+    })();
+    return Object.freeze({
+        create,
+        new: create,
+        defaults: () => Object.freeze(defaults()) as Partial<ImagePack>,
+    });
+})();
+
+const FfiConverterTypeImagePack = (() => {
+    type TypeName = ImagePack;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            return {
+                roomId: FfiConverterString.readFromCursor(c), 
+                stateKey: FfiConverterString.readFromCursor(c), 
+                displayName: FfiConverterOptionalString.readFromCursor(c), 
+                avatarUrl: FfiConverterOptionalString.readFromCursor(c), 
+                isEmoticonPack: FfiConverterBool.readFromCursor(c), 
+                isStickerPack: FfiConverterBool.readFromCursor(c), 
+                isEnabledGlobally: FfiConverterBool.readFromCursor(c), 
+                attribution: FfiConverterOptionalString.readFromCursor(c), 
+                images: FfiConverterSequenceTypeImagePackImage.readFromCursor(c)
+            };
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            FfiConverterString.writeIntoCursor(value.roomId, c);
+            FfiConverterString.writeIntoCursor(value.stateKey, c);
+            FfiConverterOptionalString.writeIntoCursor(value.displayName, c);
+            FfiConverterOptionalString.writeIntoCursor(value.avatarUrl, c);
+            FfiConverterBool.writeIntoCursor(value.isEmoticonPack, c);
+            FfiConverterBool.writeIntoCursor(value.isStickerPack, c);
+            FfiConverterBool.writeIntoCursor(value.isEnabledGlobally, c);
+            FfiConverterOptionalString.writeIntoCursor(value.attribution, c);
+            FfiConverterSequenceTypeImagePackImage.writeIntoCursor(value.images, c);
+        }
+        allocationSize(value: TypeName): number {
+            return FfiConverterString.allocationSize(value.roomId) +
+             FfiConverterString.allocationSize(value.stateKey) +
+             FfiConverterOptionalString.allocationSize(value.displayName) +
+             FfiConverterOptionalString.allocationSize(value.avatarUrl) +
+             FfiConverterBool.allocationSize(value.isEmoticonPack) +
+             FfiConverterBool.allocationSize(value.isStickerPack) +
+             FfiConverterBool.allocationSize(value.isEnabledGlobally) +
+             FfiConverterOptionalString.allocationSize(value.attribution) +
+             FfiConverterSequenceTypeImagePackImage.allocationSize(value.images);
+            
+        }
+    };
+    return new FFIConverter();
+})();
+
+/**
  * A set of actions to perform for a knock request.
  */
 export interface KnockRequestActionsLike {
@@ -17043,6 +17274,65 @@ const FfiConverterTypeMediaPreviewConfig = (() => {
 })();
 
 /**
+ * A batch of the rooms the current user shares with another user.
+ */
+export type MutualRooms = {
+    /**
+     * The total number of shared rooms, across all batches.
+     */
+    count: bigint,
+    /**
+     * The IDs of the shared rooms in this batch.
+     */
+    joined: Array<string>,
+    /**
+     * The token to pass as `from` to get the next batch, if there is one.
+     */
+    nextBatch?: string
+}
+
+/**
+ * Generated factory for {@link MutualRooms} record objects.
+ */
+export const MutualRooms = (() => {
+    const defaults = () => ({
+    });
+    const create = (() => {
+        return uniffiCreateRecord<MutualRooms, ReturnType<typeof defaults>>(defaults);
+    })();
+    return Object.freeze({
+        create,
+        new: create,
+        defaults: () => Object.freeze(defaults()) as Partial<MutualRooms>,
+    });
+})();
+
+const FfiConverterTypeMutualRooms = (() => {
+    type TypeName = MutualRooms;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            return {
+                count: FfiConverterUInt64.readFromCursor(c), 
+                joined: FfiConverterSequenceString.readFromCursor(c), 
+                nextBatch: FfiConverterOptionalString.readFromCursor(c)
+            };
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            FfiConverterUInt64.writeIntoCursor(value.count, c);
+            FfiConverterSequenceString.writeIntoCursor(value.joined, c);
+            FfiConverterOptionalString.writeIntoCursor(value.nextBatch, c);
+        }
+        allocationSize(value: TypeName): number {
+            return FfiConverterUInt64.allocationSize(value.count) +
+             FfiConverterSequenceString.allocationSize(value.joined) +
+             FfiConverterOptionalString.allocationSize(value.nextBatch);
+            
+        }
+    };
+    return new FFIConverter();
+})();
+
+/**
  * Timeouts applied by a `NotificationClient` while fetching the content of
  * notifications.
  */
@@ -17329,7 +17619,12 @@ export type NotificationRoomInfo = {
     isEncrypted?: boolean,
     isDirect: boolean,
     isSpace: boolean,
-    isDm: boolean
+    isDm: boolean,
+    /**
+     * Whether the current user is allowed to send an `m.room.message` event
+     * in the room, according to the room's power levels.
+     */
+    canSendMessage: boolean
 }
 
 /**
@@ -17364,7 +17659,8 @@ const FfiConverterTypeNotificationRoomInfo = (() => {
                 isEncrypted: FfiConverterOptionalBoolean.readFromCursor(c), 
                 isDirect: FfiConverterBool.readFromCursor(c), 
                 isSpace: FfiConverterBool.readFromCursor(c), 
-                isDm: FfiConverterBool.readFromCursor(c)
+                isDm: FfiConverterBool.readFromCursor(c), 
+                canSendMessage: FfiConverterBool.readFromCursor(c)
             };
         }
         writeIntoCursor(value: TypeName, c: Cursor): void {
@@ -17380,6 +17676,7 @@ const FfiConverterTypeNotificationRoomInfo = (() => {
             FfiConverterBool.writeIntoCursor(value.isDirect, c);
             FfiConverterBool.writeIntoCursor(value.isSpace, c);
             FfiConverterBool.writeIntoCursor(value.isDm, c);
+            FfiConverterBool.writeIntoCursor(value.canSendMessage, c);
         }
         allocationSize(value: TypeName): number {
             return FfiConverterString.allocationSize(value.displayName) +
@@ -17393,7 +17690,8 @@ const FfiConverterTypeNotificationRoomInfo = (() => {
              FfiConverterOptionalBoolean.allocationSize(value.isEncrypted) +
              FfiConverterBool.allocationSize(value.isDirect) +
              FfiConverterBool.allocationSize(value.isSpace) +
-             FfiConverterBool.allocationSize(value.isDm);
+             FfiConverterBool.allocationSize(value.isDm) +
+             FfiConverterBool.allocationSize(value.canSendMessage);
             
         }
     };
@@ -17620,7 +17918,11 @@ export type OAuthCrossSigningResetInfo = {
     /**
      * The URL where the user can approve the reset of the cross-signing keys.
      */
-    approvalUrl: string
+    approvalUrl: string,
+    /**
+     * The UIAA session token.
+     */
+    session: string
 }
 
 /**
@@ -17636,6 +17938,21 @@ export const OAuthCrossSigningResetInfo = (() => {
         create,
         new: create,
         defaults: () => Object.freeze(defaults()) as Partial<OAuthCrossSigningResetInfo>,
+        asAuthData(self_: OAuthCrossSigningResetInfo): AuthData {
+    const __rb: Uint8Array = uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_oauthcrosssigningresetinfo_as_auth_data(
+                FfiConverterTypeOAuthCrossSigningResetInfo.lower(self_, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+    try {
+        return FfiConverterTypeAuthData.lift(__rb);
+    } finally {
+        nativeModule().rustbuffer_free(__rb);
+    }
+        },
     });
 })();
 
@@ -17644,14 +17961,17 @@ const FfiConverterTypeOAuthCrossSigningResetInfo = (() => {
     class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
         readFromCursor(c: Cursor): TypeName {
             return {
-                approvalUrl: FfiConverterString.readFromCursor(c)
+                approvalUrl: FfiConverterString.readFromCursor(c), 
+                session: FfiConverterString.readFromCursor(c)
             };
         }
         writeIntoCursor(value: TypeName, c: Cursor): void {
             FfiConverterString.writeIntoCursor(value.approvalUrl, c);
+            FfiConverterString.writeIntoCursor(value.session, c);
         }
         allocationSize(value: TypeName): number {
-            return FfiConverterString.allocationSize(value.approvalUrl);
+            return FfiConverterString.allocationSize(value.approvalUrl) +
+             FfiConverterString.allocationSize(value.session);
             
         }
     };
@@ -18358,6 +18678,100 @@ const FfiConverterTypePredecessorRoom = (() => {
     return new FFIConverter();
 })();
 
+export enum PresenceState {
+    Online,
+    Offline,
+    Unavailable
+}
+
+const FfiConverterTypePresenceState = (() => {
+    type TypeName = PresenceState;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            switch (c.readI32()) {
+                case 1: return PresenceState.Online;
+                case 2: return PresenceState.Offline;
+                case 3: return PresenceState.Unavailable;
+                default: throw new UniffiInternalError.UnexpectedEnumCase();
+            }
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            switch (value) {
+                case PresenceState.Online: return c.writeI32(1);
+                case PresenceState.Offline: return c.writeI32(2);
+                case PresenceState.Unavailable: return c.writeI32(3);
+            }
+        }
+        allocationSize(value: TypeName): number {
+            return 4;
+        }
+    }
+    return new FFIConverter();
+})();
+
+/**
+ * A user's presence, as reported by the homeserver.
+ */
+export type PresenceInfo = {
+    presence: PresenceState,
+    /**
+     * The user's status message, if they set one.
+     */
+    statusMsg?: string,
+    /**
+     * Whether the user is currently active.
+     */
+    currentlyActive?: boolean,
+    /**
+     * How long ago, in milliseconds, the user last performed an action.
+     */
+    lastActiveAgoMs?: bigint
+}
+
+/**
+ * Generated factory for {@link PresenceInfo} record objects.
+ */
+export const PresenceInfo = (() => {
+    const defaults = () => ({
+    });
+    const create = (() => {
+        return uniffiCreateRecord<PresenceInfo, ReturnType<typeof defaults>>(defaults);
+    })();
+    return Object.freeze({
+        create,
+        new: create,
+        defaults: () => Object.freeze(defaults()) as Partial<PresenceInfo>,
+    });
+})();
+
+const FfiConverterTypePresenceInfo = (() => {
+    type TypeName = PresenceInfo;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            return {
+                presence: FfiConverterTypePresenceState.readFromCursor(c), 
+                statusMsg: FfiConverterOptionalString.readFromCursor(c), 
+                currentlyActive: FfiConverterOptionalBoolean.readFromCursor(c), 
+                lastActiveAgoMs: FfiConverterOptionalUInt64.readFromCursor(c)
+            };
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            FfiConverterTypePresenceState.writeIntoCursor(value.presence, c);
+            FfiConverterOptionalString.writeIntoCursor(value.statusMsg, c);
+            FfiConverterOptionalBoolean.writeIntoCursor(value.currentlyActive, c);
+            FfiConverterOptionalUInt64.writeIntoCursor(value.lastActiveAgoMs, c);
+        }
+        allocationSize(value: TypeName): number {
+            return FfiConverterTypePresenceState.allocationSize(value.presence) +
+             FfiConverterOptionalString.allocationSize(value.statusMsg) +
+             FfiConverterOptionalBoolean.allocationSize(value.currentlyActive) +
+             FfiConverterOptionalUInt64.allocationSize(value.lastActiveAgoMs);
+            
+        }
+    };
+    return new FFIConverter();
+})();
+
 export type PusherIdentifiers = {
     pushkey: string,
     appId: string
@@ -18420,7 +18834,12 @@ export type RequestConfig = {
     /**
      * Base delay between retries.
      */
-    maxRetryTime?: bigint
+    maxRetryTime?: bigint,
+    /**
+     * Timeout for each read operation in milliseconds, which resets after a
+     * successful read. Defaults to 60 seconds.
+     */
+    readTimeout?: bigint
 }
 
 /**
@@ -18428,6 +18847,7 @@ export type RequestConfig = {
  */
 export const RequestConfig = (() => {
     const defaults = () => ({
+        readTimeout: undefined
     });
     const create = (() => {
         return uniffiCreateRecord<RequestConfig, ReturnType<typeof defaults>>(defaults);
@@ -18447,7 +18867,8 @@ const FfiConverterTypeRequestConfig = (() => {
                 retryLimit: FfiConverterOptionalUInt64.readFromCursor(c), 
                 timeout: FfiConverterOptionalUInt64.readFromCursor(c), 
                 maxConcurrentRequests: FfiConverterOptionalUInt64.readFromCursor(c), 
-                maxRetryTime: FfiConverterOptionalUInt64.readFromCursor(c)
+                maxRetryTime: FfiConverterOptionalUInt64.readFromCursor(c), 
+                readTimeout: FfiConverterOptionalUInt64.readFromCursor(c)
             };
         }
         writeIntoCursor(value: TypeName, c: Cursor): void {
@@ -18455,12 +18876,68 @@ const FfiConverterTypeRequestConfig = (() => {
             FfiConverterOptionalUInt64.writeIntoCursor(value.timeout, c);
             FfiConverterOptionalUInt64.writeIntoCursor(value.maxConcurrentRequests, c);
             FfiConverterOptionalUInt64.writeIntoCursor(value.maxRetryTime, c);
+            FfiConverterOptionalUInt64.writeIntoCursor(value.readTimeout, c);
         }
         allocationSize(value: TypeName): number {
             return FfiConverterOptionalUInt64.allocationSize(value.retryLimit) +
              FfiConverterOptionalUInt64.allocationSize(value.timeout) +
              FfiConverterOptionalUInt64.allocationSize(value.maxConcurrentRequests) +
-             FfiConverterOptionalUInt64.allocationSize(value.maxRetryTime);
+             FfiConverterOptionalUInt64.allocationSize(value.maxRetryTime) +
+             FfiConverterOptionalUInt64.allocationSize(value.readTimeout);
+            
+        }
+    };
+    return new FFIConverter();
+})();
+
+/**
+ * Overrides of the client's request config for a single request.
+ *
+ * Fields that are not set keep the values of the client's request config.
+ */
+export type RequestConfigOverride = {
+    /**
+     * Max number of retries. `0` disables retries.
+     */
+    retryLimit?: bigint,
+    /**
+     * Timeout for a single attempt of the request, in milliseconds.
+     */
+    timeout?: bigint
+}
+
+/**
+ * Generated factory for {@link RequestConfigOverride} record objects.
+ */
+export const RequestConfigOverride = (() => {
+    const defaults = () => ({
+    });
+    const create = (() => {
+        return uniffiCreateRecord<RequestConfigOverride, ReturnType<typeof defaults>>(defaults);
+    })();
+    return Object.freeze({
+        create,
+        new: create,
+        defaults: () => Object.freeze(defaults()) as Partial<RequestConfigOverride>,
+    });
+})();
+
+const FfiConverterTypeRequestConfigOverride = (() => {
+    type TypeName = RequestConfigOverride;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            return {
+                retryLimit: FfiConverterOptionalUInt64.readFromCursor(c), 
+                timeout: FfiConverterOptionalUInt64.readFromCursor(c)
+            };
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            FfiConverterOptionalUInt64.writeIntoCursor(value.retryLimit, c);
+            FfiConverterOptionalUInt64.writeIntoCursor(value.timeout, c);
+        }
+        allocationSize(value: TypeName): number {
+            return FfiConverterOptionalUInt64.allocationSize(value.retryLimit) +
+             FfiConverterOptionalUInt64.allocationSize(value.timeout);
             
         }
     };
@@ -18513,6 +18990,227 @@ const FfiConverterTypeResolvedRoomAlias = (() => {
         allocationSize(value: TypeName): number {
             return FfiConverterString.allocationSize(value.roomId) +
              FfiConverterSequenceString.allocationSize(value.servers);
+            
+        }
+    };
+    return new FFIConverter();
+})();
+
+/**
+ * A message retention policy
+ * ([MSC1763](https://github.com/matrix-org/matrix-spec-proposals/pull/1763)).
+ */
+export type RoomRetentionPolicy = {
+    /**
+     * The minimum amount of time messages should be kept, if any.
+     */
+    minLifetime?: number,
+    /**
+     * The maximum amount of time messages should be kept, if any.
+     */
+    maxLifetime?: number
+}
+
+/**
+ * Generated factory for {@link RoomRetentionPolicy} record objects.
+ */
+export const RoomRetentionPolicy = (() => {
+    const defaults = () => ({
+    });
+    const create = (() => {
+        return uniffiCreateRecord<RoomRetentionPolicy, ReturnType<typeof defaults>>(defaults);
+    })();
+    return Object.freeze({
+        create,
+        new: create,
+        defaults: () => Object.freeze(defaults()) as Partial<RoomRetentionPolicy>,
+    });
+})();
+
+const FfiConverterTypeRoomRetentionPolicy = (() => {
+    type TypeName = RoomRetentionPolicy;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            return {
+                minLifetime: FfiConverterOptionalDuration.readFromCursor(c), 
+                maxLifetime: FfiConverterOptionalDuration.readFromCursor(c)
+            };
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            FfiConverterOptionalDuration.writeIntoCursor(value.minLifetime, c);
+            FfiConverterOptionalDuration.writeIntoCursor(value.maxLifetime, c);
+        }
+        allocationSize(value: TypeName): number {
+            return FfiConverterOptionalDuration.allocationSize(value.minLifetime) +
+             FfiConverterOptionalDuration.allocationSize(value.maxLifetime);
+            
+        }
+    };
+    return new FFIConverter();
+})();
+
+/**
+ * Global limits for the per-room retention policy lifetimes.
+ */
+export type RetentionLifetimeLimits = {
+    /**
+     * The minimum accepted value for this limit.
+     */
+    min?: number,
+    /**
+     * The maximum accepted value for this limit.
+     */
+    max?: number
+}
+
+/**
+ * Generated factory for {@link RetentionLifetimeLimits} record objects.
+ */
+export const RetentionLifetimeLimits = (() => {
+    const defaults = () => ({
+    });
+    const create = (() => {
+        return uniffiCreateRecord<RetentionLifetimeLimits, ReturnType<typeof defaults>>(defaults);
+    })();
+    return Object.freeze({
+        create,
+        new: create,
+        defaults: () => Object.freeze(defaults()) as Partial<RetentionLifetimeLimits>,
+    });
+})();
+
+const FfiConverterTypeRetentionLifetimeLimits = (() => {
+    type TypeName = RetentionLifetimeLimits;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            return {
+                min: FfiConverterOptionalDuration.readFromCursor(c), 
+                max: FfiConverterOptionalDuration.readFromCursor(c)
+            };
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            FfiConverterOptionalDuration.writeIntoCursor(value.min, c);
+            FfiConverterOptionalDuration.writeIntoCursor(value.max, c);
+        }
+        allocationSize(value: TypeName): number {
+            return FfiConverterOptionalDuration.allocationSize(value.min) +
+             FfiConverterOptionalDuration.allocationSize(value.max);
+            
+        }
+    };
+    return new FFIConverter();
+})();
+
+/**
+ * Limits to apply to policies defined by `m.room.retention` state events.
+ */
+export type RetentionLimits = {
+    /**
+     * Limits to apply to the minimum lifetime of `m.room.retention` policies.
+     */
+    minLifetime?: RetentionLifetimeLimits,
+    /**
+     * Limits to apply to the maximum lifetime of `m.room.retention` policies.
+     */
+    maxLifetime?: RetentionLifetimeLimits
+}
+
+/**
+ * Generated factory for {@link RetentionLimits} record objects.
+ */
+export const RetentionLimits = (() => {
+    const defaults = () => ({
+    });
+    const create = (() => {
+        return uniffiCreateRecord<RetentionLimits, ReturnType<typeof defaults>>(defaults);
+    })();
+    return Object.freeze({
+        create,
+        new: create,
+        defaults: () => Object.freeze(defaults()) as Partial<RetentionLimits>,
+    });
+})();
+
+const FfiConverterTypeRetentionLimits = (() => {
+    type TypeName = RetentionLimits;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            return {
+                minLifetime: FfiConverterOptionalTypeRetentionLifetimeLimits.readFromCursor(c), 
+                maxLifetime: FfiConverterOptionalTypeRetentionLifetimeLimits.readFromCursor(c)
+            };
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            FfiConverterOptionalTypeRetentionLifetimeLimits.writeIntoCursor(value.minLifetime, c);
+            FfiConverterOptionalTypeRetentionLifetimeLimits.writeIntoCursor(value.maxLifetime, c);
+        }
+        allocationSize(value: TypeName): number {
+            return FfiConverterOptionalTypeRetentionLifetimeLimits.allocationSize(value.minLifetime) +
+             FfiConverterOptionalTypeRetentionLifetimeLimits.allocationSize(value.maxLifetime);
+            
+        }
+    };
+    return new FFIConverter();
+})();
+
+/**
+ * The server's message retention policy configuration.
+ *
+ * See
+ * [MSC1763](https://github.com/matrix-org/matrix-spec-proposals/pull/1763)
+ * for more info.
+ */
+export type RetentionConfiguration = {
+    /**
+     * The server's default retention policy (`"*"`), if any.
+     */
+    defaultPolicy?: RoomRetentionPolicy,
+    /**
+     * Map between a room ID and the per-room override the server defines for
+     * that room.
+     */
+    roomPolicies: Map<string, RoomRetentionPolicy>,
+    /**
+     * Limits to apply to policies defined by `m.room.retention` state events.
+     */
+    limits: RetentionLimits
+}
+
+/**
+ * Generated factory for {@link RetentionConfiguration} record objects.
+ */
+export const RetentionConfiguration = (() => {
+    const defaults = () => ({
+    });
+    const create = (() => {
+        return uniffiCreateRecord<RetentionConfiguration, ReturnType<typeof defaults>>(defaults);
+    })();
+    return Object.freeze({
+        create,
+        new: create,
+        defaults: () => Object.freeze(defaults()) as Partial<RetentionConfiguration>,
+    });
+})();
+
+const FfiConverterTypeRetentionConfiguration = (() => {
+    type TypeName = RetentionConfiguration;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            return {
+                defaultPolicy: FfiConverterOptionalTypeRoomRetentionPolicy.readFromCursor(c), 
+                roomPolicies: FfiConverterMapStringTypeRoomRetentionPolicy.readFromCursor(c), 
+                limits: FfiConverterTypeRetentionLimits.readFromCursor(c)
+            };
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            FfiConverterOptionalTypeRoomRetentionPolicy.writeIntoCursor(value.defaultPolicy, c);
+            FfiConverterMapStringTypeRoomRetentionPolicy.writeIntoCursor(value.roomPolicies, c);
+            FfiConverterTypeRetentionLimits.writeIntoCursor(value.limits, c);
+        }
+        allocationSize(value: TypeName): number {
+            return FfiConverterOptionalTypeRoomRetentionPolicy.allocationSize(value.defaultPolicy) +
+             FfiConverterMapStringTypeRoomRetentionPolicy.allocationSize(value.roomPolicies) +
+             FfiConverterTypeRetentionLimits.allocationSize(value.limits);
             
         }
     };
@@ -19894,10 +20592,6 @@ export type RoomInfo = {
      */
     numUnreadMentions: bigint,
     /**
-     * Event ID of the user's `m.fully_read` marker for this room, if any.
-     */
-    fullyReadEventId?: string,
-    /**
      * The currently pinned event ids.
      */
     pinnedEventIds: Array<string>,
@@ -19981,7 +20675,6 @@ const FfiConverterTypeRoomInfo = (() => {
                 numUnreadMessages: FfiConverterUInt64.readFromCursor(c), 
                 numUnreadNotifications: FfiConverterUInt64.readFromCursor(c), 
                 numUnreadMentions: FfiConverterUInt64.readFromCursor(c), 
-                fullyReadEventId: FfiConverterOptionalString.readFromCursor(c), 
                 pinnedEventIds: FfiConverterSequenceString.readFromCursor(c), 
                 joinRule: FfiConverterOptionalTypeJoinRule.readFromCursor(c), 
                 historyVisibility: FfiConverterTypeRoomHistoryVisibility.readFromCursor(c), 
@@ -20025,7 +20718,6 @@ const FfiConverterTypeRoomInfo = (() => {
             FfiConverterUInt64.writeIntoCursor(value.numUnreadMessages, c);
             FfiConverterUInt64.writeIntoCursor(value.numUnreadNotifications, c);
             FfiConverterUInt64.writeIntoCursor(value.numUnreadMentions, c);
-            FfiConverterOptionalString.writeIntoCursor(value.fullyReadEventId, c);
             FfiConverterSequenceString.writeIntoCursor(value.pinnedEventIds, c);
             FfiConverterOptionalTypeJoinRule.writeIntoCursor(value.joinRule, c);
             FfiConverterTypeRoomHistoryVisibility.writeIntoCursor(value.historyVisibility, c);
@@ -20068,13 +20760,55 @@ const FfiConverterTypeRoomInfo = (() => {
              FfiConverterUInt64.allocationSize(value.numUnreadMessages) +
              FfiConverterUInt64.allocationSize(value.numUnreadNotifications) +
              FfiConverterUInt64.allocationSize(value.numUnreadMentions) +
-             FfiConverterOptionalString.allocationSize(value.fullyReadEventId) +
              FfiConverterSequenceString.allocationSize(value.pinnedEventIds) +
              FfiConverterOptionalTypeJoinRule.allocationSize(value.joinRule) +
              FfiConverterTypeRoomHistoryVisibility.allocationSize(value.historyVisibility) +
              FfiConverterOptionalTypeRoomPowerLevels.allocationSize(value.powerLevels) +
              FfiConverterOptionalString.allocationSize(value.roomVersion) +
              FfiConverterBool.allocationSize(value.privilegedCreatorsRole);
+            
+        }
+    };
+    return new FFIConverter();
+})();
+
+export type RoomKeyImportSummary = {
+    importedCount: bigint,
+    totalCount: bigint
+}
+
+/**
+ * Generated factory for {@link RoomKeyImportSummary} record objects.
+ */
+export const RoomKeyImportSummary = (() => {
+    const defaults = () => ({
+    });
+    const create = (() => {
+        return uniffiCreateRecord<RoomKeyImportSummary, ReturnType<typeof defaults>>(defaults);
+    })();
+    return Object.freeze({
+        create,
+        new: create,
+        defaults: () => Object.freeze(defaults()) as Partial<RoomKeyImportSummary>,
+    });
+})();
+
+const FfiConverterTypeRoomKeyImportSummary = (() => {
+    type TypeName = RoomKeyImportSummary;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            return {
+                importedCount: FfiConverterUInt64.readFromCursor(c), 
+                totalCount: FfiConverterUInt64.readFromCursor(c)
+            };
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            FfiConverterUInt64.writeIntoCursor(value.importedCount, c);
+            FfiConverterUInt64.writeIntoCursor(value.totalCount, c);
+        }
+        allocationSize(value: TypeName): number {
+            return FfiConverterUInt64.allocationSize(value.importedCount) +
+             FfiConverterUInt64.allocationSize(value.totalCount);
             
         }
     };
@@ -20440,6 +21174,87 @@ const FfiConverterTypeRoomMemberWithSenderInfo = (() => {
         allocationSize(value: TypeName): number {
             return FfiConverterTypeRoomMember.allocationSize(value.roomMember) +
              FfiConverterOptionalTypeRoomMember.allocationSize(value.senderInfo);
+            
+        }
+    };
+    return new FFIConverter();
+})();
+
+/**
+ * A message-like room event, as exposed over FFI.
+ */
+export type RoomMessageLikeEvent = {
+    /**
+     * The event type, e.g. `m.reaction`.
+     */
+    eventType: MessageLikeEventType,
+    /**
+     * The event id.
+     */
+    eventId: string,
+    /**
+     * The event sender.
+     */
+    sender: string,
+    /**
+     * When the event was sent, in milliseconds since the Unix epoch.
+     */
+    timestamp: bigint,
+    /**
+     * The `content` of the event, as a JSON string, decrypted if the event was
+     * encrypted.
+     */
+    contentJson: string,
+    /**
+     * The encryption info of the event, if it was encrypted.
+     */
+    encryptionInfo?: EventEncryptionInfo
+}
+
+/**
+ * Generated factory for {@link RoomMessageLikeEvent} record objects.
+ */
+export const RoomMessageLikeEvent = (() => {
+    const defaults = () => ({
+    });
+    const create = (() => {
+        return uniffiCreateRecord<RoomMessageLikeEvent, ReturnType<typeof defaults>>(defaults);
+    })();
+    return Object.freeze({
+        create,
+        new: create,
+        defaults: () => Object.freeze(defaults()) as Partial<RoomMessageLikeEvent>,
+    });
+})();
+
+const FfiConverterTypeRoomMessageLikeEvent = (() => {
+    type TypeName = RoomMessageLikeEvent;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            return {
+                eventType: FfiConverterTypeMessageLikeEventType.readFromCursor(c), 
+                eventId: FfiConverterString.readFromCursor(c), 
+                sender: FfiConverterString.readFromCursor(c), 
+                timestamp: FfiConverterUInt64.readFromCursor(c), 
+                contentJson: FfiConverterString.readFromCursor(c), 
+                encryptionInfo: FfiConverterOptionalTypeEventEncryptionInfo.readFromCursor(c)
+            };
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            FfiConverterTypeMessageLikeEventType.writeIntoCursor(value.eventType, c);
+            FfiConverterString.writeIntoCursor(value.eventId, c);
+            FfiConverterString.writeIntoCursor(value.sender, c);
+            FfiConverterUInt64.writeIntoCursor(value.timestamp, c);
+            FfiConverterString.writeIntoCursor(value.contentJson, c);
+            FfiConverterOptionalTypeEventEncryptionInfo.writeIntoCursor(value.encryptionInfo, c);
+        }
+        allocationSize(value: TypeName): number {
+            return FfiConverterTypeMessageLikeEventType.allocationSize(value.eventType) +
+             FfiConverterString.allocationSize(value.eventId) +
+             FfiConverterString.allocationSize(value.sender) +
+             FfiConverterUInt64.allocationSize(value.timestamp) +
+             FfiConverterString.allocationSize(value.contentJson) +
+             FfiConverterOptionalTypeEventEncryptionInfo.allocationSize(value.encryptionInfo);
             
         }
     };
@@ -21071,7 +21886,8 @@ const FfiConverterTypeSendToDeviceOutcome = (() => {
 
 export enum SlidingSyncVersion {
     None,
-    Native
+    Unstable,
+    Stable
 }
 
 const FfiConverterTypeSlidingSyncVersion = (() => {
@@ -21080,14 +21896,16 @@ const FfiConverterTypeSlidingSyncVersion = (() => {
         readFromCursor(c: Cursor): TypeName {
             switch (c.readI32()) {
                 case 1: return SlidingSyncVersion.None;
-                case 2: return SlidingSyncVersion.Native;
+                case 2: return SlidingSyncVersion.Unstable;
+                case 3: return SlidingSyncVersion.Stable;
                 default: throw new UniffiInternalError.UnexpectedEnumCase();
             }
         }
         writeIntoCursor(value: TypeName, c: Cursor): void {
             switch (value) {
                 case SlidingSyncVersion.None: return c.writeI32(1);
-                case SlidingSyncVersion.Native: return c.writeI32(2);
+                case SlidingSyncVersion.Unstable: return c.writeI32(2);
+                case SlidingSyncVersion.Stable: return c.writeI32(3);
             }
         }
         allocationSize(value: TypeName): number {
@@ -21359,8 +22177,8 @@ const FfiConverterTypeSpaceFilter = (() => {
  */
 export type StartDehydratedDevicesSettings = {
     /**
-     * Force generation of a fresh random pickle key on start, replacing any
-     * existing entry in Secret Storage and the local cache.
+     * Force generation of a fresh random dehydration key on start, replacing
+     * any existing entry in Secret Storage and the local cache.
      */
     createNewKey: boolean,
     /**
@@ -21369,7 +22187,7 @@ export type StartDehydratedDevicesSettings = {
      */
     rehydrate: boolean,
     /**
-     * If `true`, the call becomes a no-op when no pickle key is cached
+     * If `true`, the call becomes a no-op when no dehydration key is cached
      * locally.
      */
     onlyIfKeyCached: boolean
@@ -21439,7 +22257,11 @@ export type StoreSizes = {
     /**
      * The size of the MediaStore.
      */
-    mediaStore?: bigint
+    mediaStore?: bigint,
+    /**
+     * The size of the search index.
+     */
+    searchIndex?: bigint
 }
 
 /**
@@ -21466,7 +22288,8 @@ const FfiConverterTypeStoreSizes = (() => {
                 cryptoStore: FfiConverterOptionalUInt64.readFromCursor(c), 
                 stateStore: FfiConverterOptionalUInt64.readFromCursor(c), 
                 eventCacheStore: FfiConverterOptionalUInt64.readFromCursor(c), 
-                mediaStore: FfiConverterOptionalUInt64.readFromCursor(c)
+                mediaStore: FfiConverterOptionalUInt64.readFromCursor(c), 
+                searchIndex: FfiConverterOptionalUInt64.readFromCursor(c)
             };
         }
         writeIntoCursor(value: TypeName, c: Cursor): void {
@@ -21474,12 +22297,14 @@ const FfiConverterTypeStoreSizes = (() => {
             FfiConverterOptionalUInt64.writeIntoCursor(value.stateStore, c);
             FfiConverterOptionalUInt64.writeIntoCursor(value.eventCacheStore, c);
             FfiConverterOptionalUInt64.writeIntoCursor(value.mediaStore, c);
+            FfiConverterOptionalUInt64.writeIntoCursor(value.searchIndex, c);
         }
         allocationSize(value: TypeName): number {
             return FfiConverterOptionalUInt64.allocationSize(value.cryptoStore) +
              FfiConverterOptionalUInt64.allocationSize(value.stateStore) +
              FfiConverterOptionalUInt64.allocationSize(value.eventCacheStore) +
-             FfiConverterOptionalUInt64.allocationSize(value.mediaStore);
+             FfiConverterOptionalUInt64.allocationSize(value.mediaStore) +
+             FfiConverterOptionalUInt64.allocationSize(value.searchIndex);
             
         }
     };
@@ -22911,6 +23736,48 @@ const FfiConverterTypeTransmissionProgress = (() => {
     return new FFIConverter();
 })();
 
+export type UiaaCrossSigningResetInfo = {
+    /**
+     * The UIAA session token.
+     */
+    session: string
+}
+
+/**
+ * Generated factory for {@link UiaaCrossSigningResetInfo} record objects.
+ */
+export const UiaaCrossSigningResetInfo = (() => {
+    const defaults = () => ({
+    });
+    const create = (() => {
+        return uniffiCreateRecord<UiaaCrossSigningResetInfo, ReturnType<typeof defaults>>(defaults);
+    })();
+    return Object.freeze({
+        create,
+        new: create,
+        defaults: () => Object.freeze(defaults()) as Partial<UiaaCrossSigningResetInfo>,
+    });
+})();
+
+const FfiConverterTypeUiaaCrossSigningResetInfo = (() => {
+    type TypeName = UiaaCrossSigningResetInfo;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            return {
+                session: FfiConverterString.readFromCursor(c)
+            };
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            FfiConverterString.writeIntoCursor(value.session, c);
+        }
+        allocationSize(value: TypeName): number {
+            return FfiConverterString.allocationSize(value.session);
+            
+        }
+    };
+    return new FFIConverter();
+})();
+
 export type UnableToDecryptInfo = {
     /**
      * The identifier of the event that couldn't get decrypted.
@@ -23563,7 +24430,17 @@ export type WidgetCapabilities = {
      * This allows the widget to discover the RTC transports advertised by the
      * homeserver (MSC4515).
      */
-    rtcTransports: boolean
+    rtcTransports: boolean,
+    /**
+     * This allows the widget to obtain a token to authenticate with a LiveKit
+     * SFU from the homeserver (MSC4533).
+     */
+    rtcLivekitGetToken: boolean,
+    /**
+     * This allows the widget to hand the delayed leave event of a MatrixRTC
+     * session over to the homeserver (MSC4533).
+     */
+    rtcLivekitDelegateDelayedLeave: boolean
 }
 
 /**
@@ -23593,7 +24470,9 @@ const FfiConverterTypeWidgetCapabilities = (() => {
                 updateDelayedEvent: FfiConverterBool.readFromCursor(c), 
                 sendDelayedEvent: FfiConverterBool.readFromCursor(c), 
                 downloadFiles: FfiConverterBool.readFromCursor(c), 
-                rtcTransports: FfiConverterBool.readFromCursor(c)
+                rtcTransports: FfiConverterBool.readFromCursor(c), 
+                rtcLivekitGetToken: FfiConverterBool.readFromCursor(c), 
+                rtcLivekitDelegateDelayedLeave: FfiConverterBool.readFromCursor(c)
             };
         }
         writeIntoCursor(value: TypeName, c: Cursor): void {
@@ -23604,6 +24483,8 @@ const FfiConverterTypeWidgetCapabilities = (() => {
             FfiConverterBool.writeIntoCursor(value.sendDelayedEvent, c);
             FfiConverterBool.writeIntoCursor(value.downloadFiles, c);
             FfiConverterBool.writeIntoCursor(value.rtcTransports, c);
+            FfiConverterBool.writeIntoCursor(value.rtcLivekitGetToken, c);
+            FfiConverterBool.writeIntoCursor(value.rtcLivekitDelegateDelayedLeave, c);
         }
         allocationSize(value: TypeName): number {
             return FfiConverterSequenceTypeWidgetEventFilter.allocationSize(value.read) +
@@ -23612,12 +24493,2503 @@ const FfiConverterTypeWidgetCapabilities = (() => {
              FfiConverterBool.allocationSize(value.updateDelayedEvent) +
              FfiConverterBool.allocationSize(value.sendDelayedEvent) +
              FfiConverterBool.allocationSize(value.downloadFiles) +
-             FfiConverterBool.allocationSize(value.rtcTransports);
+             FfiConverterBool.allocationSize(value.rtcTransports) +
+             FfiConverterBool.allocationSize(value.rtcLivekitGetToken) +
+             FfiConverterBool.allocationSize(value.rtcLivekitDelegateDelayedLeave);
             
         }
     };
     return new FFIConverter();
 })();
+
+/**
+ * The `LeaveSpaceHandle` processes rooms to be left in the order they were
+ * provided by the [`SpaceService`] and annotates them with extra data to
+ * inform the leave process e.g. if the current user is the last room admin.
+ *
+ * Once the upstream client decides what rooms should actually be left, the
+ * handle provides a method to execute that too.
+ */
+export interface LeaveSpaceHandleLike {
+    
+/**
+ * Bulk leave the given rooms. Stops when encountering an error.
+ */
+    leave(roomIds: Array<string>, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+/**
+ * A list of rooms to be left which next to normal [`SpaceRoom`] data also
+ * include leave specific information.
+ */
+    rooms(): Array<LeaveSpaceRoom>;
+}
+/**
+ * @deprecated Use `LeaveSpaceHandleLike` instead.
+ */
+export type LeaveSpaceHandleInterface = LeaveSpaceHandleLike;
+
+
+/**
+ * The `LeaveSpaceHandle` processes rooms to be left in the order they were
+ * provided by the [`SpaceService`] and annotates them with extra data to
+ * inform the leave process e.g. if the current user is the last room admin.
+ *
+ * Once the upstream client decides what rooms should actually be left, the
+ * handle provides a method to execute that too.
+ */
+export class LeaveSpaceHandle extends UniffiAbstractObject implements LeaveSpaceHandleLike {
+
+    readonly [uniffiTypeNameSymbol] = "LeaveSpaceHandle";
+    readonly [destructorGuardSymbol]: UniffiGcObject;
+    readonly [pointerLiteralSymbol]: UniffiHandle;
+    // No primary constructor declared for this class.
+private constructor(pointer: UniffiHandle) {
+    super();
+    this[pointerLiteralSymbol] = pointer;
+    this[destructorGuardSymbol] = uniffiTypeLeaveSpaceHandleObjectFactory.bless(pointer);
+}
+
+    
+
+    
+/**
+ * Bulk leave the given rooms. Stops when encountering an error.
+ */
+    async leave(roomIds: Array<string>, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_leavespacehandle_leave(
+                    uniffiTypeLeaveSpaceHandleObjectFactory.clonePointer(this),FfiConverterSequenceString.lower(roomIds, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * A list of rooms to be left which next to normal [`SpaceRoom`] data also
+ * include leave specific information.
+ */
+    rooms(): Array<LeaveSpaceRoom> {
+    const __rb: Uint8Array = uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_leavespacehandle_rooms(
+                uniffiTypeLeaveSpaceHandleObjectFactory.clonePointer(this),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+    try {
+        return FfiConverterSequenceTypeLeaveSpaceRoom.lift(__rb);
+    } finally {
+        nativeModule().rustbuffer_free(__rb);
+    }
+    }
+    
+
+    uniffiDestroy(): void {
+        const ptr = (this as any)[destructorGuardSymbol];
+        if (ptr !== undefined) {
+            const pointer = uniffiTypeLeaveSpaceHandleObjectFactory.pointer(this);
+            uniffiTypeLeaveSpaceHandleObjectFactory.freePointer(pointer);
+            uniffiTypeLeaveSpaceHandleObjectFactory.unbless(ptr);
+            delete (this as any)[destructorGuardSymbol];
+        }
+    }
+
+    static instanceOf(obj_: any): obj_ is LeaveSpaceHandle {
+        return uniffiTypeLeaveSpaceHandleObjectFactory.isConcreteType(obj_);
+    }
+
+    
+}
+
+const uniffiTypeLeaveSpaceHandleObjectFactory: UniffiObjectFactory<LeaveSpaceHandleLike> = (() => {
+    
+    /// <reference lib="es2021" />
+    const registry = typeof FinalizationRegistry !== 'undefined' ? new FinalizationRegistry<UniffiHandle>((heldValue: UniffiHandle) => {
+        uniffiTypeLeaveSpaceHandleObjectFactory.freePointer(heldValue);
+    }) : null;
+    
+    return {
+    create(pointer: UniffiHandle): LeaveSpaceHandleLike {
+        const instance = Object.create(LeaveSpaceHandle.prototype);
+        instance[pointerLiteralSymbol] = pointer;
+        instance[destructorGuardSymbol] = this.bless(pointer);
+        instance[uniffiTypeNameSymbol] = "LeaveSpaceHandle";
+        return instance;
+    },
+
+    
+    bless(p: UniffiHandle): UniffiGcObject {
+        const ptr = {
+            p, // make sure this object doesn't get optimized away.
+            markDestroyed: () => undefined,
+        };
+        if (registry) {
+            registry.register(ptr, p, ptr);
+        }
+        return ptr;
+    },
+
+    unbless(ptr_: UniffiGcObject) {
+        if (registry) {
+            registry.unregister(ptr_);
+        }
+    },
+
+    pointer(obj_: LeaveSpaceHandleLike): UniffiHandle {
+        if ((obj_ as any)[destructorGuardSymbol] === undefined) {
+            throw new UniffiInternalError.UnexpectedNullPointer();
+        }
+        return (obj_ as any)[pointerLiteralSymbol];
+    },
+
+    clonePointer(obj_: LeaveSpaceHandleLike): UniffiHandle {
+        const pointer = this.pointer(obj_);
+        return uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_clone_leavespacehandle(pointer, callStatus),
+            /*liftString:*/ FfiConverterString.lift
+        );
+    },
+
+    freePointer(pointer: UniffiHandle): void {
+        uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_free_leavespacehandle(pointer, callStatus),
+            /*liftString:*/ FfiConverterString.lift
+        );
+    },
+
+    isConcreteType(obj_: any): obj_ is LeaveSpaceHandleLike {
+        return obj_[destructorGuardSymbol] && obj_[uniffiTypeNameSymbol] === "LeaveSpaceHandle";
+    },
+}})();
+const FfiConverterTypeLeaveSpaceHandle = new FfiConverterObject(uniffiTypeLeaveSpaceHandleObjectFactory);
+
+
+export interface SpaceRoomListPaginationStateListener {
+    
+    onUpdate(paginationState: SpaceRoomListPaginationState): void;
+}
+
+
+
+// Put the implementation in a struct so we don't pollute the top-level namespace
+const uniffiCallbackInterfaceSpaceRoomListPaginationStateListener: { vtable: any; register: () => void; } = {
+    // Create the VTable using a series of closures.
+    // ts automatically converts these into C callback functions.
+    vtable: {
+        on_update: (
+            uniffiHandle: bigint,
+            paginationState: Uint8Array,) => {
+            const uniffiMakeCall = 
+            ()
+            : void => {
+                const jsCallback = FfiConverterTypeSpaceRoomListPaginationStateListener.lift(uniffiHandle);
+                return jsCallback.onUpdate(
+                    FfiConverterTypeSpaceRoomListPaginationState.lift(paginationState)
+                )
+            };
+            const uniffiResult = UniffiResult.ready<void>();
+            const uniffiHandleSuccess = (obj: any) => {};
+            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
+                UniffiResult.writeError(uniffiResult, code, errBuf);
+            };
+            uniffiTraitInterfaceCall(
+                /*makeCall:*/ uniffiMakeCall,
+                /*handleSuccess:*/ uniffiHandleSuccess,
+                /*handleError:*/ uniffiHandleError,
+                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
+                /*alloc:*/ nativeModule().rustbuffer_alloc,
+            )
+            return uniffiResult;
+        },
+        uniffi_free: (uniffiHandle: UniffiHandle): void => {
+            // this will throw a stale handle error if the handle isn't found.
+            FfiConverterTypeSpaceRoomListPaginationStateListener.drop(uniffiHandle);
+        },
+        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
+            return FfiConverterTypeSpaceRoomListPaginationStateListener.clone(uniffiHandle);
+        }
+    },
+    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spaceroomlistpaginationstatelistener(
+            uniffiCallbackInterfaceSpaceRoomListPaginationStateListener.vtable
+        );
+    },
+};
+
+// FfiConverter protocol for callback interfaces
+const FfiConverterTypeSpaceRoomListPaginationStateListener = new FfiConverterCallback<SpaceRoomListPaginationStateListener>();
+
+
+// Enum: SpaceListUpdate
+export enum SpaceListUpdate_Tags {
+    Append = "Append",
+    Clear = "Clear",
+    PushFront = "PushFront",
+    PushBack = "PushBack",
+    PopFront = "PopFront",
+    PopBack = "PopBack",
+    Insert = "Insert",
+    Set = "Set",
+    Remove = "Remove",
+    Truncate = "Truncate",
+    Reset = "Reset"
+}
+export const SpaceListUpdate = (() => {
+
+    type Append__interface = {
+        tag: SpaceListUpdate_Tags.Append;
+        inner: 
+Readonly<{values: Array<SpaceRoom>}>
+    };
+    class Append_ extends UniffiEnum implements Append__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
+        readonly tag = SpaceListUpdate_Tags.Append;
+        readonly inner: 
+Readonly<{values: Array<SpaceRoom>}>;
+        constructor(
+inner: {values: Array<SpaceRoom> }) {
+            super("SpaceListUpdate", "Append");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {values: Array<SpaceRoom> }): Append_ {
+            return new Append_(inner);
+        }
+
+        static instanceOf(obj: any): obj is Append_ {
+            return obj.tag === SpaceListUpdate_Tags.Append;
+        }
+
+    }
+
+    type Clear__interface = {
+        tag: SpaceListUpdate_Tags.Clear
+    };
+    class Clear_ extends UniffiEnum implements Clear__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
+        readonly tag = SpaceListUpdate_Tags.Clear;
+        constructor() {
+            super("SpaceListUpdate", "Clear");
+        }
+
+        static new(): Clear_ {
+            return new Clear_();
+        }
+
+        static instanceOf(obj: any): obj is Clear_ {
+            return obj.tag === SpaceListUpdate_Tags.Clear;
+        }
+
+    }
+
+    type PushFront__interface = {
+        tag: SpaceListUpdate_Tags.PushFront;
+        inner: 
+Readonly<{value: SpaceRoom}>
+    };
+    class PushFront_ extends UniffiEnum implements PushFront__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
+        readonly tag = SpaceListUpdate_Tags.PushFront;
+        readonly inner: 
+Readonly<{value: SpaceRoom}>;
+        constructor(
+inner: {value: SpaceRoom }) {
+            super("SpaceListUpdate", "PushFront");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {value: SpaceRoom }): PushFront_ {
+            return new PushFront_(inner);
+        }
+
+        static instanceOf(obj: any): obj is PushFront_ {
+            return obj.tag === SpaceListUpdate_Tags.PushFront;
+        }
+
+    }
+
+    type PushBack__interface = {
+        tag: SpaceListUpdate_Tags.PushBack;
+        inner: 
+Readonly<{value: SpaceRoom}>
+    };
+    class PushBack_ extends UniffiEnum implements PushBack__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
+        readonly tag = SpaceListUpdate_Tags.PushBack;
+        readonly inner: 
+Readonly<{value: SpaceRoom}>;
+        constructor(
+inner: {value: SpaceRoom }) {
+            super("SpaceListUpdate", "PushBack");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {value: SpaceRoom }): PushBack_ {
+            return new PushBack_(inner);
+        }
+
+        static instanceOf(obj: any): obj is PushBack_ {
+            return obj.tag === SpaceListUpdate_Tags.PushBack;
+        }
+
+    }
+
+    type PopFront__interface = {
+        tag: SpaceListUpdate_Tags.PopFront
+    };
+    class PopFront_ extends UniffiEnum implements PopFront__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
+        readonly tag = SpaceListUpdate_Tags.PopFront;
+        constructor() {
+            super("SpaceListUpdate", "PopFront");
+        }
+
+        static new(): PopFront_ {
+            return new PopFront_();
+        }
+
+        static instanceOf(obj: any): obj is PopFront_ {
+            return obj.tag === SpaceListUpdate_Tags.PopFront;
+        }
+
+    }
+
+    type PopBack__interface = {
+        tag: SpaceListUpdate_Tags.PopBack
+    };
+    class PopBack_ extends UniffiEnum implements PopBack__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
+        readonly tag = SpaceListUpdate_Tags.PopBack;
+        constructor() {
+            super("SpaceListUpdate", "PopBack");
+        }
+
+        static new(): PopBack_ {
+            return new PopBack_();
+        }
+
+        static instanceOf(obj: any): obj is PopBack_ {
+            return obj.tag === SpaceListUpdate_Tags.PopBack;
+        }
+
+    }
+
+    type Insert__interface = {
+        tag: SpaceListUpdate_Tags.Insert;
+        inner: 
+Readonly<{index: number; value: SpaceRoom}>
+    };
+    class Insert_ extends UniffiEnum implements Insert__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
+        readonly tag = SpaceListUpdate_Tags.Insert;
+        readonly inner: 
+Readonly<{index: number; value: SpaceRoom}>;
+        constructor(
+inner: {index: number; value: SpaceRoom }) {
+            super("SpaceListUpdate", "Insert");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {index: number; value: SpaceRoom }): Insert_ {
+            return new Insert_(inner);
+        }
+
+        static instanceOf(obj: any): obj is Insert_ {
+            return obj.tag === SpaceListUpdate_Tags.Insert;
+        }
+
+    }
+
+    type Set__interface = {
+        tag: SpaceListUpdate_Tags.Set;
+        inner: 
+Readonly<{index: number; value: SpaceRoom}>
+    };
+    class Set_ extends UniffiEnum implements Set__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
+        readonly tag = SpaceListUpdate_Tags.Set;
+        readonly inner: 
+Readonly<{index: number; value: SpaceRoom}>;
+        constructor(
+inner: {index: number; value: SpaceRoom }) {
+            super("SpaceListUpdate", "Set");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {index: number; value: SpaceRoom }): Set_ {
+            return new Set_(inner);
+        }
+
+        static instanceOf(obj: any): obj is Set_ {
+            return obj.tag === SpaceListUpdate_Tags.Set;
+        }
+
+    }
+
+    type Remove__interface = {
+        tag: SpaceListUpdate_Tags.Remove;
+        inner: 
+Readonly<{index: number}>
+    };
+    class Remove_ extends UniffiEnum implements Remove__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
+        readonly tag = SpaceListUpdate_Tags.Remove;
+        readonly inner: 
+Readonly<{index: number}>;
+        constructor(
+inner: {index: number }) {
+            super("SpaceListUpdate", "Remove");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {index: number }): Remove_ {
+            return new Remove_(inner);
+        }
+
+        static instanceOf(obj: any): obj is Remove_ {
+            return obj.tag === SpaceListUpdate_Tags.Remove;
+        }
+
+    }
+
+    type Truncate__interface = {
+        tag: SpaceListUpdate_Tags.Truncate;
+        inner: 
+Readonly<{length: number}>
+    };
+    class Truncate_ extends UniffiEnum implements Truncate__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
+        readonly tag = SpaceListUpdate_Tags.Truncate;
+        readonly inner: 
+Readonly<{length: number}>;
+        constructor(
+inner: {length: number }) {
+            super("SpaceListUpdate", "Truncate");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {length: number }): Truncate_ {
+            return new Truncate_(inner);
+        }
+
+        static instanceOf(obj: any): obj is Truncate_ {
+            return obj.tag === SpaceListUpdate_Tags.Truncate;
+        }
+
+    }
+
+    type Reset__interface = {
+        tag: SpaceListUpdate_Tags.Reset;
+        inner: 
+Readonly<{values: Array<SpaceRoom>}>
+    };
+    class Reset_ extends UniffiEnum implements Reset__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
+        readonly tag = SpaceListUpdate_Tags.Reset;
+        readonly inner: 
+Readonly<{values: Array<SpaceRoom>}>;
+        constructor(
+inner: {values: Array<SpaceRoom> }) {
+            super("SpaceListUpdate", "Reset");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {values: Array<SpaceRoom> }): Reset_ {
+            return new Reset_(inner);
+        }
+
+        static instanceOf(obj: any): obj is Reset_ {
+            return obj.tag === SpaceListUpdate_Tags.Reset;
+        }
+
+    }
+
+    function instanceOf(obj: any): obj is SpaceListUpdate {
+        return obj[uniffiTypeNameSymbol] === "SpaceListUpdate";
+    }
+
+    return Object.freeze({
+        instanceOf,
+  Append: Append_, 
+  Clear: Clear_, 
+  PushFront: PushFront_, 
+  PushBack: PushBack_, 
+  PopFront: PopFront_, 
+  PopBack: PopBack_, 
+  Insert: Insert_, 
+  Set: Set_, 
+  Remove: Remove_, 
+  Truncate: Truncate_, 
+  Reset: Reset_
+    });
+
+})();
+export type SpaceListUpdate = InstanceType<
+    typeof SpaceListUpdate['Append' | 'Clear' | 'PushFront' | 'PushBack' | 'PopFront' | 'PopBack' | 'Insert' | 'Set' | 'Remove' | 'Truncate' | 'Reset']
+>;
+
+// FfiConverter for enum SpaceListUpdate
+const FfiConverterTypeSpaceListUpdate = (() => {
+    type TypeName = SpaceListUpdate;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            switch (c.readI32()) {
+                case 1: return new SpaceListUpdate.Append({values: FfiConverterSequenceTypeSpaceRoom.readFromCursor(c) });
+                case 2: return new SpaceListUpdate.Clear();
+                case 3: return new SpaceListUpdate.PushFront({value: FfiConverterTypeSpaceRoom.readFromCursor(c) });
+                case 4: return new SpaceListUpdate.PushBack({value: FfiConverterTypeSpaceRoom.readFromCursor(c) });
+                case 5: return new SpaceListUpdate.PopFront();
+                case 6: return new SpaceListUpdate.PopBack();
+                case 7: return new SpaceListUpdate.Insert({index: FfiConverterUInt32.readFromCursor(c), value: FfiConverterTypeSpaceRoom.readFromCursor(c) });
+                case 8: return new SpaceListUpdate.Set({index: FfiConverterUInt32.readFromCursor(c), value: FfiConverterTypeSpaceRoom.readFromCursor(c) });
+                case 9: return new SpaceListUpdate.Remove({index: FfiConverterUInt32.readFromCursor(c) });
+                case 10: return new SpaceListUpdate.Truncate({length: FfiConverterUInt32.readFromCursor(c) });
+                case 11: return new SpaceListUpdate.Reset({values: FfiConverterSequenceTypeSpaceRoom.readFromCursor(c) });
+                default: throw new UniffiInternalError.UnexpectedEnumCase();
+            }
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            switch (value.tag) {
+                case SpaceListUpdate_Tags.Append: {
+                    c.writeI32(1);
+                    const inner = value.inner;
+                    FfiConverterSequenceTypeSpaceRoom.writeIntoCursor(inner.values, c);
+                    return;
+                }
+                case SpaceListUpdate_Tags.Clear: {
+                    c.writeI32(2);
+                    return;
+                }
+                case SpaceListUpdate_Tags.PushFront: {
+                    c.writeI32(3);
+                    const inner = value.inner;
+                    FfiConverterTypeSpaceRoom.writeIntoCursor(inner.value, c);
+                    return;
+                }
+                case SpaceListUpdate_Tags.PushBack: {
+                    c.writeI32(4);
+                    const inner = value.inner;
+                    FfiConverterTypeSpaceRoom.writeIntoCursor(inner.value, c);
+                    return;
+                }
+                case SpaceListUpdate_Tags.PopFront: {
+                    c.writeI32(5);
+                    return;
+                }
+                case SpaceListUpdate_Tags.PopBack: {
+                    c.writeI32(6);
+                    return;
+                }
+                case SpaceListUpdate_Tags.Insert: {
+                    c.writeI32(7);
+                    const inner = value.inner;
+                    FfiConverterUInt32.writeIntoCursor(inner.index, c);
+                    FfiConverterTypeSpaceRoom.writeIntoCursor(inner.value, c);
+                    return;
+                }
+                case SpaceListUpdate_Tags.Set: {
+                    c.writeI32(8);
+                    const inner = value.inner;
+                    FfiConverterUInt32.writeIntoCursor(inner.index, c);
+                    FfiConverterTypeSpaceRoom.writeIntoCursor(inner.value, c);
+                    return;
+                }
+                case SpaceListUpdate_Tags.Remove: {
+                    c.writeI32(9);
+                    const inner = value.inner;
+                    FfiConverterUInt32.writeIntoCursor(inner.index, c);
+                    return;
+                }
+                case SpaceListUpdate_Tags.Truncate: {
+                    c.writeI32(10);
+                    const inner = value.inner;
+                    FfiConverterUInt32.writeIntoCursor(inner.length, c);
+                    return;
+                }
+                case SpaceListUpdate_Tags.Reset: {
+                    c.writeI32(11);
+                    const inner = value.inner;
+                    FfiConverterSequenceTypeSpaceRoom.writeIntoCursor(inner.values, c);
+                    return;
+                }
+                default:
+                    // Throwing from here means that SpaceListUpdate_Tags hasn't matched an ordinal.
+                    throw new UniffiInternalError.UnexpectedEnumCase();
+            }
+        }
+        allocationSize(value: TypeName): number {
+            switch (value.tag) {
+                case SpaceListUpdate_Tags.Append: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterSequenceTypeSpaceRoom.allocationSize(inner.values);
+                    return size;
+                }
+                case SpaceListUpdate_Tags.Clear: {
+                    return 4;
+                }
+                case SpaceListUpdate_Tags.PushFront: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterTypeSpaceRoom.allocationSize(inner.value);
+                    return size;
+                }
+                case SpaceListUpdate_Tags.PushBack: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterTypeSpaceRoom.allocationSize(inner.value);
+                    return size;
+                }
+                case SpaceListUpdate_Tags.PopFront: {
+                    return 4;
+                }
+                case SpaceListUpdate_Tags.PopBack: {
+                    return 4;
+                }
+                case SpaceListUpdate_Tags.Insert: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterUInt32.allocationSize(inner.index);
+                    size += FfiConverterTypeSpaceRoom.allocationSize(inner.value);
+                    return size;
+                }
+                case SpaceListUpdate_Tags.Set: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterUInt32.allocationSize(inner.index);
+                    size += FfiConverterTypeSpaceRoom.allocationSize(inner.value);
+                    return size;
+                }
+                case SpaceListUpdate_Tags.Remove: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterUInt32.allocationSize(inner.index);
+                    return size;
+                }
+                case SpaceListUpdate_Tags.Truncate: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterUInt32.allocationSize(inner.length);
+                    return size;
+                }
+                case SpaceListUpdate_Tags.Reset: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterSequenceTypeSpaceRoom.allocationSize(inner.values);
+                    return size;
+                }
+                default: throw new UniffiInternalError.UnexpectedEnumCase();
+            }
+        }
+    }
+    return new FFIConverter();
+})();
+
+
+export interface SpaceRoomListEntriesListener {
+    
+    onUpdate(rooms: Array<SpaceListUpdate>): void;
+}
+
+
+
+// Put the implementation in a struct so we don't pollute the top-level namespace
+const uniffiCallbackInterfaceSpaceRoomListEntriesListener: { vtable: any; register: () => void; } = {
+    // Create the VTable using a series of closures.
+    // ts automatically converts these into C callback functions.
+    vtable: {
+        on_update: (
+            uniffiHandle: bigint,
+            rooms: Uint8Array,) => {
+            const uniffiMakeCall = 
+            ()
+            : void => {
+                const jsCallback = FfiConverterTypeSpaceRoomListEntriesListener.lift(uniffiHandle);
+                return jsCallback.onUpdate(
+                    FfiConverterSequenceTypeSpaceListUpdate.lift(rooms)
+                )
+            };
+            const uniffiResult = UniffiResult.ready<void>();
+            const uniffiHandleSuccess = (obj: any) => {};
+            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
+                UniffiResult.writeError(uniffiResult, code, errBuf);
+            };
+            uniffiTraitInterfaceCall(
+                /*makeCall:*/ uniffiMakeCall,
+                /*handleSuccess:*/ uniffiHandleSuccess,
+                /*handleError:*/ uniffiHandleError,
+                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
+                /*alloc:*/ nativeModule().rustbuffer_alloc,
+            )
+            return uniffiResult;
+        },
+        uniffi_free: (uniffiHandle: UniffiHandle): void => {
+            // this will throw a stale handle error if the handle isn't found.
+            FfiConverterTypeSpaceRoomListEntriesListener.drop(uniffiHandle);
+        },
+        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
+            return FfiConverterTypeSpaceRoomListEntriesListener.clone(uniffiHandle);
+        }
+    },
+    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spaceroomlistentrieslistener(
+            uniffiCallbackInterfaceSpaceRoomListEntriesListener.vtable
+        );
+    },
+};
+
+// FfiConverter protocol for callback interfaces
+const FfiConverterTypeSpaceRoomListEntriesListener = new FfiConverterCallback<SpaceRoomListEntriesListener>();
+
+
+export interface SpaceRoomListSpaceListener {
+    
+    onUpdate(space: SpaceRoom | undefined): void;
+}
+
+
+
+// Put the implementation in a struct so we don't pollute the top-level namespace
+const uniffiCallbackInterfaceSpaceRoomListSpaceListener: { vtable: any; register: () => void; } = {
+    // Create the VTable using a series of closures.
+    // ts automatically converts these into C callback functions.
+    vtable: {
+        on_update: (
+            uniffiHandle: bigint,
+            space: Uint8Array,) => {
+            const uniffiMakeCall = 
+            ()
+            : void => {
+                const jsCallback = FfiConverterTypeSpaceRoomListSpaceListener.lift(uniffiHandle);
+                return jsCallback.onUpdate(
+                    FfiConverterOptionalTypeSpaceRoom.lift(space)
+                )
+            };
+            const uniffiResult = UniffiResult.ready<void>();
+            const uniffiHandleSuccess = (obj: any) => {};
+            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
+                UniffiResult.writeError(uniffiResult, code, errBuf);
+            };
+            uniffiTraitInterfaceCall(
+                /*makeCall:*/ uniffiMakeCall,
+                /*handleSuccess:*/ uniffiHandleSuccess,
+                /*handleError:*/ uniffiHandleError,
+                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
+                /*alloc:*/ nativeModule().rustbuffer_alloc,
+            )
+            return uniffiResult;
+        },
+        uniffi_free: (uniffiHandle: UniffiHandle): void => {
+            // this will throw a stale handle error if the handle isn't found.
+            FfiConverterTypeSpaceRoomListSpaceListener.drop(uniffiHandle);
+        },
+        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
+            return FfiConverterTypeSpaceRoomListSpaceListener.clone(uniffiHandle);
+        }
+    },
+    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spaceroomlistspacelistener(
+            uniffiCallbackInterfaceSpaceRoomListSpaceListener.vtable
+        );
+    },
+};
+
+// FfiConverter protocol for callback interfaces
+const FfiConverterTypeSpaceRoomListSpaceListener = new FfiConverterCallback<SpaceRoomListSpaceListener>();
+
+/**
+ * The `SpaceRoomList` represents a paginated list of direct rooms that belong
+ * to a particular space.
+ *
+ * It can be used to paginate through the list (and have live updates on the
+ * pagination state) as well as subscribe to changes as rooms are joined or
+ * left.
+ *
+ * The `SpaceRoomList` also automatically subscribes to client room changes and
+ * updates the list accordingly as rooms are joined or left.
+ */
+export interface SpaceRoomListLike {
+    
+/**
+ * Ask the list to retrieve the next page if the end hasn't been reached
+ * yet. Otherwise it no-ops.
+ */
+    paginate(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+/**
+ * Returns if the room list is currently paginating or not.
+ */
+    paginationState(): SpaceRoomListPaginationState;
+/**
+ * Clears the room list back to its initial state so that any new changes
+ * to the hierarchy will be included the next time [`Self::paginate`] is
+ * called.
+ *
+ * This is useful when you've added or removed children from the space as
+ * the list is based on a cached state that lives server-side, meaning the
+ * /hierarchy request needs to be restarted from scratch to pick up the
+ * changes.
+ */
+    reset(asyncOpts_?: { signal: AbortSignal }): Promise<void>;
+/**
+ * Return the current list of rooms.
+ */
+    rooms(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>>;
+/**
+ * Returns the space of the room list if known.
+ */
+    space(): SpaceRoom | undefined;
+/**
+ * Subscribe to pagination updates.
+ */
+    subscribeToPaginationStateUpdates(listener: SpaceRoomListPaginationStateListener): TaskHandleLike;
+/**
+ * Subscribes to room list updates.
+ */
+    subscribeToRoomUpdate(listener: SpaceRoomListEntriesListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike>;
+/**
+ * Subscribe to space updates.
+ */
+    subscribeToSpaceUpdates(listener: SpaceRoomListSpaceListener): TaskHandleLike;
+}
+/**
+ * @deprecated Use `SpaceRoomListLike` instead.
+ */
+export type SpaceRoomListInterface = SpaceRoomListLike;
+
+
+/**
+ * The `SpaceRoomList` represents a paginated list of direct rooms that belong
+ * to a particular space.
+ *
+ * It can be used to paginate through the list (and have live updates on the
+ * pagination state) as well as subscribe to changes as rooms are joined or
+ * left.
+ *
+ * The `SpaceRoomList` also automatically subscribes to client room changes and
+ * updates the list accordingly as rooms are joined or left.
+ */
+export class SpaceRoomList extends UniffiAbstractObject implements SpaceRoomListLike {
+
+    readonly [uniffiTypeNameSymbol] = "SpaceRoomList";
+    readonly [destructorGuardSymbol]: UniffiGcObject;
+    readonly [pointerLiteralSymbol]: UniffiHandle;
+    // No primary constructor declared for this class.
+private constructor(pointer: UniffiHandle) {
+    super();
+    this[pointerLiteralSymbol] = pointer;
+    this[destructorGuardSymbol] = uniffiTypeSpaceRoomListObjectFactory.bless(pointer);
+}
+
+    
+
+    
+/**
+ * Ask the list to retrieve the next page if the end hasn't been reached
+ * yet. Otherwise it no-ops.
+ */
+    async paginate(asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_paginate(
+                    uniffiTypeSpaceRoomListObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Returns if the room list is currently paginating or not.
+ */
+    paginationState(): SpaceRoomListPaginationState {
+    const __rb: Uint8Array = uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_pagination_state(
+                uniffiTypeSpaceRoomListObjectFactory.clonePointer(this),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+    try {
+        return FfiConverterTypeSpaceRoomListPaginationState.lift(__rb);
+    } finally {
+        nativeModule().rustbuffer_free(__rb);
+    }
+    }
+    
+/**
+ * Clears the room list back to its initial state so that any new changes
+ * to the hierarchy will be included the next time [`Self::paginate`] is
+ * called.
+ *
+ * This is useful when you've added or removed children from the space as
+ * the list is based on a cached state that lives server-side, meaning the
+ * /hierarchy request needs to be restarted from scratch to pick up the
+ * changes.
+ */
+    async reset(asyncOpts_?: { signal: AbortSignal }): Promise<void> {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_reset(
+                    uniffiTypeSpaceRoomListObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            
+        );
+    }
+    
+/**
+ * Return the current list of rooms.
+ */
+    async rooms(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>> {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_rooms(
+                    uniffiTypeSpaceRoomListObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterSequenceTypeSpaceRoom.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            
+        );
+    }
+    
+/**
+ * Returns the space of the room list if known.
+ */
+    space(): SpaceRoom | undefined {
+    const __rb: Uint8Array = uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_space(
+                uniffiTypeSpaceRoomListObjectFactory.clonePointer(this),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+    try {
+        return FfiConverterOptionalTypeSpaceRoom.lift(__rb);
+    } finally {
+        nativeModule().rustbuffer_free(__rb);
+    }
+    }
+    
+/**
+ * Subscribe to pagination updates.
+ */
+    subscribeToPaginationStateUpdates(listener: SpaceRoomListPaginationStateListener): TaskHandleLike {
+    return FfiConverterTypeTaskHandle.lift(uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_subscribe_to_pagination_state_updates(
+                uniffiTypeSpaceRoomListObjectFactory.clonePointer(this),
+        FfiConverterTypeSpaceRoomListPaginationStateListener.lower(listener, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    ));
+    }
+    
+/**
+ * Subscribes to room list updates.
+ */
+    async subscribeToRoomUpdate(listener: SpaceRoomListEntriesListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike> {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_subscribe_to_room_update(
+                    uniffiTypeSpaceRoomListObjectFactory.clonePointer(this),FfiConverterTypeSpaceRoomListEntriesListener.lower(listener, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u64,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_u64,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u64,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_u64,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            /*liftFunc:*/ FfiConverterTypeTaskHandle.lift.bind(FfiConverterTypeTaskHandle),
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            
+        );
+    }
+    
+/**
+ * Subscribe to space updates.
+ */
+    subscribeToSpaceUpdates(listener: SpaceRoomListSpaceListener): TaskHandleLike {
+    return FfiConverterTypeTaskHandle.lift(uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_subscribe_to_space_updates(
+                uniffiTypeSpaceRoomListObjectFactory.clonePointer(this),
+        FfiConverterTypeSpaceRoomListSpaceListener.lower(listener, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    ));
+    }
+    
+
+    uniffiDestroy(): void {
+        const ptr = (this as any)[destructorGuardSymbol];
+        if (ptr !== undefined) {
+            const pointer = uniffiTypeSpaceRoomListObjectFactory.pointer(this);
+            uniffiTypeSpaceRoomListObjectFactory.freePointer(pointer);
+            uniffiTypeSpaceRoomListObjectFactory.unbless(ptr);
+            delete (this as any)[destructorGuardSymbol];
+        }
+    }
+
+    static instanceOf(obj_: any): obj_ is SpaceRoomList {
+        return uniffiTypeSpaceRoomListObjectFactory.isConcreteType(obj_);
+    }
+
+    
+}
+
+const uniffiTypeSpaceRoomListObjectFactory: UniffiObjectFactory<SpaceRoomListLike> = (() => {
+    
+    /// <reference lib="es2021" />
+    const registry = typeof FinalizationRegistry !== 'undefined' ? new FinalizationRegistry<UniffiHandle>((heldValue: UniffiHandle) => {
+        uniffiTypeSpaceRoomListObjectFactory.freePointer(heldValue);
+    }) : null;
+    
+    return {
+    create(pointer: UniffiHandle): SpaceRoomListLike {
+        const instance = Object.create(SpaceRoomList.prototype);
+        instance[pointerLiteralSymbol] = pointer;
+        instance[destructorGuardSymbol] = this.bless(pointer);
+        instance[uniffiTypeNameSymbol] = "SpaceRoomList";
+        return instance;
+    },
+
+    
+    bless(p: UniffiHandle): UniffiGcObject {
+        const ptr = {
+            p, // make sure this object doesn't get optimized away.
+            markDestroyed: () => undefined,
+        };
+        if (registry) {
+            registry.register(ptr, p, ptr);
+        }
+        return ptr;
+    },
+
+    unbless(ptr_: UniffiGcObject) {
+        if (registry) {
+            registry.unregister(ptr_);
+        }
+    },
+
+    pointer(obj_: SpaceRoomListLike): UniffiHandle {
+        if ((obj_ as any)[destructorGuardSymbol] === undefined) {
+            throw new UniffiInternalError.UnexpectedNullPointer();
+        }
+        return (obj_ as any)[pointerLiteralSymbol];
+    },
+
+    clonePointer(obj_: SpaceRoomListLike): UniffiHandle {
+        const pointer = this.pointer(obj_);
+        return uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_clone_spaceroomlist(pointer, callStatus),
+            /*liftString:*/ FfiConverterString.lift
+        );
+    },
+
+    freePointer(pointer: UniffiHandle): void {
+        uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_free_spaceroomlist(pointer, callStatus),
+            /*liftString:*/ FfiConverterString.lift
+        );
+    },
+
+    isConcreteType(obj_: any): obj_ is SpaceRoomListLike {
+        return obj_[destructorGuardSymbol] && obj_[uniffiTypeNameSymbol] === "SpaceRoomList";
+    },
+}})();
+const FfiConverterTypeSpaceRoomList = new FfiConverterObject(uniffiTypeSpaceRoomListObjectFactory);
+
+
+// Enum: SpaceFilterUpdate
+export enum SpaceFilterUpdate_Tags {
+    Append = "Append",
+    Clear = "Clear",
+    PushFront = "PushFront",
+    PushBack = "PushBack",
+    PopFront = "PopFront",
+    PopBack = "PopBack",
+    Insert = "Insert",
+    Set = "Set",
+    Remove = "Remove",
+    Truncate = "Truncate",
+    Reset = "Reset"
+}
+export const SpaceFilterUpdate = (() => {
+
+    type Append__interface = {
+        tag: SpaceFilterUpdate_Tags.Append;
+        inner: 
+Readonly<{values: Array<SpaceFilter>}>
+    };
+    class Append_ extends UniffiEnum implements Append__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
+        readonly tag = SpaceFilterUpdate_Tags.Append;
+        readonly inner: 
+Readonly<{values: Array<SpaceFilter>}>;
+        constructor(
+inner: {values: Array<SpaceFilter> }) {
+            super("SpaceFilterUpdate", "Append");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {values: Array<SpaceFilter> }): Append_ {
+            return new Append_(inner);
+        }
+
+        static instanceOf(obj: any): obj is Append_ {
+            return obj.tag === SpaceFilterUpdate_Tags.Append;
+        }
+
+    }
+
+    type Clear__interface = {
+        tag: SpaceFilterUpdate_Tags.Clear
+    };
+    class Clear_ extends UniffiEnum implements Clear__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
+        readonly tag = SpaceFilterUpdate_Tags.Clear;
+        constructor() {
+            super("SpaceFilterUpdate", "Clear");
+        }
+
+        static new(): Clear_ {
+            return new Clear_();
+        }
+
+        static instanceOf(obj: any): obj is Clear_ {
+            return obj.tag === SpaceFilterUpdate_Tags.Clear;
+        }
+
+    }
+
+    type PushFront__interface = {
+        tag: SpaceFilterUpdate_Tags.PushFront;
+        inner: 
+Readonly<{value: SpaceFilter}>
+    };
+    class PushFront_ extends UniffiEnum implements PushFront__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
+        readonly tag = SpaceFilterUpdate_Tags.PushFront;
+        readonly inner: 
+Readonly<{value: SpaceFilter}>;
+        constructor(
+inner: {value: SpaceFilter }) {
+            super("SpaceFilterUpdate", "PushFront");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {value: SpaceFilter }): PushFront_ {
+            return new PushFront_(inner);
+        }
+
+        static instanceOf(obj: any): obj is PushFront_ {
+            return obj.tag === SpaceFilterUpdate_Tags.PushFront;
+        }
+
+    }
+
+    type PushBack__interface = {
+        tag: SpaceFilterUpdate_Tags.PushBack;
+        inner: 
+Readonly<{value: SpaceFilter}>
+    };
+    class PushBack_ extends UniffiEnum implements PushBack__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
+        readonly tag = SpaceFilterUpdate_Tags.PushBack;
+        readonly inner: 
+Readonly<{value: SpaceFilter}>;
+        constructor(
+inner: {value: SpaceFilter }) {
+            super("SpaceFilterUpdate", "PushBack");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {value: SpaceFilter }): PushBack_ {
+            return new PushBack_(inner);
+        }
+
+        static instanceOf(obj: any): obj is PushBack_ {
+            return obj.tag === SpaceFilterUpdate_Tags.PushBack;
+        }
+
+    }
+
+    type PopFront__interface = {
+        tag: SpaceFilterUpdate_Tags.PopFront
+    };
+    class PopFront_ extends UniffiEnum implements PopFront__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
+        readonly tag = SpaceFilterUpdate_Tags.PopFront;
+        constructor() {
+            super("SpaceFilterUpdate", "PopFront");
+        }
+
+        static new(): PopFront_ {
+            return new PopFront_();
+        }
+
+        static instanceOf(obj: any): obj is PopFront_ {
+            return obj.tag === SpaceFilterUpdate_Tags.PopFront;
+        }
+
+    }
+
+    type PopBack__interface = {
+        tag: SpaceFilterUpdate_Tags.PopBack
+    };
+    class PopBack_ extends UniffiEnum implements PopBack__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
+        readonly tag = SpaceFilterUpdate_Tags.PopBack;
+        constructor() {
+            super("SpaceFilterUpdate", "PopBack");
+        }
+
+        static new(): PopBack_ {
+            return new PopBack_();
+        }
+
+        static instanceOf(obj: any): obj is PopBack_ {
+            return obj.tag === SpaceFilterUpdate_Tags.PopBack;
+        }
+
+    }
+
+    type Insert__interface = {
+        tag: SpaceFilterUpdate_Tags.Insert;
+        inner: 
+Readonly<{index: number; value: SpaceFilter}>
+    };
+    class Insert_ extends UniffiEnum implements Insert__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
+        readonly tag = SpaceFilterUpdate_Tags.Insert;
+        readonly inner: 
+Readonly<{index: number; value: SpaceFilter}>;
+        constructor(
+inner: {index: number; value: SpaceFilter }) {
+            super("SpaceFilterUpdate", "Insert");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {index: number; value: SpaceFilter }): Insert_ {
+            return new Insert_(inner);
+        }
+
+        static instanceOf(obj: any): obj is Insert_ {
+            return obj.tag === SpaceFilterUpdate_Tags.Insert;
+        }
+
+    }
+
+    type Set__interface = {
+        tag: SpaceFilterUpdate_Tags.Set;
+        inner: 
+Readonly<{index: number; value: SpaceFilter}>
+    };
+    class Set_ extends UniffiEnum implements Set__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
+        readonly tag = SpaceFilterUpdate_Tags.Set;
+        readonly inner: 
+Readonly<{index: number; value: SpaceFilter}>;
+        constructor(
+inner: {index: number; value: SpaceFilter }) {
+            super("SpaceFilterUpdate", "Set");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {index: number; value: SpaceFilter }): Set_ {
+            return new Set_(inner);
+        }
+
+        static instanceOf(obj: any): obj is Set_ {
+            return obj.tag === SpaceFilterUpdate_Tags.Set;
+        }
+
+    }
+
+    type Remove__interface = {
+        tag: SpaceFilterUpdate_Tags.Remove;
+        inner: 
+Readonly<{index: number}>
+    };
+    class Remove_ extends UniffiEnum implements Remove__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
+        readonly tag = SpaceFilterUpdate_Tags.Remove;
+        readonly inner: 
+Readonly<{index: number}>;
+        constructor(
+inner: {index: number }) {
+            super("SpaceFilterUpdate", "Remove");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {index: number }): Remove_ {
+            return new Remove_(inner);
+        }
+
+        static instanceOf(obj: any): obj is Remove_ {
+            return obj.tag === SpaceFilterUpdate_Tags.Remove;
+        }
+
+    }
+
+    type Truncate__interface = {
+        tag: SpaceFilterUpdate_Tags.Truncate;
+        inner: 
+Readonly<{length: number}>
+    };
+    class Truncate_ extends UniffiEnum implements Truncate__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
+        readonly tag = SpaceFilterUpdate_Tags.Truncate;
+        readonly inner: 
+Readonly<{length: number}>;
+        constructor(
+inner: {length: number }) {
+            super("SpaceFilterUpdate", "Truncate");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {length: number }): Truncate_ {
+            return new Truncate_(inner);
+        }
+
+        static instanceOf(obj: any): obj is Truncate_ {
+            return obj.tag === SpaceFilterUpdate_Tags.Truncate;
+        }
+
+    }
+
+    type Reset__interface = {
+        tag: SpaceFilterUpdate_Tags.Reset;
+        inner: 
+Readonly<{values: Array<SpaceFilter>}>
+    };
+    class Reset_ extends UniffiEnum implements Reset__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
+        readonly tag = SpaceFilterUpdate_Tags.Reset;
+        readonly inner: 
+Readonly<{values: Array<SpaceFilter>}>;
+        constructor(
+inner: {values: Array<SpaceFilter> }) {
+            super("SpaceFilterUpdate", "Reset");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {values: Array<SpaceFilter> }): Reset_ {
+            return new Reset_(inner);
+        }
+
+        static instanceOf(obj: any): obj is Reset_ {
+            return obj.tag === SpaceFilterUpdate_Tags.Reset;
+        }
+
+    }
+
+    function instanceOf(obj: any): obj is SpaceFilterUpdate {
+        return obj[uniffiTypeNameSymbol] === "SpaceFilterUpdate";
+    }
+
+    return Object.freeze({
+        instanceOf,
+  Append: Append_, 
+  Clear: Clear_, 
+  PushFront: PushFront_, 
+  PushBack: PushBack_, 
+  PopFront: PopFront_, 
+  PopBack: PopBack_, 
+  Insert: Insert_, 
+  Set: Set_, 
+  Remove: Remove_, 
+  Truncate: Truncate_, 
+  Reset: Reset_
+    });
+
+})();
+export type SpaceFilterUpdate = InstanceType<
+    typeof SpaceFilterUpdate['Append' | 'Clear' | 'PushFront' | 'PushBack' | 'PopFront' | 'PopBack' | 'Insert' | 'Set' | 'Remove' | 'Truncate' | 'Reset']
+>;
+
+// FfiConverter for enum SpaceFilterUpdate
+const FfiConverterTypeSpaceFilterUpdate = (() => {
+    type TypeName = SpaceFilterUpdate;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            switch (c.readI32()) {
+                case 1: return new SpaceFilterUpdate.Append({values: FfiConverterSequenceTypeSpaceFilter.readFromCursor(c) });
+                case 2: return new SpaceFilterUpdate.Clear();
+                case 3: return new SpaceFilterUpdate.PushFront({value: FfiConverterTypeSpaceFilter.readFromCursor(c) });
+                case 4: return new SpaceFilterUpdate.PushBack({value: FfiConverterTypeSpaceFilter.readFromCursor(c) });
+                case 5: return new SpaceFilterUpdate.PopFront();
+                case 6: return new SpaceFilterUpdate.PopBack();
+                case 7: return new SpaceFilterUpdate.Insert({index: FfiConverterUInt32.readFromCursor(c), value: FfiConverterTypeSpaceFilter.readFromCursor(c) });
+                case 8: return new SpaceFilterUpdate.Set({index: FfiConverterUInt32.readFromCursor(c), value: FfiConverterTypeSpaceFilter.readFromCursor(c) });
+                case 9: return new SpaceFilterUpdate.Remove({index: FfiConverterUInt32.readFromCursor(c) });
+                case 10: return new SpaceFilterUpdate.Truncate({length: FfiConverterUInt32.readFromCursor(c) });
+                case 11: return new SpaceFilterUpdate.Reset({values: FfiConverterSequenceTypeSpaceFilter.readFromCursor(c) });
+                default: throw new UniffiInternalError.UnexpectedEnumCase();
+            }
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            switch (value.tag) {
+                case SpaceFilterUpdate_Tags.Append: {
+                    c.writeI32(1);
+                    const inner = value.inner;
+                    FfiConverterSequenceTypeSpaceFilter.writeIntoCursor(inner.values, c);
+                    return;
+                }
+                case SpaceFilterUpdate_Tags.Clear: {
+                    c.writeI32(2);
+                    return;
+                }
+                case SpaceFilterUpdate_Tags.PushFront: {
+                    c.writeI32(3);
+                    const inner = value.inner;
+                    FfiConverterTypeSpaceFilter.writeIntoCursor(inner.value, c);
+                    return;
+                }
+                case SpaceFilterUpdate_Tags.PushBack: {
+                    c.writeI32(4);
+                    const inner = value.inner;
+                    FfiConverterTypeSpaceFilter.writeIntoCursor(inner.value, c);
+                    return;
+                }
+                case SpaceFilterUpdate_Tags.PopFront: {
+                    c.writeI32(5);
+                    return;
+                }
+                case SpaceFilterUpdate_Tags.PopBack: {
+                    c.writeI32(6);
+                    return;
+                }
+                case SpaceFilterUpdate_Tags.Insert: {
+                    c.writeI32(7);
+                    const inner = value.inner;
+                    FfiConverterUInt32.writeIntoCursor(inner.index, c);
+                    FfiConverterTypeSpaceFilter.writeIntoCursor(inner.value, c);
+                    return;
+                }
+                case SpaceFilterUpdate_Tags.Set: {
+                    c.writeI32(8);
+                    const inner = value.inner;
+                    FfiConverterUInt32.writeIntoCursor(inner.index, c);
+                    FfiConverterTypeSpaceFilter.writeIntoCursor(inner.value, c);
+                    return;
+                }
+                case SpaceFilterUpdate_Tags.Remove: {
+                    c.writeI32(9);
+                    const inner = value.inner;
+                    FfiConverterUInt32.writeIntoCursor(inner.index, c);
+                    return;
+                }
+                case SpaceFilterUpdate_Tags.Truncate: {
+                    c.writeI32(10);
+                    const inner = value.inner;
+                    FfiConverterUInt32.writeIntoCursor(inner.length, c);
+                    return;
+                }
+                case SpaceFilterUpdate_Tags.Reset: {
+                    c.writeI32(11);
+                    const inner = value.inner;
+                    FfiConverterSequenceTypeSpaceFilter.writeIntoCursor(inner.values, c);
+                    return;
+                }
+                default:
+                    // Throwing from here means that SpaceFilterUpdate_Tags hasn't matched an ordinal.
+                    throw new UniffiInternalError.UnexpectedEnumCase();
+            }
+        }
+        allocationSize(value: TypeName): number {
+            switch (value.tag) {
+                case SpaceFilterUpdate_Tags.Append: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterSequenceTypeSpaceFilter.allocationSize(inner.values);
+                    return size;
+                }
+                case SpaceFilterUpdate_Tags.Clear: {
+                    return 4;
+                }
+                case SpaceFilterUpdate_Tags.PushFront: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterTypeSpaceFilter.allocationSize(inner.value);
+                    return size;
+                }
+                case SpaceFilterUpdate_Tags.PushBack: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterTypeSpaceFilter.allocationSize(inner.value);
+                    return size;
+                }
+                case SpaceFilterUpdate_Tags.PopFront: {
+                    return 4;
+                }
+                case SpaceFilterUpdate_Tags.PopBack: {
+                    return 4;
+                }
+                case SpaceFilterUpdate_Tags.Insert: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterUInt32.allocationSize(inner.index);
+                    size += FfiConverterTypeSpaceFilter.allocationSize(inner.value);
+                    return size;
+                }
+                case SpaceFilterUpdate_Tags.Set: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterUInt32.allocationSize(inner.index);
+                    size += FfiConverterTypeSpaceFilter.allocationSize(inner.value);
+                    return size;
+                }
+                case SpaceFilterUpdate_Tags.Remove: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterUInt32.allocationSize(inner.index);
+                    return size;
+                }
+                case SpaceFilterUpdate_Tags.Truncate: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterUInt32.allocationSize(inner.length);
+                    return size;
+                }
+                case SpaceFilterUpdate_Tags.Reset: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterSequenceTypeSpaceFilter.allocationSize(inner.values);
+                    return size;
+                }
+                default: throw new UniffiInternalError.UnexpectedEnumCase();
+            }
+        }
+    }
+    return new FFIConverter();
+})();
+
+
+export interface SpaceServiceSpaceFiltersListener {
+    
+    onUpdate(filterUpdates: Array<SpaceFilterUpdate>): void;
+}
+
+
+
+// Put the implementation in a struct so we don't pollute the top-level namespace
+const uniffiCallbackInterfaceSpaceServiceSpaceFiltersListener: { vtable: any; register: () => void; } = {
+    // Create the VTable using a series of closures.
+    // ts automatically converts these into C callback functions.
+    vtable: {
+        on_update: (
+            uniffiHandle: bigint,
+            filterUpdates: Uint8Array,) => {
+            const uniffiMakeCall = 
+            ()
+            : void => {
+                const jsCallback = FfiConverterTypeSpaceServiceSpaceFiltersListener.lift(uniffiHandle);
+                return jsCallback.onUpdate(
+                    FfiConverterSequenceTypeSpaceFilterUpdate.lift(filterUpdates)
+                )
+            };
+            const uniffiResult = UniffiResult.ready<void>();
+            const uniffiHandleSuccess = (obj: any) => {};
+            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
+                UniffiResult.writeError(uniffiResult, code, errBuf);
+            };
+            uniffiTraitInterfaceCall(
+                /*makeCall:*/ uniffiMakeCall,
+                /*handleSuccess:*/ uniffiHandleSuccess,
+                /*handleError:*/ uniffiHandleError,
+                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
+                /*alloc:*/ nativeModule().rustbuffer_alloc,
+            )
+            return uniffiResult;
+        },
+        uniffi_free: (uniffiHandle: UniffiHandle): void => {
+            // this will throw a stale handle error if the handle isn't found.
+            FfiConverterTypeSpaceServiceSpaceFiltersListener.drop(uniffiHandle);
+        },
+        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
+            return FfiConverterTypeSpaceServiceSpaceFiltersListener.clone(uniffiHandle);
+        }
+    },
+    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spaceservicespacefilterslistener(
+            uniffiCallbackInterfaceSpaceServiceSpaceFiltersListener.vtable
+        );
+    },
+};
+
+// FfiConverter protocol for callback interfaces
+const FfiConverterTypeSpaceServiceSpaceFiltersListener = new FfiConverterCallback<SpaceServiceSpaceFiltersListener>();
+
+
+export interface SpaceServiceJoinedSpacesListener {
+    
+    onUpdate(roomUpdates: Array<SpaceListUpdate>): void;
+}
+
+
+
+// Put the implementation in a struct so we don't pollute the top-level namespace
+const uniffiCallbackInterfaceSpaceServiceJoinedSpacesListener: { vtable: any; register: () => void; } = {
+    // Create the VTable using a series of closures.
+    // ts automatically converts these into C callback functions.
+    vtable: {
+        on_update: (
+            uniffiHandle: bigint,
+            roomUpdates: Uint8Array,) => {
+            const uniffiMakeCall = 
+            ()
+            : void => {
+                const jsCallback = FfiConverterTypeSpaceServiceJoinedSpacesListener.lift(uniffiHandle);
+                return jsCallback.onUpdate(
+                    FfiConverterSequenceTypeSpaceListUpdate.lift(roomUpdates)
+                )
+            };
+            const uniffiResult = UniffiResult.ready<void>();
+            const uniffiHandleSuccess = (obj: any) => {};
+            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
+                UniffiResult.writeError(uniffiResult, code, errBuf);
+            };
+            uniffiTraitInterfaceCall(
+                /*makeCall:*/ uniffiMakeCall,
+                /*handleSuccess:*/ uniffiHandleSuccess,
+                /*handleError:*/ uniffiHandleError,
+                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
+                /*alloc:*/ nativeModule().rustbuffer_alloc,
+            )
+            return uniffiResult;
+        },
+        uniffi_free: (uniffiHandle: UniffiHandle): void => {
+            // this will throw a stale handle error if the handle isn't found.
+            FfiConverterTypeSpaceServiceJoinedSpacesListener.drop(uniffiHandle);
+        },
+        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
+            return FfiConverterTypeSpaceServiceJoinedSpacesListener.clone(uniffiHandle);
+        }
+    },
+    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spaceservicejoinedspaceslistener(
+            uniffiCallbackInterfaceSpaceServiceJoinedSpacesListener.vtable
+        );
+    },
+};
+
+// FfiConverter protocol for callback interfaces
+const FfiConverterTypeSpaceServiceJoinedSpacesListener = new FfiConverterCallback<SpaceServiceJoinedSpacesListener>();
+
+/**
+ * The main entry point into the Spaces facilities.
+ *
+ * The spaces service is responsible for retrieving one's joined rooms,
+ * building a graph out of their `m.space.parent` and `m.space.child` state
+ * events, and providing access to the top-level spaces and their children.
+ */
+export interface SpaceServiceLike {
+    
+    addChildToSpace(childId: string, spaceId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+/**
+ * Returns a flattened list containing all the spaces where the user has
+ * permission to send `m.space.child` state events.
+ *
+ * Note: Unlike [`Self::top_level_joined_spaces()`], this method does not
+ * recompute the space graph, nor does it notify subscribers about changes.
+ */
+    editableSpaces(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>>;
+/**
+ * Returns the corresponding `SpaceRoom` for the given room ID, or `None`
+ * if it isn't known.
+ */
+    getSpaceRoom(roomId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<SpaceRoom | undefined>;
+/**
+ * Returns the room IDs of all known direct parents of the given child
+ * space or room.
+ *
+ * This is a much cheaper version of [`Self::joined_parents_of_child()`]
+ * that doesn't build any `SpaceRoom` instances, it only reads the existing
+ * space graph.
+ *
+ * The returned IDs are always joined spaces, as that's all the space graph
+ * includes. Note that an empty result either means that the child is a
+ * top-level space (which has no direct parents) or the child isn't part of
+ * the space graph at all. See [`Self::top_level_ancestors_of()`] if you
+ * need that particular level of detail.
+ *
+ * Note: Unlike [`Self::top_level_joined_spaces()`], this method does not
+ * recompute the space graph nor notify subscribers about changes.
+ */
+    joinedParentIdsOfChild(childId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<Array<string>>;
+/**
+ * Returns all known direct-parents of a given space room ID.
+ */
+    joinedParentsOfChild(childId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<Array<SpaceRoom>>;
+/**
+ * Start a space leave process returning a [`LeaveSpaceHandle`] from which
+ * rooms can be retrieved in reversed BFS order starting from the requested
+ * `space_id` graph node. If the room is unknown then an error will be
+ * returned.
+ *
+ * Once the rooms to be left are chosen the handle can be used to leave
+ * them.
+ */
+    leaveSpace(spaceId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<LeaveSpaceHandleLike>;
+    removeChildFromSpace(childId: string, spaceId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+/**
+ * Space filters provide access to a custom subset of the space graph that
+ * can be used in tandem with the [`crate::RoomListService`] to narrow down
+ * the presented rooms.
+ *
+ * They are limited to the first 2 levels of the graph, with the first
+ * level only containing direct descendants while the second holds the rest
+ * of them recursively.
+ */
+    spaceFilters(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceFilter>>;
+/**
+ * Returns a `SpaceRoomList` for the given space ID.
+ */
+    spaceRoomList(spaceId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<SpaceRoomListLike>;
+/**
+ * Subscribe to changes or updates to the space filters.
+ */
+    subscribeToSpaceFilters(listener: SpaceServiceSpaceFiltersListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike>;
+/**
+ * Subscribes to updates on the joined spaces list. If space rooms are
+ * joined or left, the stream will yield diffs that reflect the changes.
+ */
+    subscribeToTopLevelJoinedSpaces(listener: SpaceServiceJoinedSpacesListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike>;
+/**
+ * Returns the room IDs of the top-level joined space(s) that the given
+ * child room/space descends from, by walking the space graph upwards.
+ *
+ * A room/space can be the child of multiple spaces, so this might return
+ * multiple top-level spaces (in no order).
+ *
+ * A top-level space is its own only ancestor, which makes
+ * `top_level_ancestors_of(id) == [id]` a cheap top-level space check.
+ *
+ * Returns an empty vector if the room isn't part of the graph, which is
+ * notably the case for a room that was joined too recently for the graph
+ * to have been rebuilt.
+ *
+ * Note: Unlike [`Self::top_level_joined_spaces()`], this method does not
+ * recompute the space graph nor notify subscribers about changes.
+ */
+    topLevelAncestorsOf(childId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<Array<string>>;
+/**
+ * Returns a list of all the top-level joined spaces. It will eagerly
+ * compute the latest version and also notify subscribers if there were any
+ * changes.
+ */
+    topLevelJoinedSpaces(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>>;
+}
+/**
+ * @deprecated Use `SpaceServiceLike` instead.
+ */
+export type SpaceServiceInterface = SpaceServiceLike;
+
+
+/**
+ * The main entry point into the Spaces facilities.
+ *
+ * The spaces service is responsible for retrieving one's joined rooms,
+ * building a graph out of their `m.space.parent` and `m.space.child` state
+ * events, and providing access to the top-level spaces and their children.
+ */
+export class SpaceService extends UniffiAbstractObject implements SpaceServiceLike {
+
+    readonly [uniffiTypeNameSymbol] = "SpaceService";
+    readonly [destructorGuardSymbol]: UniffiGcObject;
+    readonly [pointerLiteralSymbol]: UniffiHandle;
+    // No primary constructor declared for this class.
+private constructor(pointer: UniffiHandle) {
+    super();
+    this[pointerLiteralSymbol] = pointer;
+    this[destructorGuardSymbol] = uniffiTypeSpaceServiceObjectFactory.bless(pointer);
+}
+
+    
+
+    
+    async addChildToSpace(childId: string, spaceId: string, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_add_child_to_space(
+                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(childId, nativeModule().rustbuffer_alloc),FfiConverterString.lower(spaceId, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Returns a flattened list containing all the spaces where the user has
+ * permission to send `m.space.child` state events.
+ *
+ * Note: Unlike [`Self::top_level_joined_spaces()`], this method does not
+ * recompute the space graph, nor does it notify subscribers about changes.
+ */
+    async editableSpaces(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>> {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_editable_spaces(
+                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterSequenceTypeSpaceRoom.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            
+        );
+    }
+    
+/**
+ * Returns the corresponding `SpaceRoom` for the given room ID, or `None`
+ * if it isn't known.
+ */
+    async getSpaceRoom(roomId: string, asyncOpts_?: { signal: AbortSignal }): Promise<SpaceRoom | undefined> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_get_space_room(
+                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(roomId, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterOptionalTypeSpaceRoom.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Returns the room IDs of all known direct parents of the given child
+ * space or room.
+ *
+ * This is a much cheaper version of [`Self::joined_parents_of_child()`]
+ * that doesn't build any `SpaceRoom` instances, it only reads the existing
+ * space graph.
+ *
+ * The returned IDs are always joined spaces, as that's all the space graph
+ * includes. Note that an empty result either means that the child is a
+ * top-level space (which has no direct parents) or the child isn't part of
+ * the space graph at all. See [`Self::top_level_ancestors_of()`] if you
+ * need that particular level of detail.
+ *
+ * Note: Unlike [`Self::top_level_joined_spaces()`], this method does not
+ * recompute the space graph nor notify subscribers about changes.
+ */
+    async joinedParentIdsOfChild(childId: string, asyncOpts_?: { signal: AbortSignal }): Promise<Array<string>> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_joined_parent_ids_of_child(
+                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(childId, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterSequenceString.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Returns all known direct-parents of a given space room ID.
+ */
+    async joinedParentsOfChild(childId: string, asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_joined_parents_of_child(
+                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(childId, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterSequenceTypeSpaceRoom.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Start a space leave process returning a [`LeaveSpaceHandle`] from which
+ * rooms can be retrieved in reversed BFS order starting from the requested
+ * `space_id` graph node. If the room is unknown then an error will be
+ * returned.
+ *
+ * Once the rooms to be left are chosen the handle can be used to leave
+ * them.
+ */
+    async leaveSpace(spaceId: string, asyncOpts_?: { signal: AbortSignal }): Promise<LeaveSpaceHandleLike> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_leave_space(
+                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(spaceId, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u64,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_u64,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u64,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_u64,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            /*liftFunc:*/ FfiConverterTypeLeaveSpaceHandle.lift.bind(FfiConverterTypeLeaveSpaceHandle),
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+    async removeChildFromSpace(childId: string, spaceId: string, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_remove_child_from_space(
+                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(childId, nativeModule().rustbuffer_alloc),FfiConverterString.lower(spaceId, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Space filters provide access to a custom subset of the space graph that
+ * can be used in tandem with the [`crate::RoomListService`] to narrow down
+ * the presented rooms.
+ *
+ * They are limited to the first 2 levels of the graph, with the first
+ * level only containing direct descendants while the second holds the rest
+ * of them recursively.
+ */
+    async spaceFilters(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceFilter>> {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_space_filters(
+                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterSequenceTypeSpaceFilter.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            
+        );
+    }
+    
+/**
+ * Returns a `SpaceRoomList` for the given space ID.
+ */
+    async spaceRoomList(spaceId: string, asyncOpts_?: { signal: AbortSignal }): Promise<SpaceRoomListLike> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_space_room_list(
+                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(spaceId, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u64,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_u64,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u64,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_u64,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            /*liftFunc:*/ FfiConverterTypeSpaceRoomList.lift.bind(FfiConverterTypeSpaceRoomList),
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Subscribe to changes or updates to the space filters.
+ */
+    async subscribeToSpaceFilters(listener: SpaceServiceSpaceFiltersListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike> {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_subscribe_to_space_filters(
+                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterTypeSpaceServiceSpaceFiltersListener.lower(listener, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u64,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_u64,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u64,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_u64,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            /*liftFunc:*/ FfiConverterTypeTaskHandle.lift.bind(FfiConverterTypeTaskHandle),
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            
+        );
+    }
+    
+/**
+ * Subscribes to updates on the joined spaces list. If space rooms are
+ * joined or left, the stream will yield diffs that reflect the changes.
+ */
+    async subscribeToTopLevelJoinedSpaces(listener: SpaceServiceJoinedSpacesListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike> {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_subscribe_to_top_level_joined_spaces(
+                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterTypeSpaceServiceJoinedSpacesListener.lower(listener, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u64,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_u64,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u64,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_u64,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            /*liftFunc:*/ FfiConverterTypeTaskHandle.lift.bind(FfiConverterTypeTaskHandle),
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            
+        );
+    }
+    
+/**
+ * Returns the room IDs of the top-level joined space(s) that the given
+ * child room/space descends from, by walking the space graph upwards.
+ *
+ * A room/space can be the child of multiple spaces, so this might return
+ * multiple top-level spaces (in no order).
+ *
+ * A top-level space is its own only ancestor, which makes
+ * `top_level_ancestors_of(id) == [id]` a cheap top-level space check.
+ *
+ * Returns an empty vector if the room isn't part of the graph, which is
+ * notably the case for a room that was joined too recently for the graph
+ * to have been rebuilt.
+ *
+ * Note: Unlike [`Self::top_level_joined_spaces()`], this method does not
+ * recompute the space graph nor notify subscribers about changes.
+ */
+    async topLevelAncestorsOf(childId: string, asyncOpts_?: { signal: AbortSignal }): Promise<Array<string>> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_top_level_ancestors_of(
+                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(childId, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterSequenceString.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Returns a list of all the top-level joined spaces. It will eagerly
+ * compute the latest version and also notify subscribers if there were any
+ * changes.
+ */
+    async topLevelJoinedSpaces(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>> {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_top_level_joined_spaces(
+                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterSequenceTypeSpaceRoom.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            
+        );
+    }
+    
+
+    uniffiDestroy(): void {
+        const ptr = (this as any)[destructorGuardSymbol];
+        if (ptr !== undefined) {
+            const pointer = uniffiTypeSpaceServiceObjectFactory.pointer(this);
+            uniffiTypeSpaceServiceObjectFactory.freePointer(pointer);
+            uniffiTypeSpaceServiceObjectFactory.unbless(ptr);
+            delete (this as any)[destructorGuardSymbol];
+        }
+    }
+
+    static instanceOf(obj_: any): obj_ is SpaceService {
+        return uniffiTypeSpaceServiceObjectFactory.isConcreteType(obj_);
+    }
+
+    
+}
+
+const uniffiTypeSpaceServiceObjectFactory: UniffiObjectFactory<SpaceServiceLike> = (() => {
+    
+    /// <reference lib="es2021" />
+    const registry = typeof FinalizationRegistry !== 'undefined' ? new FinalizationRegistry<UniffiHandle>((heldValue: UniffiHandle) => {
+        uniffiTypeSpaceServiceObjectFactory.freePointer(heldValue);
+    }) : null;
+    
+    return {
+    create(pointer: UniffiHandle): SpaceServiceLike {
+        const instance = Object.create(SpaceService.prototype);
+        instance[pointerLiteralSymbol] = pointer;
+        instance[destructorGuardSymbol] = this.bless(pointer);
+        instance[uniffiTypeNameSymbol] = "SpaceService";
+        return instance;
+    },
+
+    
+    bless(p: UniffiHandle): UniffiGcObject {
+        const ptr = {
+            p, // make sure this object doesn't get optimized away.
+            markDestroyed: () => undefined,
+        };
+        if (registry) {
+            registry.register(ptr, p, ptr);
+        }
+        return ptr;
+    },
+
+    unbless(ptr_: UniffiGcObject) {
+        if (registry) {
+            registry.unregister(ptr_);
+        }
+    },
+
+    pointer(obj_: SpaceServiceLike): UniffiHandle {
+        if ((obj_ as any)[destructorGuardSymbol] === undefined) {
+            throw new UniffiInternalError.UnexpectedNullPointer();
+        }
+        return (obj_ as any)[pointerLiteralSymbol];
+    },
+
+    clonePointer(obj_: SpaceServiceLike): UniffiHandle {
+        const pointer = this.pointer(obj_);
+        return uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_clone_spaceservice(pointer, callStatus),
+            /*liftString:*/ FfiConverterString.lift
+        );
+    },
+
+    freePointer(pointer: UniffiHandle): void {
+        uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_free_spaceservice(pointer, callStatus),
+            /*liftString:*/ FfiConverterString.lift
+        );
+    },
+
+    isConcreteType(obj_: any): obj_ is SpaceServiceLike {
+        return obj_[destructorGuardSymbol] && obj_[uniffiTypeNameSymbol] === "SpaceService";
+    },
+}})();
+const FfiConverterTypeSpaceService = new FfiConverterObject(uniffiTypeSpaceServiceObjectFactory);
 
 export interface RoomMessageEventContentWithoutRelationLike {
     
@@ -23807,7 +27179,7 @@ inner: {timestamp: Timestamp; sender: string; isOwn: boolean; profile: ProfileDe
     type RemoteInvite__interface = {
         tag: LatestEventValue_Tags.RemoteInvite;
         inner: 
-Readonly<{timestamp: Timestamp; inviter?: string; inviterProfile: ProfileDetails}>
+Readonly<{inviter?: string; inviterProfile: ProfileDetails}>
     };
     class RemoteInvite_ extends UniffiEnum implements RemoteInvite__interface {
         /**
@@ -23817,15 +27189,15 @@ Readonly<{timestamp: Timestamp; inviter?: string; inviterProfile: ProfileDetails
         readonly [uniffiTypeNameSymbol] = "LatestEventValue";
         readonly tag = LatestEventValue_Tags.RemoteInvite;
         readonly inner: 
-Readonly<{timestamp: Timestamp; inviter?: string; inviterProfile: ProfileDetails}>;
+Readonly<{inviter?: string; inviterProfile: ProfileDetails}>;
         constructor(
-inner: {timestamp: Timestamp; inviter?: string; inviterProfile: ProfileDetails }) {
+inner: {inviter?: string; inviterProfile: ProfileDetails }) {
             super("LatestEventValue", "RemoteInvite");
 
             this.inner = Object.freeze(inner);
         }
         static new(
-inner: {timestamp: Timestamp; inviter?: string; inviterProfile: ProfileDetails }): RemoteInvite_ {
+inner: {inviter?: string; inviterProfile: ProfileDetails }): RemoteInvite_ {
             return new RemoteInvite_(inner);
         }
 
@@ -23894,7 +27266,7 @@ const FfiConverterTypeLatestEventValue = (() => {
             switch (c.readI32()) {
                 case 1: return new LatestEventValue.None();
                 case 2: return new LatestEventValue.Remote({timestamp: FfiConverterTypeTimestamp.readFromCursor(c), sender: FfiConverterString.readFromCursor(c), isOwn: FfiConverterBool.readFromCursor(c), profile: FfiConverterTypeProfileDetails.readFromCursor(c), content: FfiConverterTypeTimelineItemContent.readFromCursor(c) });
-                case 3: return new LatestEventValue.RemoteInvite({timestamp: FfiConverterTypeTimestamp.readFromCursor(c), inviter: FfiConverterOptionalString.readFromCursor(c), inviterProfile: FfiConverterTypeProfileDetails.readFromCursor(c) });
+                case 3: return new LatestEventValue.RemoteInvite({inviter: FfiConverterOptionalString.readFromCursor(c), inviterProfile: FfiConverterTypeProfileDetails.readFromCursor(c) });
                 case 4: return new LatestEventValue.Local({timestamp: FfiConverterTypeTimestamp.readFromCursor(c), sender: FfiConverterString.readFromCursor(c), profile: FfiConverterTypeProfileDetails.readFromCursor(c), content: FfiConverterTypeTimelineItemContent.readFromCursor(c), state: FfiConverterTypeLatestEventValueLocalState.readFromCursor(c) });
                 default: throw new UniffiInternalError.UnexpectedEnumCase();
             }
@@ -23918,7 +27290,6 @@ const FfiConverterTypeLatestEventValue = (() => {
                 case LatestEventValue_Tags.RemoteInvite: {
                     c.writeI32(3);
                     const inner = value.inner;
-                    FfiConverterTypeTimestamp.writeIntoCursor(inner.timestamp, c);
                     FfiConverterOptionalString.writeIntoCursor(inner.inviter, c);
                     FfiConverterTypeProfileDetails.writeIntoCursor(inner.inviterProfile, c);
                     return;
@@ -23956,7 +27327,6 @@ const FfiConverterTypeLatestEventValue = (() => {
                 case LatestEventValue_Tags.RemoteInvite: {
                     const inner = value.inner;
                     let size = 4;
-                    size += FfiConverterTypeTimestamp.allocationSize(inner.timestamp);
                     size += FfiConverterOptionalString.allocationSize(inner.inviter);
                     size += FfiConverterTypeProfileDetails.allocationSize(inner.inviterProfile);
                     return size;
@@ -24776,7 +28146,7 @@ const FfiConverterTypeRelationType = (() => {
 })();
 
 /**
- * A [`TimelineItem`](super::TimelineItem) that doesn't correspond to an event.
+ * A [`TimelineItem`] that doesn't correspond to an event.
  */
 export enum ReceiptType {
     Read,
@@ -25704,6 +29074,61 @@ const uniffiCallbackInterfaceCallDeclineListener: { vtable: any; register: () =>
 const FfiConverterTypeCallDeclineListener = new FfiConverterCallback<CallDeclineListener>();
 
 
+export interface EffectiveRetentionListener {
+    
+    call(retention: RoomRetentionPolicy | undefined): void;
+}
+
+
+
+// Put the implementation in a struct so we don't pollute the top-level namespace
+const uniffiCallbackInterfaceEffectiveRetentionListener: { vtable: any; register: () => void; } = {
+    // Create the VTable using a series of closures.
+    // ts automatically converts these into C callback functions.
+    vtable: {
+        call: (
+            uniffiHandle: bigint,
+            retention: Uint8Array,) => {
+            const uniffiMakeCall = 
+            ()
+            : void => {
+                const jsCallback = FfiConverterTypeEffectiveRetentionListener.lift(uniffiHandle);
+                return jsCallback.call(
+                    FfiConverterOptionalTypeRoomRetentionPolicy.lift(retention)
+                )
+            };
+            const uniffiResult = UniffiResult.ready<void>();
+            const uniffiHandleSuccess = (obj: any) => {};
+            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
+                UniffiResult.writeError(uniffiResult, code, errBuf);
+            };
+            uniffiTraitInterfaceCall(
+                /*makeCall:*/ uniffiMakeCall,
+                /*handleSuccess:*/ uniffiHandleSuccess,
+                /*handleError:*/ uniffiHandleError,
+                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
+                /*alloc:*/ nativeModule().rustbuffer_alloc,
+            )
+            return uniffiResult;
+        },
+        uniffi_free: (uniffiHandle: UniffiHandle): void => {
+            // this will throw a stale handle error if the handle isn't found.
+            FfiConverterTypeEffectiveRetentionListener.drop(uniffiHandle);
+        },
+        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
+            return FfiConverterTypeEffectiveRetentionListener.clone(uniffiHandle);
+        }
+    },
+    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_effectiveretentionlistener(
+            uniffiCallbackInterfaceEffectiveRetentionListener.vtable
+        );
+    },
+};
+
+// FfiConverter protocol for callback interfaces
+const FfiConverterTypeEffectiveRetentionListener = new FfiConverterCallback<EffectiveRetentionListener>();
+
+
 export interface IdentityStatusChangeListener {
     
     call(identityStatusChange: Array<IdentityStatusChange>): void;
@@ -25815,6 +29240,122 @@ const uniffiCallbackInterfaceKnockRequestsListener: { vtable: any; register: () 
 
 // FfiConverter protocol for callback interfaces
 const FfiConverterTypeKnockRequestsListener = new FfiConverterCallback<KnockRequestsListener>();
+
+
+/**
+ * A listener for the changes of a room's members, registered with
+ * [`Room::subscribe_to_members_changes`].
+ */
+export interface RoomMembersChangesListener {
+    
+    onChange(): void;
+}
+
+
+
+// Put the implementation in a struct so we don't pollute the top-level namespace
+const uniffiCallbackInterfaceRoomMembersChangesListener: { vtable: any; register: () => void; } = {
+    // Create the VTable using a series of closures.
+    // ts automatically converts these into C callback functions.
+    vtable: {
+        on_change: (
+            uniffiHandle: bigint,) => {
+            const uniffiMakeCall = 
+            ()
+            : void => {
+                const jsCallback = FfiConverterTypeRoomMembersChangesListener.lift(uniffiHandle);
+                return jsCallback.onChange(
+                )
+            };
+            const uniffiResult = UniffiResult.ready<void>();
+            const uniffiHandleSuccess = (obj: any) => {};
+            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
+                UniffiResult.writeError(uniffiResult, code, errBuf);
+            };
+            uniffiTraitInterfaceCall(
+                /*makeCall:*/ uniffiMakeCall,
+                /*handleSuccess:*/ uniffiHandleSuccess,
+                /*handleError:*/ uniffiHandleError,
+                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
+                /*alloc:*/ nativeModule().rustbuffer_alloc,
+            )
+            return uniffiResult;
+        },
+        uniffi_free: (uniffiHandle: UniffiHandle): void => {
+            // this will throw a stale handle error if the handle isn't found.
+            FfiConverterTypeRoomMembersChangesListener.drop(uniffiHandle);
+        },
+        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
+            return FfiConverterTypeRoomMembersChangesListener.clone(uniffiHandle);
+        }
+    },
+    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roommemberschangeslistener(
+            uniffiCallbackInterfaceRoomMembersChangesListener.vtable
+        );
+    },
+};
+
+// FfiConverter protocol for callback interfaces
+const FfiConverterTypeRoomMembersChangesListener = new FfiConverterCallback<RoomMembersChangesListener>();
+
+
+/**
+ * A listener for the message-like events of a single type, registered with
+ * [`Room::subscribe_to_message_like_events`].
+ */
+export interface RoomMessageLikeEventsListener {
+    
+    onEvent(event: RoomMessageLikeEvent): void;
+}
+
+
+
+// Put the implementation in a struct so we don't pollute the top-level namespace
+const uniffiCallbackInterfaceRoomMessageLikeEventsListener: { vtable: any; register: () => void; } = {
+    // Create the VTable using a series of closures.
+    // ts automatically converts these into C callback functions.
+    vtable: {
+        on_event: (
+            uniffiHandle: bigint,
+            event: Uint8Array,) => {
+            const uniffiMakeCall = 
+            ()
+            : void => {
+                const jsCallback = FfiConverterTypeRoomMessageLikeEventsListener.lift(uniffiHandle);
+                return jsCallback.onEvent(
+                    FfiConverterTypeRoomMessageLikeEvent.lift(event)
+                )
+            };
+            const uniffiResult = UniffiResult.ready<void>();
+            const uniffiHandleSuccess = (obj: any) => {};
+            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
+                UniffiResult.writeError(uniffiResult, code, errBuf);
+            };
+            uniffiTraitInterfaceCall(
+                /*makeCall:*/ uniffiMakeCall,
+                /*handleSuccess:*/ uniffiHandleSuccess,
+                /*handleError:*/ uniffiHandleError,
+                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
+                /*alloc:*/ nativeModule().rustbuffer_alloc,
+            )
+            return uniffiResult;
+        },
+        uniffi_free: (uniffiHandle: UniffiHandle): void => {
+            // this will throw a stale handle error if the handle isn't found.
+            FfiConverterTypeRoomMessageLikeEventsListener.drop(uniffiHandle);
+        },
+        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
+            return FfiConverterTypeRoomMessageLikeEventsListener.clone(uniffiHandle);
+        }
+    },
+    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roommessagelikeeventslistener(
+            uniffiCallbackInterfaceRoomMessageLikeEventsListener.vtable
+        );
+    },
+};
+
+// FfiConverter protocol for callback interfaces
+const FfiConverterTypeRoomMessageLikeEventsListener = new FfiConverterCallback<RoomMessageLikeEventsListener>();
 
 
 export interface RoomInfoListener {
@@ -27144,7 +30685,7 @@ const FfiConverterTypeThreadListPaginationStateListener = new FfiConverterCallba
  * state publisher, making it straightforward to build reactive UIs on top of
  * the thread list.
  *
- * Obtain an instance via [`Room::thread_list_service`].
+ * Obtain an instance via [`crate::Room::thread_list_service`].
  */
 export interface ThreadListServiceLike {
     
@@ -27202,7 +30743,7 @@ export type ThreadListServiceInterface = ThreadListServiceLike;
  * state publisher, making it straightforward to build reactive UIs on top of
  * the thread list.
  *
- * Obtain an instance via [`Room::thread_list_service`].
+ * Obtain an instance via [`crate::Room::thread_list_service`].
  */
 export class ThreadListService extends UniffiAbstractObject implements ThreadListServiceLike {
 
@@ -29498,6 +33039,61 @@ const uniffiCallbackInterfacePaginationStatusListener: { vtable: any; register: 
 // FfiConverter protocol for callback interfaces
 const FfiConverterTypePaginationStatusListener = new FfiConverterCallback<PaginationStatusListener>();
 
+
+export interface FullyReadEventIdListener {
+    
+    onUpdate(eventId: string | undefined): void;
+}
+
+
+
+// Put the implementation in a struct so we don't pollute the top-level namespace
+const uniffiCallbackInterfaceFullyReadEventIdListener: { vtable: any; register: () => void; } = {
+    // Create the VTable using a series of closures.
+    // ts automatically converts these into C callback functions.
+    vtable: {
+        on_update: (
+            uniffiHandle: bigint,
+            eventId: Uint8Array,) => {
+            const uniffiMakeCall = 
+            ()
+            : void => {
+                const jsCallback = FfiConverterTypeFullyReadEventIdListener.lift(uniffiHandle);
+                return jsCallback.onUpdate(
+                    FfiConverterOptionalString.lift(eventId)
+                )
+            };
+            const uniffiResult = UniffiResult.ready<void>();
+            const uniffiHandleSuccess = (obj: any) => {};
+            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
+                UniffiResult.writeError(uniffiResult, code, errBuf);
+            };
+            uniffiTraitInterfaceCall(
+                /*makeCall:*/ uniffiMakeCall,
+                /*handleSuccess:*/ uniffiHandleSuccess,
+                /*handleError:*/ uniffiHandleError,
+                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
+                /*alloc:*/ nativeModule().rustbuffer_alloc,
+            )
+            return uniffiResult;
+        },
+        uniffi_free: (uniffiHandle: UniffiHandle): void => {
+            // this will throw a stale handle error if the handle isn't found.
+            FfiConverterTypeFullyReadEventIdListener.drop(uniffiHandle);
+        },
+        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
+            return FfiConverterTypeFullyReadEventIdListener.clone(uniffiHandle);
+        }
+    },
+    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_fullyreadeventidlistener(
+            uniffiCallbackInterfaceFullyReadEventIdListener.vtable
+        );
+    },
+};
+
+// FfiConverter protocol for callback interfaces
+const FfiConverterTypeFullyReadEventIdListener = new FfiConverterCallback<FullyReadEventIdListener>();
+
 export interface TimelineLike {
     
 /**
@@ -29540,6 +33136,14 @@ export interface TimelineLike {
     endPoll(pollStartEventId: string, text: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
     fetchDetailsForEvent(eventId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
     fetchMembers(asyncOpts_?: { signal: AbortSignal }): Promise<void>;
+/**
+ * Get the ID of the closest visible event at or before the user's
+ * `m.fully_read` marker, or the marker's own event ID if neither is
+ * loaded.
+ *
+ * See [`matrix_sdk_ui::timeline::Timeline::fully_read_event_id`].
+ */
+    fullyReadEventId(): string | undefined;
 /**
  * Get the current timeline item for the given event ID, if any.
  *
@@ -29660,6 +33264,19 @@ export interface TimelineLike {
  */
     sendReply(msg: RoomMessageEventContentWithoutRelationLike, eventId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<SendHandleLike>;
 /**
+ * Sends an already uploaded image as a sticker, such as one of the images
+ * of an image pack.
+ *
+ * In a threaded timeline, the sticker is sent in the thread.
+ *
+ * # Arguments
+ *
+ * - `body` - A textual description of the sticker.
+ * - `url` - The `mxc://` URL of the image.
+ * - `info` - Metadata about the image, if known.
+ */
+    sendSticker(body: string, url: string, info: ImageInfo | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<SendHandleLike>;
+/**
  * Deprecated: use [`Self::send_attachment`] with `AttachmentKind::Video`.
  */
     sendVideo(params: UploadParameters, thumbnailSource: UploadSource | undefined, videoInfo: VideoInfo) /*throws*/: SendAttachmentJoinHandleLike;
@@ -29673,6 +33290,13 @@ export interface TimelineLike {
  */
     sendWithExtraContent(msg: RoomMessageEventContentWithoutRelationLike, extraContentJson: string | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<SendHandleLike>;
     subscribeToBackPaginationStatus(listener: PaginationStatusListener, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<TaskHandleLike>;
+/**
+ * Subscribe to changes of [`Self::fully_read_event_id`]. The listener is
+ * called with the current value right away.
+ *
+ * See [`matrix_sdk_ui::timeline::Timeline::subscribe_fully_read_event_id`].
+ */
+    subscribeToFullyReadEventId(listener: FullyReadEventIdListener): TaskHandleLike;
 /**
  * Toggle a reaction on an event.
  *
@@ -29968,6 +33592,29 @@ private constructor(pointer: UniffiHandle) {
             /*asyncOpts:*/ asyncOpts_,
             
         );
+    }
+    
+/**
+ * Get the ID of the closest visible event at or before the user's
+ * `m.fully_read` marker, or the marker's own event ID if neither is
+ * loaded.
+ *
+ * See [`matrix_sdk_ui::timeline::Timeline::fully_read_event_id`].
+ */
+    fullyReadEventId(): string | undefined {
+    const __rb: Uint8Array = uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_timeline_fully_read_event_id(
+                uniffiTypeTimelineObjectFactory.clonePointer(this),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+    try {
+        return FfiConverterOptionalString.lift(__rb);
+    } finally {
+        nativeModule().rustbuffer_free(__rb);
+    }
     }
     
 /**
@@ -30467,6 +34114,42 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * Sends an already uploaded image as a sticker, such as one of the images
+ * of an image pack.
+ *
+ * In a threaded timeline, the sticker is sent in the thread.
+ *
+ * # Arguments
+ *
+ * - `body` - A textual description of the sticker.
+ * - `url` - The `mxc://` URL of the image.
+ * - `info` - Metadata about the image, if known.
+ */
+    async sendSticker(body: string, url: string, info: ImageInfo | undefined, asyncOpts_?: { signal: AbortSignal }): Promise<SendHandleLike> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_timeline_send_sticker(
+                    uniffiTypeTimelineObjectFactory.clonePointer(this),FfiConverterString.lower(body, nativeModule().rustbuffer_alloc),FfiConverterString.lower(url, nativeModule().rustbuffer_alloc),FfiConverterOptionalTypeImageInfo.lower(info, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u64,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_u64,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u64,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_u64,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            /*liftFunc:*/ FfiConverterTypeSendHandle.lift.bind(FfiConverterTypeSendHandle),
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
  * Deprecated: use [`Self::send_attachment`] with `AttachmentKind::Video`.
  */
     sendVideo(params: UploadParameters, thumbnailSource: UploadSource | undefined, videoInfo: VideoInfo): SendAttachmentJoinHandleLike /*throws*/ {
@@ -30552,6 +34235,24 @@ private constructor(pointer: UniffiHandle) {
             /*asyncOpts:*/ asyncOpts_,
             /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
         );
+    }
+    
+/**
+ * Subscribe to changes of [`Self::fully_read_event_id`]. The listener is
+ * called with the current value right away.
+ *
+ * See [`matrix_sdk_ui::timeline::Timeline::subscribe_fully_read_event_id`].
+ */
+    subscribeToFullyReadEventId(listener: FullyReadEventIdListener): TaskHandleLike {
+    return FfiConverterTypeTaskHandle.lift(uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_timeline_subscribe_to_fully_read_event_id(
+                uniffiTypeTimelineObjectFactory.clonePointer(this),
+        FfiConverterTypeFullyReadEventIdListener.lower(listener, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    ));
     }
     
 /**
@@ -30763,6 +34464,13 @@ export interface RoomLike {
     activeRoomCallParticipants(): Array<string>;
     alternativeAliases(): Array<string>;
     applyPowerLevelChanges(changes: RoomPowerLevelChanges, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+/**
+ * Get the image packs that can be used in this room.
+ *
+ * The packs the user enabled globally come first, then the packs defined
+ * in this room, then the packs of the joined spaces it belongs to.
+ */
+    availableImagePacks(spaceService: SpaceServiceLike, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<Array<ImagePack>>;
     avatarUrl(): string | undefined;
     banUser(userId: string, reason: string | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
     canonicalAlias(): string | undefined;
@@ -30968,6 +34676,16 @@ export interface RoomLike {
  * responsibility to do so, if need be.
  */
     markAsRead(receiptType: ReceiptType, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+/**
+ * Get a `matrix:` URI permalink to an event in this room.
+ */
+    matrixEventPermalink(eventId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
+/**
+ * Get a `matrix:` URI permalink to this room.
+ *
+ * If `join` is true, the URI will contain the `action=join` parameter.
+ */
+    matrixPermalink(join: boolean, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
     matrixToEventPermalink(eventId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
     matrixToPermalink(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
     member(userId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<RoomMember>;
@@ -31075,16 +34793,71 @@ export interface RoomLike {
     reportRoom(reason: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
     resetPowerLevels(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<RoomPowerLevelsLike>;
 /**
- * Return a debug representation for the internal room events data
- * structure, one line per entry in the resulting vector.
+ * Get all the image packs defined in this room, including the ones
+ * without images, to manage them. They are sorted by state key.
  */
-    roomEventsDebugString(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<Array<string>>;
+    roomImagePacks(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<Array<ImagePack>>;
     roomInfo(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<RoomInfo>;
 /**
  * Store the given `ComposerDraft` in the state store using the current
  * room id, as identifier.
  */
     saveComposerDraft(draft: ComposerDraft, threadRoot: string | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+/**
+ * Send a delayed message-like event to the room ([MSC4140]).
+ *
+ * The homeserver holds on to the event and only distributes it to the room
+ * once `delay_ms` has elapsed, unless the delayed event is updated
+ * beforehand with [`Client::update_delayed_event`].
+ *
+ * If the room is encrypted, the content is encrypted when the event is
+ * scheduled, like [`Room::send_raw`] does. A member joining the room
+ * before the delay elapses won't be able to decrypt it.
+ *
+ * # Arguments
+ *
+ * * `event_type` - The type of the event to send.
+ *
+ * * `content` - The content of the event to send encoded as a JSON string.
+ *
+ * * `delay_ms` - How long, in milliseconds, the homeserver should hold on
+ * to the event.
+ *
+ * * `request_config_override` - Overrides the client's request config for
+ * this request. Fields that are not set keep the client's values.
+ *
+ * Returns the `delay_id` identifying the scheduled event.
+ *
+ * [MSC4140]: https://github.com/matrix-org/matrix-spec-proposals/pull/4140
+ * [`Client::update_delayed_event`]: crate::client::Client::update_delayed_event
+ */
+    sendDelayedEvent(eventType: string, content: string, delayMs: bigint, requestConfigOverride: RequestConfigOverride | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
+/**
+ * Send a delayed state event to the room ([MSC4140]).
+ *
+ * See [`Room::send_delayed_event`] for the semantics of delayed events.
+ * Unlike message-like events, state events can't be sticky.
+ *
+ * # Arguments
+ *
+ * * `event_type` - The type of the state event to send.
+ *
+ * * `state_key` - A unique key which defines the overwriting semantics for
+ * this piece of room state. This is often an empty string.
+ *
+ * * `content` - The content of the event to send encoded as a JSON string.
+ *
+ * * `delay_ms` - How long, in milliseconds, the homeserver should hold on
+ * to the event.
+ *
+ * * `request_config_override` - Overrides the client's request config for
+ * this request. Fields that are not set keep the client's values.
+ *
+ * Returns the `delay_id` identifying the scheduled event.
+ *
+ * [MSC4140]: https://github.com/matrix-org/matrix-spec-proposals/pull/4140
+ */
+    sendDelayedStateEvent(eventType: string, stateKey: string, content: string, delayMs: bigint, requestConfigOverride: RequestConfigOverride | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
 /**
  * Send the current users live location beacon in the room.
  */
@@ -31098,9 +34871,12 @@ export interface RoomLike {
  *
  * * `content` - The content of the event to send encoded as JSON string.
  *
+ * * `request_config_override` - Overrides the client's request config for
+ * this request. Fields that are not set keep the client's values.
+ *
  * Returns the event ID of the newly sent event.
  */
-    sendRaw(eventType: string, content: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
+    sendRaw(eventType: string, content: string, requestConfigOverride: RequestConfigOverride | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
 /**
  * Send a single receipt of the given type for the given event, optionally
  * scoped to a thread.
@@ -31109,7 +34885,8 @@ export interface RoomLike {
  * [`Timeline`] they belong to, e.g. marking a thread as read from its root
  * and latest event ids. Note that this won't check whether sending the
  * receipt is necessary or valid (i.e. it can move a receipt backwards);
- * prefer [`Timeline::send_single_receipt`] when a timeline is available.
+ * prefer [`crate::Timeline::send_read_receipt`] when a timeline is
+ * available.
  */
     sendSingleReceipt(receiptType: ReceiptType, thread: ReceiptThread, eventId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
@@ -31125,9 +34902,12 @@ export interface RoomLike {
  *
  * - `content` - The content of the state event encoded as a JSON string.
  *
+ * - `request_config_override` - Overrides the client's request config for
+ * this request. Fields that are not set keep the client's values.
+ *
  * Returns the event ID of the newly created state event.
  */
-    sendStateEventRaw(eventType: string, stateKey: string, content: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
+    sendStateEventRaw(eventType: string, stateKey: string, content: string, requestConfigOverride: RequestConfigOverride | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
     setIsFavourite(isFavourite: boolean, tagOrder: number | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
     setIsLowPriority(isLowPriority: boolean, tagOrder: number | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
@@ -31188,6 +34968,19 @@ export interface RoomLike {
  * the [`TaskHandle`] to cancel the subscription.
  */
     subscribeToCallDeclineEvents(rtcNotificationEventId: string, listener: CallDeclineListener) /*throws*/: TaskHandleLike;
+/**
+ * Subscribe to changes of the effective message retention policy of this
+ * room ([MSC1763](https://github.com/matrix-org/matrix-spec-proposals/pull/1763)).
+ *
+ * The listener is first called with the current effective retention
+ * policy, then whenever it changes, either because the cached homeserver
+ * retention configuration was updated or because the room's
+ * `m.room.retention` state event changed.
+ *
+ * This never makes a request to the homeserver. The policy is `None` while
+ * the homeserver's retention configuration was never fetched.
+ */
+    subscribeToEffectiveRetention(listener: EffectiveRetentionListener): TaskHandleLike;
     subscribeToIdentityStatusChanges(listener: IdentityStatusChangeListener, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<TaskHandleLike>;
 /**
  * Subscribes to requests to join this room (knock member events), using a
@@ -31197,6 +34990,47 @@ export interface RoomLike {
  * subscribing, along with a [`TaskHandle`] to cancel the subscription.
  */
     subscribeToKnockRequests(listener: KnockRequestsListener, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<TaskHandleLike>;
+/**
+ * Subscribe to changes of this room's members.
+ *
+ * The listener is called whenever something happened that may change the
+ * members returned by [`Room::members_no_sync`]:
+ *
+ * - an `m.room.member` state event is received in a sync response,
+ * - an `m.room.power_levels` state event is received in a sync response,
+ * as it changes the members' power levels and roles,
+ * - the global profile of one of the members changes.
+ *
+ * The listener carries no payload: the members should be reloaded with
+ * [`Room::members_no_sync`] when it is called. A reload may find that
+ * nothing changed.
+ *
+ * This is a simple substitution for the lack of a reactive room members
+ * API.
+ *
+ * Use the returned [`TaskHandle`] to cancel the subscription.
+ */
+    subscribeToMembersChanges(listener: RoomMembersChangesListener): TaskHandleLike;
+/**
+ * Subscribe to the message-like events of the given type in this room.
+ *
+ * The listener is called with every event of that type that a sync brings
+ * into the room's timeline from now on, decrypted if it was encrypted.
+ *
+ * This is built on the SDK's sync event handlers, so events come from sync
+ * only (not from pagination).
+ * An event that couldn't be decrypted during sync will not be reported
+ * even if it gets decrypted later.
+ *
+ * Use the returned [`TaskHandle`] to cancel the subscription.
+ *
+ * # Arguments
+ *
+ * - `event_type` - The type of the events to listen to. Build one from its
+ * string representation with
+ * `messageLikeEventTypeFromString("org.example.type")`.
+ */
+    subscribeToMessageLikeEvents(eventType: MessageLikeEventType, listener: RoomMessageLikeEventsListener): TaskHandleLike;
     subscribeToRoomInfoUpdates(listener: RoomInfoListener): TaskHandleLike;
 /**
  * Subscribe to all send queue updates in this room.
@@ -31468,6 +35302,45 @@ private constructor(pointer: UniffiHandle) {
             /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
             /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
             /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Get the image packs that can be used in this room.
+ *
+ * The packs the user enabled globally come first, then the packs defined
+ * in this room, then the packs of the joined spaces it belongs to.
+ */
+    async availableImagePacks(spaceService: SpaceServiceLike, asyncOpts_?: { signal: AbortSignal }): Promise<Array<ImagePack>> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_available_image_packs(
+                    uniffiTypeRoomObjectFactory.clonePointer(this),FfiConverterTypeSpaceService.lower(spaceService, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterSequenceTypeImagePack.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
             /*asyncOpts:*/ asyncOpts_,
             /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
@@ -32501,6 +36374,80 @@ private constructor(pointer: UniffiHandle) {
         );
     }
     
+/**
+ * Get a `matrix:` URI permalink to an event in this room.
+ */
+    async matrixEventPermalink(eventId: string, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_matrix_event_permalink(
+                    uniffiTypeRoomObjectFactory.clonePointer(this),FfiConverterString.lower(eventId, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterString.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Get a `matrix:` URI permalink to this room.
+ *
+ * If `join` is true, the URI will contain the `action=join` parameter.
+ */
+    async matrixPermalink(join: boolean, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_matrix_permalink(
+                    uniffiTypeRoomObjectFactory.clonePointer(this),FfiConverterBool.lower(join, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterString.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
     async matrixToEventPermalink(eventId: string, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
     return await uniffiRustCallAsync(
             /*rustCaller:*/ uniffiCaller,
@@ -33070,14 +37017,14 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
- * Return a debug representation for the internal room events data
- * structure, one line per entry in the resulting vector.
+ * Get all the image packs defined in this room, including the ones
+ * without images, to manage them. They are sorted by state key.
  */
-    async roomEventsDebugString(asyncOpts_?: { signal: AbortSignal }): Promise<Array<string>> /*throws*/ {
+    async roomImagePacks(asyncOpts_?: { signal: AbortSignal }): Promise<Array<ImagePack>> /*throws*/ {
     return await uniffiRustCallAsync(
             /*rustCaller:*/ uniffiCaller,
             /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_room_events_debug_string(
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_room_image_packs(
                     uniffiTypeRoomObjectFactory.clonePointer(this)
                 );
             },
@@ -33095,7 +37042,7 @@ private constructor(pointer: UniffiHandle) {
             // already JS-owned.
             /*liftFunc:*/ (__rb) => {
                 try {
-                    return FfiConverterSequenceString.lift(__rb);
+                    return FfiConverterSequenceTypeImagePack.lift(__rb);
                 } finally {
                     nativeModule().rustbuffer_free(__rb);
                 }
@@ -33163,6 +37110,125 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * Send a delayed message-like event to the room ([MSC4140]).
+ *
+ * The homeserver holds on to the event and only distributes it to the room
+ * once `delay_ms` has elapsed, unless the delayed event is updated
+ * beforehand with [`Client::update_delayed_event`].
+ *
+ * If the room is encrypted, the content is encrypted when the event is
+ * scheduled, like [`Room::send_raw`] does. A member joining the room
+ * before the delay elapses won't be able to decrypt it.
+ *
+ * # Arguments
+ *
+ * * `event_type` - The type of the event to send.
+ *
+ * * `content` - The content of the event to send encoded as a JSON string.
+ *
+ * * `delay_ms` - How long, in milliseconds, the homeserver should hold on
+ * to the event.
+ *
+ * * `request_config_override` - Overrides the client's request config for
+ * this request. Fields that are not set keep the client's values.
+ *
+ * Returns the `delay_id` identifying the scheduled event.
+ *
+ * [MSC4140]: https://github.com/matrix-org/matrix-spec-proposals/pull/4140
+ * [`Client::update_delayed_event`]: crate::client::Client::update_delayed_event
+ */
+    async sendDelayedEvent(eventType: string, content: string, delayMs: bigint, requestConfigOverride: RequestConfigOverride | undefined = undefined, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_send_delayed_event(
+                    uniffiTypeRoomObjectFactory.clonePointer(this),FfiConverterString.lower(eventType, nativeModule().rustbuffer_alloc),FfiConverterString.lower(content, nativeModule().rustbuffer_alloc),FfiConverterUInt64.lower(delayMs, nativeModule().rustbuffer_alloc),FfiConverterOptionalTypeRequestConfigOverride.lower(requestConfigOverride, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterString.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Send a delayed state event to the room ([MSC4140]).
+ *
+ * See [`Room::send_delayed_event`] for the semantics of delayed events.
+ * Unlike message-like events, state events can't be sticky.
+ *
+ * # Arguments
+ *
+ * * `event_type` - The type of the state event to send.
+ *
+ * * `state_key` - A unique key which defines the overwriting semantics for
+ * this piece of room state. This is often an empty string.
+ *
+ * * `content` - The content of the event to send encoded as a JSON string.
+ *
+ * * `delay_ms` - How long, in milliseconds, the homeserver should hold on
+ * to the event.
+ *
+ * * `request_config_override` - Overrides the client's request config for
+ * this request. Fields that are not set keep the client's values.
+ *
+ * Returns the `delay_id` identifying the scheduled event.
+ *
+ * [MSC4140]: https://github.com/matrix-org/matrix-spec-proposals/pull/4140
+ */
+    async sendDelayedStateEvent(eventType: string, stateKey: string, content: string, delayMs: bigint, requestConfigOverride: RequestConfigOverride | undefined = undefined, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_send_delayed_state_event(
+                    uniffiTypeRoomObjectFactory.clonePointer(this),FfiConverterString.lower(eventType, nativeModule().rustbuffer_alloc),FfiConverterString.lower(stateKey, nativeModule().rustbuffer_alloc),FfiConverterString.lower(content, nativeModule().rustbuffer_alloc),FfiConverterUInt64.lower(delayMs, nativeModule().rustbuffer_alloc),FfiConverterOptionalTypeRequestConfigOverride.lower(requestConfigOverride, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterString.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
  * Send the current users live location beacon in the room.
  */
     async sendLiveLocation(geoUri: string, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
@@ -33193,14 +37259,17 @@ private constructor(pointer: UniffiHandle) {
  *
  * * `content` - The content of the event to send encoded as JSON string.
  *
+ * * `request_config_override` - Overrides the client's request config for
+ * this request. Fields that are not set keep the client's values.
+ *
  * Returns the event ID of the newly sent event.
  */
-    async sendRaw(eventType: string, content: string, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
+    async sendRaw(eventType: string, content: string, requestConfigOverride: RequestConfigOverride | undefined = undefined, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
     return await uniffiRustCallAsync(
             /*rustCaller:*/ uniffiCaller,
             /*rustFutureFunc:*/ () => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_send_raw(
-                    uniffiTypeRoomObjectFactory.clonePointer(this),FfiConverterString.lower(eventType, nativeModule().rustbuffer_alloc),FfiConverterString.lower(content, nativeModule().rustbuffer_alloc)
+                    uniffiTypeRoomObjectFactory.clonePointer(this),FfiConverterString.lower(eventType, nativeModule().rustbuffer_alloc),FfiConverterString.lower(content, nativeModule().rustbuffer_alloc),FfiConverterOptionalTypeRequestConfigOverride.lower(requestConfigOverride, nativeModule().rustbuffer_alloc)
                 );
             },
             /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
@@ -33236,7 +37305,8 @@ private constructor(pointer: UniffiHandle) {
  * [`Timeline`] they belong to, e.g. marking a thread as read from its root
  * and latest event ids. Note that this won't check whether sending the
  * receipt is necessary or valid (i.e. it can move a receipt backwards);
- * prefer [`Timeline::send_single_receipt`] when a timeline is available.
+ * prefer [`crate::Timeline::send_read_receipt`] when a timeline is
+ * available.
  */
     async sendSingleReceipt(receiptType: ReceiptType, thread: ReceiptThread, eventId: string, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
     return await uniffiRustCallAsync(
@@ -33270,14 +37340,17 @@ private constructor(pointer: UniffiHandle) {
  *
  * - `content` - The content of the state event encoded as a JSON string.
  *
+ * - `request_config_override` - Overrides the client's request config for
+ * this request. Fields that are not set keep the client's values.
+ *
  * Returns the event ID of the newly created state event.
  */
-    async sendStateEventRaw(eventType: string, stateKey: string, content: string, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
+    async sendStateEventRaw(eventType: string, stateKey: string, content: string, requestConfigOverride: RequestConfigOverride | undefined = undefined, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
     return await uniffiRustCallAsync(
             /*rustCaller:*/ uniffiCaller,
             /*rustFutureFunc:*/ () => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_send_state_event_raw(
-                    uniffiTypeRoomObjectFactory.clonePointer(this),FfiConverterString.lower(eventType, nativeModule().rustbuffer_alloc),FfiConverterString.lower(stateKey, nativeModule().rustbuffer_alloc),FfiConverterString.lower(content, nativeModule().rustbuffer_alloc)
+                    uniffiTypeRoomObjectFactory.clonePointer(this),FfiConverterString.lower(eventType, nativeModule().rustbuffer_alloc),FfiConverterString.lower(stateKey, nativeModule().rustbuffer_alloc),FfiConverterString.lower(content, nativeModule().rustbuffer_alloc),FfiConverterOptionalTypeRequestConfigOverride.lower(requestConfigOverride, nativeModule().rustbuffer_alloc)
                 );
             },
             /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
@@ -33586,6 +37659,30 @@ private constructor(pointer: UniffiHandle) {
     ));
     }
     
+/**
+ * Subscribe to changes of the effective message retention policy of this
+ * room ([MSC1763](https://github.com/matrix-org/matrix-spec-proposals/pull/1763)).
+ *
+ * The listener is first called with the current effective retention
+ * policy, then whenever it changes, either because the cached homeserver
+ * retention configuration was updated or because the room's
+ * `m.room.retention` state event changed.
+ *
+ * This never makes a request to the homeserver. The policy is `None` while
+ * the homeserver's retention configuration was never fetched.
+ */
+    subscribeToEffectiveRetention(listener: EffectiveRetentionListener): TaskHandleLike {
+    return FfiConverterTypeTaskHandle.lift(uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_effective_retention(
+                uniffiTypeRoomObjectFactory.clonePointer(this),
+        FfiConverterTypeEffectiveRetentionListener.lower(listener, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    ));
+    }
+    
     async subscribeToIdentityStatusChanges(listener: IdentityStatusChangeListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike> /*throws*/ {
     return await uniffiRustCallAsync(
             /*rustCaller:*/ uniffiCaller,
@@ -33639,6 +37736,70 @@ private constructor(pointer: UniffiHandle) {
             /*asyncOpts:*/ asyncOpts_,
             /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
         );
+    }
+    
+/**
+ * Subscribe to changes of this room's members.
+ *
+ * The listener is called whenever something happened that may change the
+ * members returned by [`Room::members_no_sync`]:
+ *
+ * - an `m.room.member` state event is received in a sync response,
+ * - an `m.room.power_levels` state event is received in a sync response,
+ * as it changes the members' power levels and roles,
+ * - the global profile of one of the members changes.
+ *
+ * The listener carries no payload: the members should be reloaded with
+ * [`Room::members_no_sync`] when it is called. A reload may find that
+ * nothing changed.
+ *
+ * This is a simple substitution for the lack of a reactive room members
+ * API.
+ *
+ * Use the returned [`TaskHandle`] to cancel the subscription.
+ */
+    subscribeToMembersChanges(listener: RoomMembersChangesListener): TaskHandleLike {
+    return FfiConverterTypeTaskHandle.lift(uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_members_changes(
+                uniffiTypeRoomObjectFactory.clonePointer(this),
+        FfiConverterTypeRoomMembersChangesListener.lower(listener, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    ));
+    }
+    
+/**
+ * Subscribe to the message-like events of the given type in this room.
+ *
+ * The listener is called with every event of that type that a sync brings
+ * into the room's timeline from now on, decrypted if it was encrypted.
+ *
+ * This is built on the SDK's sync event handlers, so events come from sync
+ * only (not from pagination).
+ * An event that couldn't be decrypted during sync will not be reported
+ * even if it gets decrypted later.
+ *
+ * Use the returned [`TaskHandle`] to cancel the subscription.
+ *
+ * # Arguments
+ *
+ * - `event_type` - The type of the events to listen to. Build one from its
+ * string representation with
+ * `messageLikeEventTypeFromString("org.example.type")`.
+ */
+    subscribeToMessageLikeEvents(eventType: MessageLikeEventType, listener: RoomMessageLikeEventsListener): TaskHandleLike {
+    return FfiConverterTypeTaskHandle.lift(uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_message_like_events(
+                uniffiTypeRoomObjectFactory.clonePointer(this),
+        FfiConverterTypeMessageLikeEventType.lower(eventType, nativeModule().rustbuffer_alloc),
+        FfiConverterTypeRoomMessageLikeEventsListener.lower(listener, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    ));
     }
     
     subscribeToRoomInfoUpdates(listener: RoomInfoListener): TaskHandleLike {
@@ -35677,7 +39838,8 @@ const FfiConverterTypeAccountManagementAction = (() => {
 
 // Enum: AuthData
 export enum AuthData_Tags {
-    Password = "Password"
+    Password = "Password",
+    OAuth = "OAuth"
 }
 export const AuthData = (() => {
 
@@ -35715,18 +39877,53 @@ inner: {passwordDetails: AuthDataPasswordDetails }): Password_ {
 
     }
 
+    type OAuth__interface = {
+        tag: AuthData_Tags.OAuth;
+        inner: 
+Readonly<{session: string}>
+    };
+    /**
+     * OAuth authentication (`m.oauth`).
+     */
+    class OAuth_ extends UniffiEnum implements OAuth__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "AuthData";
+        readonly tag = AuthData_Tags.OAuth;
+        readonly inner: 
+Readonly<{session: string}>;
+        constructor(
+inner: {session: string }) {
+            super("AuthData", "OAuth");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {session: string }): OAuth_ {
+            return new OAuth_(inner);
+        }
+
+        static instanceOf(obj: any): obj is OAuth_ {
+            return obj.tag === AuthData_Tags.OAuth;
+        }
+
+    }
+
     function instanceOf(obj: any): obj is AuthData {
         return obj[uniffiTypeNameSymbol] === "AuthData";
     }
 
     return Object.freeze({
         instanceOf,
-  Password: Password_
+  Password: Password_, 
+  OAuth: OAuth_
     });
 
 })();
 export type AuthData = InstanceType<
-    typeof AuthData['Password']
+    typeof AuthData['Password' | 'OAuth']
 >;
 
 // FfiConverter for enum AuthData
@@ -35736,6 +39933,7 @@ const FfiConverterTypeAuthData = (() => {
         readFromCursor(c: Cursor): TypeName {
             switch (c.readI32()) {
                 case 1: return new AuthData.Password({passwordDetails: FfiConverterTypeAuthDataPasswordDetails.readFromCursor(c) });
+                case 2: return new AuthData.OAuth({session: FfiConverterString.readFromCursor(c) });
                 default: throw new UniffiInternalError.UnexpectedEnumCase();
             }
         }
@@ -35745,6 +39943,12 @@ const FfiConverterTypeAuthData = (() => {
                     c.writeI32(1);
                     const inner = value.inner;
                     FfiConverterTypeAuthDataPasswordDetails.writeIntoCursor(inner.passwordDetails, c);
+                    return;
+                }
+                case AuthData_Tags.OAuth: {
+                    c.writeI32(2);
+                    const inner = value.inner;
+                    FfiConverterString.writeIntoCursor(inner.session, c);
                     return;
                 }
                 default:
@@ -35758,6 +39962,12 @@ const FfiConverterTypeAuthData = (() => {
                     const inner = value.inner;
                     let size = 4;
                     size += FfiConverterTypeAuthDataPasswordDetails.allocationSize(inner.passwordDetails);
+                    return size;
+                }
+                case AuthData_Tags.OAuth: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterString.allocationSize(inner.session);
                     return size;
                 }
                 default: throw new UniffiInternalError.UnexpectedEnumCase();
@@ -37202,7 +41412,9 @@ export enum CrossSigningResetAuthType_Tags {
 export const CrossSigningResetAuthType = (() => {
 
     type Uiaa__interface = {
-        tag: CrossSigningResetAuthType_Tags.Uiaa
+        tag: CrossSigningResetAuthType_Tags.Uiaa;
+        inner: 
+Readonly<{info: UiaaCrossSigningResetInfo}>
     };
     /**
      * The homeserver requires user-interactive authentication.
@@ -37214,12 +41426,17 @@ export const CrossSigningResetAuthType = (() => {
          */
         readonly [uniffiTypeNameSymbol] = "CrossSigningResetAuthType";
         readonly tag = CrossSigningResetAuthType_Tags.Uiaa;
-        constructor() {
+        readonly inner: 
+Readonly<{info: UiaaCrossSigningResetInfo}>;
+        constructor(
+inner: {info: UiaaCrossSigningResetInfo }) {
             super("CrossSigningResetAuthType", "Uiaa");
-        }
 
-        static new(): Uiaa_ {
-            return new Uiaa_();
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {info: UiaaCrossSigningResetInfo }): Uiaa_ {
+            return new Uiaa_(inner);
         }
 
         static instanceOf(obj: any): obj is Uiaa_ {
@@ -37284,7 +41501,7 @@ const FfiConverterTypeCrossSigningResetAuthType = (() => {
     class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
         readFromCursor(c: Cursor): TypeName {
             switch (c.readI32()) {
-                case 1: return new CrossSigningResetAuthType.Uiaa();
+                case 1: return new CrossSigningResetAuthType.Uiaa({info: FfiConverterTypeUiaaCrossSigningResetInfo.readFromCursor(c) });
                 case 2: return new CrossSigningResetAuthType.OAuth({info: FfiConverterTypeOAuthCrossSigningResetInfo.readFromCursor(c) });
                 default: throw new UniffiInternalError.UnexpectedEnumCase();
             }
@@ -37293,6 +41510,8 @@ const FfiConverterTypeCrossSigningResetAuthType = (() => {
             switch (value.tag) {
                 case CrossSigningResetAuthType_Tags.Uiaa: {
                     c.writeI32(1);
+                    const inner = value.inner;
+                    FfiConverterTypeUiaaCrossSigningResetInfo.writeIntoCursor(inner.info, c);
                     return;
                 }
                 case CrossSigningResetAuthType_Tags.OAuth: {
@@ -37309,7 +41528,10 @@ const FfiConverterTypeCrossSigningResetAuthType = (() => {
         allocationSize(value: TypeName): number {
             switch (value.tag) {
                 case CrossSigningResetAuthType_Tags.Uiaa: {
-                    return 4;
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterTypeUiaaCrossSigningResetInfo.allocationSize(inner.info);
+                    return size;
                 }
                 case CrossSigningResetAuthType_Tags.OAuth: {
                     const inner = value.inner;
@@ -37364,7 +41586,7 @@ export const DehydratedDeviceError = (() => {
         }
     }
     /**
-     * The supplied base64-encoded pickle key did not decode to 32 bytes.
+     * The supplied base64-encoded dehydration key did not decode to 32 bytes.
      */
     class InvalidPickleKey extends UniffiError {
         /**
@@ -37623,7 +41845,7 @@ inner: {deviceId: string }): Uploaded_ {
         tag: DehydratedDeviceEvent_Tags.KeyCached
     };
     /**
-     * A pickle key was cached in the local crypto store.
+     * A dehydration key was cached in the local crypto store.
      */
     class KeyCached_ extends UniffiEnum implements KeyCached__interface {
         /**
@@ -37977,6 +42199,52 @@ const FfiConverterTypeDehydratedDeviceEvent = (() => {
                 }
                 default: throw new UniffiInternalError.UnexpectedEnumCase();
             }
+        }
+    }
+    return new FFIConverter();
+})();
+
+/**
+ * What to do with a delayed event that hasn't been distributed to the room
+ * yet ([MSC4140]).
+ *
+ * [MSC4140]: https://github.com/matrix-org/matrix-spec-proposals/pull/4140
+ */
+export enum DelayedEventUpdateAction {
+    /**
+     * Cancel the delayed event: it will never be sent to the room.
+     */
+    Cancel,
+    /**
+     * Restart the delay timeout, keeping the event scheduled.
+     */
+    Restart,
+    /**
+     * Send the event to the room right away.
+     */
+    Send
+}
+
+const FfiConverterTypeDelayedEventUpdateAction = (() => {
+    type TypeName = DelayedEventUpdateAction;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            switch (c.readI32()) {
+                case 1: return DelayedEventUpdateAction.Cancel;
+                case 2: return DelayedEventUpdateAction.Restart;
+                case 3: return DelayedEventUpdateAction.Send;
+                default: throw new UniffiInternalError.UnexpectedEnumCase();
+            }
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            switch (value) {
+                case DelayedEventUpdateAction.Cancel: return c.writeI32(1);
+                case DelayedEventUpdateAction.Restart: return c.writeI32(2);
+                case DelayedEventUpdateAction.Send: return c.writeI32(3);
+            }
+        }
+        allocationSize(value: TypeName): number {
+            return 4;
         }
     }
     return new FFIConverter();
@@ -41034,6 +45302,86 @@ const FfiConverterTypeHumanQrGrantLoginError = (() => {
         }
     }
     return new FfiConverter();
+})();
+
+/**
+ * The room invite permissions that can be set.
+ */
+export enum InvitePermissionAction {
+    /**
+     * Allow room invitations.
+     */
+    Allow,
+    /**
+     * Block all room invitations.
+     */
+    Block
+}
+
+const FfiConverterTypeInvitePermissionAction = (() => {
+    type TypeName = InvitePermissionAction;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            switch (c.readI32()) {
+                case 1: return InvitePermissionAction.Allow;
+                case 2: return InvitePermissionAction.Block;
+                default: throw new UniffiInternalError.UnexpectedEnumCase();
+            }
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            switch (value) {
+                case InvitePermissionAction.Allow: return c.writeI32(1);
+                case InvitePermissionAction.Block: return c.writeI32(2);
+            }
+        }
+        allocationSize(value: TypeName): number {
+            return 4;
+        }
+    }
+    return new FFIConverter();
+})();
+
+/**
+ * The current room invite permission state.
+ */
+export enum InvitePermissionState {
+    /**
+     * No default restriction on room invitations.
+     */
+    Unrestricted,
+    /**
+     * All room invitations are blocked.
+     */
+    Block,
+    /**
+     * An invite permission not supported by the SDK.
+     */
+    Unsupported
+}
+
+const FfiConverterTypeInvitePermissionState = (() => {
+    type TypeName = InvitePermissionState;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            switch (c.readI32()) {
+                case 1: return InvitePermissionState.Unrestricted;
+                case 2: return InvitePermissionState.Block;
+                case 3: return InvitePermissionState.Unsupported;
+                default: throw new UniffiInternalError.UnexpectedEnumCase();
+            }
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            switch (value) {
+                case InvitePermissionState.Unrestricted: return c.writeI32(1);
+                case InvitePermissionState.Block: return c.writeI32(2);
+                case InvitePermissionState.Unsupported: return c.writeI32(3);
+            }
+        }
+        allocationSize(value: TypeName): number {
+            return 4;
+        }
+    }
+    return new FFIConverter();
 })();
 
 
@@ -45346,37 +49694,6 @@ const FfiConverterTypeParseError = (() => {
     return new FfiConverter();
 })();
 
-export enum PresenceState {
-    Online,
-    Offline,
-    Unavailable
-}
-
-const FfiConverterTypePresenceState = (() => {
-    type TypeName = PresenceState;
-    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
-        readFromCursor(c: Cursor): TypeName {
-            switch (c.readI32()) {
-                case 1: return PresenceState.Online;
-                case 2: return PresenceState.Offline;
-                case 3: return PresenceState.Unavailable;
-                default: throw new UniffiInternalError.UnexpectedEnumCase();
-            }
-        }
-        writeIntoCursor(value: TypeName, c: Cursor): void {
-            switch (value) {
-                case PresenceState.Online: return c.writeI32(1);
-                case PresenceState.Offline: return c.writeI32(2);
-                case PresenceState.Unavailable: return c.writeI32(3);
-            }
-        }
-        allocationSize(value: TypeName): number {
-            return 4;
-        }
-    }
-    return new FFIConverter();
-})();
-
 
 // Enum: PusherKind
 export enum PusherKind_Tags {
@@ -47352,6 +51669,7 @@ const FfiConverterTypeRoomLoadSettings = (() => {
 // Enum: RtcTransport
 export enum RtcTransport_Tags {
     LiveKit = "LiveKit",
+    LegacyLiveKit = "LegacyLiveKit",
     Custom = "Custom"
 }
 /**
@@ -47362,10 +51680,11 @@ export const RtcTransport = (() => {
     type LiveKit__interface = {
         tag: RtcTransport_Tags.LiveKit;
         inner: 
-Readonly<{serviceUrl: string}>
+Readonly<{url: string; serviceUrl?: string}>
     };
     /**
-     * A LiveKit RTC transport.
+     * A LiveKit RTC transport with the `m.livekit` type, as defined in the
+     * merged state of MSC4195.
      */
     class LiveKit_ extends UniffiEnum implements LiveKit__interface {
         /**
@@ -47375,20 +51694,55 @@ Readonly<{serviceUrl: string}>
         readonly [uniffiTypeNameSymbol] = "RtcTransport";
         readonly tag = RtcTransport_Tags.LiveKit;
         readonly inner: 
-Readonly<{serviceUrl: string}>;
+Readonly<{url: string; serviceUrl?: string}>;
         constructor(
-inner: {serviceUrl: string }) {
+inner: {url: string; serviceUrl?: string }) {
             super("RtcTransport", "LiveKit");
 
             this.inner = Object.freeze(inner);
         }
         static new(
-inner: {serviceUrl: string }): LiveKit_ {
+inner: {url: string; serviceUrl?: string }): LiveKit_ {
             return new LiveKit_(inner);
         }
 
         static instanceOf(obj: any): obj is LiveKit_ {
             return obj.tag === RtcTransport_Tags.LiveKit;
+        }
+
+    }
+
+    type LegacyLiveKit__interface = {
+        tag: RtcTransport_Tags.LegacyLiveKit;
+        inner: 
+Readonly<{url?: string; serviceUrl?: string}>
+    };
+    /**
+     * A LiveKit RTC transport with the legacy `livekit` type, used by
+     * implementations of earlier versions of MSC4195.
+     */
+    class LegacyLiveKit_ extends UniffiEnum implements LegacyLiveKit__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "RtcTransport";
+        readonly tag = RtcTransport_Tags.LegacyLiveKit;
+        readonly inner: 
+Readonly<{url?: string; serviceUrl?: string}>;
+        constructor(
+inner: {url?: string; serviceUrl?: string }) {
+            super("RtcTransport", "LegacyLiveKit");
+
+            this.inner = Object.freeze(inner);
+        }
+        static new(
+inner: {url?: string; serviceUrl?: string }): LegacyLiveKit_ {
+            return new LegacyLiveKit_(inner);
+        }
+
+        static instanceOf(obj: any): obj is LegacyLiveKit_ {
+            return obj.tag === RtcTransport_Tags.LegacyLiveKit;
         }
 
     }
@@ -47435,6 +51789,7 @@ inner: {transportType: string; data: string }): Custom_ {
     return Object.freeze({
         instanceOf,
   LiveKit: LiveKit_, 
+  LegacyLiveKit: LegacyLiveKit_, 
   Custom: Custom_
     });
 
@@ -47443,7 +51798,7 @@ inner: {transportType: string; data: string }): Custom_ {
  * Information about a MatrixRTC transport advertised by the homeserver.
  */
 export type RtcTransport = InstanceType<
-    typeof RtcTransport['LiveKit' | 'Custom']
+    typeof RtcTransport['LiveKit' | 'LegacyLiveKit' | 'Custom']
 >;
 
 // FfiConverter for enum RtcTransport
@@ -47452,8 +51807,9 @@ const FfiConverterTypeRtcTransport = (() => {
     class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
         readFromCursor(c: Cursor): TypeName {
             switch (c.readI32()) {
-                case 1: return new RtcTransport.LiveKit({serviceUrl: FfiConverterString.readFromCursor(c) });
-                case 2: return new RtcTransport.Custom({transportType: FfiConverterString.readFromCursor(c), data: FfiConverterString.readFromCursor(c) });
+                case 1: return new RtcTransport.LiveKit({url: FfiConverterString.readFromCursor(c), serviceUrl: FfiConverterOptionalString.readFromCursor(c) });
+                case 2: return new RtcTransport.LegacyLiveKit({url: FfiConverterOptionalString.readFromCursor(c), serviceUrl: FfiConverterOptionalString.readFromCursor(c) });
+                case 3: return new RtcTransport.Custom({transportType: FfiConverterString.readFromCursor(c), data: FfiConverterString.readFromCursor(c) });
                 default: throw new UniffiInternalError.UnexpectedEnumCase();
             }
         }
@@ -47462,11 +51818,19 @@ const FfiConverterTypeRtcTransport = (() => {
                 case RtcTransport_Tags.LiveKit: {
                     c.writeI32(1);
                     const inner = value.inner;
-                    FfiConverterString.writeIntoCursor(inner.serviceUrl, c);
+                    FfiConverterString.writeIntoCursor(inner.url, c);
+                    FfiConverterOptionalString.writeIntoCursor(inner.serviceUrl, c);
+                    return;
+                }
+                case RtcTransport_Tags.LegacyLiveKit: {
+                    c.writeI32(2);
+                    const inner = value.inner;
+                    FfiConverterOptionalString.writeIntoCursor(inner.url, c);
+                    FfiConverterOptionalString.writeIntoCursor(inner.serviceUrl, c);
                     return;
                 }
                 case RtcTransport_Tags.Custom: {
-                    c.writeI32(2);
+                    c.writeI32(3);
                     const inner = value.inner;
                     FfiConverterString.writeIntoCursor(inner.transportType, c);
                     FfiConverterString.writeIntoCursor(inner.data, c);
@@ -47482,7 +51846,15 @@ const FfiConverterTypeRtcTransport = (() => {
                 case RtcTransport_Tags.LiveKit: {
                     const inner = value.inner;
                     let size = 4;
-                    size += FfiConverterString.allocationSize(inner.serviceUrl);
+                    size += FfiConverterString.allocationSize(inner.url);
+                    size += FfiConverterOptionalString.allocationSize(inner.serviceUrl);
+                    return size;
+                }
+                case RtcTransport_Tags.LegacyLiveKit: {
+                    const inner = value.inner;
+                    let size = 4;
+                    size += FfiConverterOptionalString.allocationSize(inner.url);
+                    size += FfiConverterOptionalString.allocationSize(inner.serviceUrl);
                     return size;
                 }
                 case RtcTransport_Tags.Custom: {
@@ -48052,8 +52424,11 @@ const FfiConverterTypeSessionVerificationData = (() => {
 
 export enum SlidingSyncVersionBuilder {
     None,
-    Native,
-    DiscoverNative
+    Unstable,
+    Stable,
+    DiscoverUnstable,
+    DiscoverStable,
+    Discover
 }
 
 const FfiConverterTypeSlidingSyncVersionBuilder = (() => {
@@ -48062,1056 +52437,26 @@ const FfiConverterTypeSlidingSyncVersionBuilder = (() => {
         readFromCursor(c: Cursor): TypeName {
             switch (c.readI32()) {
                 case 1: return SlidingSyncVersionBuilder.None;
-                case 2: return SlidingSyncVersionBuilder.Native;
-                case 3: return SlidingSyncVersionBuilder.DiscoverNative;
+                case 2: return SlidingSyncVersionBuilder.Unstable;
+                case 3: return SlidingSyncVersionBuilder.Stable;
+                case 4: return SlidingSyncVersionBuilder.DiscoverUnstable;
+                case 5: return SlidingSyncVersionBuilder.DiscoverStable;
+                case 6: return SlidingSyncVersionBuilder.Discover;
                 default: throw new UniffiInternalError.UnexpectedEnumCase();
             }
         }
         writeIntoCursor(value: TypeName, c: Cursor): void {
             switch (value) {
                 case SlidingSyncVersionBuilder.None: return c.writeI32(1);
-                case SlidingSyncVersionBuilder.Native: return c.writeI32(2);
-                case SlidingSyncVersionBuilder.DiscoverNative: return c.writeI32(3);
+                case SlidingSyncVersionBuilder.Unstable: return c.writeI32(2);
+                case SlidingSyncVersionBuilder.Stable: return c.writeI32(3);
+                case SlidingSyncVersionBuilder.DiscoverUnstable: return c.writeI32(4);
+                case SlidingSyncVersionBuilder.DiscoverStable: return c.writeI32(5);
+                case SlidingSyncVersionBuilder.Discover: return c.writeI32(6);
             }
         }
         allocationSize(value: TypeName): number {
             return 4;
-        }
-    }
-    return new FFIConverter();
-})();
-
-
-// Enum: SpaceFilterUpdate
-export enum SpaceFilterUpdate_Tags {
-    Append = "Append",
-    Clear = "Clear",
-    PushFront = "PushFront",
-    PushBack = "PushBack",
-    PopFront = "PopFront",
-    PopBack = "PopBack",
-    Insert = "Insert",
-    Set = "Set",
-    Remove = "Remove",
-    Truncate = "Truncate",
-    Reset = "Reset"
-}
-export const SpaceFilterUpdate = (() => {
-
-    type Append__interface = {
-        tag: SpaceFilterUpdate_Tags.Append;
-        inner: 
-Readonly<{values: Array<SpaceFilter>}>
-    };
-    class Append_ extends UniffiEnum implements Append__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
-        readonly tag = SpaceFilterUpdate_Tags.Append;
-        readonly inner: 
-Readonly<{values: Array<SpaceFilter>}>;
-        constructor(
-inner: {values: Array<SpaceFilter> }) {
-            super("SpaceFilterUpdate", "Append");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {values: Array<SpaceFilter> }): Append_ {
-            return new Append_(inner);
-        }
-
-        static instanceOf(obj: any): obj is Append_ {
-            return obj.tag === SpaceFilterUpdate_Tags.Append;
-        }
-
-    }
-
-    type Clear__interface = {
-        tag: SpaceFilterUpdate_Tags.Clear
-    };
-    class Clear_ extends UniffiEnum implements Clear__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
-        readonly tag = SpaceFilterUpdate_Tags.Clear;
-        constructor() {
-            super("SpaceFilterUpdate", "Clear");
-        }
-
-        static new(): Clear_ {
-            return new Clear_();
-        }
-
-        static instanceOf(obj: any): obj is Clear_ {
-            return obj.tag === SpaceFilterUpdate_Tags.Clear;
-        }
-
-    }
-
-    type PushFront__interface = {
-        tag: SpaceFilterUpdate_Tags.PushFront;
-        inner: 
-Readonly<{value: SpaceFilter}>
-    };
-    class PushFront_ extends UniffiEnum implements PushFront__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
-        readonly tag = SpaceFilterUpdate_Tags.PushFront;
-        readonly inner: 
-Readonly<{value: SpaceFilter}>;
-        constructor(
-inner: {value: SpaceFilter }) {
-            super("SpaceFilterUpdate", "PushFront");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {value: SpaceFilter }): PushFront_ {
-            return new PushFront_(inner);
-        }
-
-        static instanceOf(obj: any): obj is PushFront_ {
-            return obj.tag === SpaceFilterUpdate_Tags.PushFront;
-        }
-
-    }
-
-    type PushBack__interface = {
-        tag: SpaceFilterUpdate_Tags.PushBack;
-        inner: 
-Readonly<{value: SpaceFilter}>
-    };
-    class PushBack_ extends UniffiEnum implements PushBack__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
-        readonly tag = SpaceFilterUpdate_Tags.PushBack;
-        readonly inner: 
-Readonly<{value: SpaceFilter}>;
-        constructor(
-inner: {value: SpaceFilter }) {
-            super("SpaceFilterUpdate", "PushBack");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {value: SpaceFilter }): PushBack_ {
-            return new PushBack_(inner);
-        }
-
-        static instanceOf(obj: any): obj is PushBack_ {
-            return obj.tag === SpaceFilterUpdate_Tags.PushBack;
-        }
-
-    }
-
-    type PopFront__interface = {
-        tag: SpaceFilterUpdate_Tags.PopFront
-    };
-    class PopFront_ extends UniffiEnum implements PopFront__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
-        readonly tag = SpaceFilterUpdate_Tags.PopFront;
-        constructor() {
-            super("SpaceFilterUpdate", "PopFront");
-        }
-
-        static new(): PopFront_ {
-            return new PopFront_();
-        }
-
-        static instanceOf(obj: any): obj is PopFront_ {
-            return obj.tag === SpaceFilterUpdate_Tags.PopFront;
-        }
-
-    }
-
-    type PopBack__interface = {
-        tag: SpaceFilterUpdate_Tags.PopBack
-    };
-    class PopBack_ extends UniffiEnum implements PopBack__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
-        readonly tag = SpaceFilterUpdate_Tags.PopBack;
-        constructor() {
-            super("SpaceFilterUpdate", "PopBack");
-        }
-
-        static new(): PopBack_ {
-            return new PopBack_();
-        }
-
-        static instanceOf(obj: any): obj is PopBack_ {
-            return obj.tag === SpaceFilterUpdate_Tags.PopBack;
-        }
-
-    }
-
-    type Insert__interface = {
-        tag: SpaceFilterUpdate_Tags.Insert;
-        inner: 
-Readonly<{index: number; value: SpaceFilter}>
-    };
-    class Insert_ extends UniffiEnum implements Insert__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
-        readonly tag = SpaceFilterUpdate_Tags.Insert;
-        readonly inner: 
-Readonly<{index: number; value: SpaceFilter}>;
-        constructor(
-inner: {index: number; value: SpaceFilter }) {
-            super("SpaceFilterUpdate", "Insert");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {index: number; value: SpaceFilter }): Insert_ {
-            return new Insert_(inner);
-        }
-
-        static instanceOf(obj: any): obj is Insert_ {
-            return obj.tag === SpaceFilterUpdate_Tags.Insert;
-        }
-
-    }
-
-    type Set__interface = {
-        tag: SpaceFilterUpdate_Tags.Set;
-        inner: 
-Readonly<{index: number; value: SpaceFilter}>
-    };
-    class Set_ extends UniffiEnum implements Set__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
-        readonly tag = SpaceFilterUpdate_Tags.Set;
-        readonly inner: 
-Readonly<{index: number; value: SpaceFilter}>;
-        constructor(
-inner: {index: number; value: SpaceFilter }) {
-            super("SpaceFilterUpdate", "Set");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {index: number; value: SpaceFilter }): Set_ {
-            return new Set_(inner);
-        }
-
-        static instanceOf(obj: any): obj is Set_ {
-            return obj.tag === SpaceFilterUpdate_Tags.Set;
-        }
-
-    }
-
-    type Remove__interface = {
-        tag: SpaceFilterUpdate_Tags.Remove;
-        inner: 
-Readonly<{index: number}>
-    };
-    class Remove_ extends UniffiEnum implements Remove__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
-        readonly tag = SpaceFilterUpdate_Tags.Remove;
-        readonly inner: 
-Readonly<{index: number}>;
-        constructor(
-inner: {index: number }) {
-            super("SpaceFilterUpdate", "Remove");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {index: number }): Remove_ {
-            return new Remove_(inner);
-        }
-
-        static instanceOf(obj: any): obj is Remove_ {
-            return obj.tag === SpaceFilterUpdate_Tags.Remove;
-        }
-
-    }
-
-    type Truncate__interface = {
-        tag: SpaceFilterUpdate_Tags.Truncate;
-        inner: 
-Readonly<{length: number}>
-    };
-    class Truncate_ extends UniffiEnum implements Truncate__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
-        readonly tag = SpaceFilterUpdate_Tags.Truncate;
-        readonly inner: 
-Readonly<{length: number}>;
-        constructor(
-inner: {length: number }) {
-            super("SpaceFilterUpdate", "Truncate");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {length: number }): Truncate_ {
-            return new Truncate_(inner);
-        }
-
-        static instanceOf(obj: any): obj is Truncate_ {
-            return obj.tag === SpaceFilterUpdate_Tags.Truncate;
-        }
-
-    }
-
-    type Reset__interface = {
-        tag: SpaceFilterUpdate_Tags.Reset;
-        inner: 
-Readonly<{values: Array<SpaceFilter>}>
-    };
-    class Reset_ extends UniffiEnum implements Reset__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceFilterUpdate";
-        readonly tag = SpaceFilterUpdate_Tags.Reset;
-        readonly inner: 
-Readonly<{values: Array<SpaceFilter>}>;
-        constructor(
-inner: {values: Array<SpaceFilter> }) {
-            super("SpaceFilterUpdate", "Reset");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {values: Array<SpaceFilter> }): Reset_ {
-            return new Reset_(inner);
-        }
-
-        static instanceOf(obj: any): obj is Reset_ {
-            return obj.tag === SpaceFilterUpdate_Tags.Reset;
-        }
-
-    }
-
-    function instanceOf(obj: any): obj is SpaceFilterUpdate {
-        return obj[uniffiTypeNameSymbol] === "SpaceFilterUpdate";
-    }
-
-    return Object.freeze({
-        instanceOf,
-  Append: Append_, 
-  Clear: Clear_, 
-  PushFront: PushFront_, 
-  PushBack: PushBack_, 
-  PopFront: PopFront_, 
-  PopBack: PopBack_, 
-  Insert: Insert_, 
-  Set: Set_, 
-  Remove: Remove_, 
-  Truncate: Truncate_, 
-  Reset: Reset_
-    });
-
-})();
-export type SpaceFilterUpdate = InstanceType<
-    typeof SpaceFilterUpdate['Append' | 'Clear' | 'PushFront' | 'PushBack' | 'PopFront' | 'PopBack' | 'Insert' | 'Set' | 'Remove' | 'Truncate' | 'Reset']
->;
-
-// FfiConverter for enum SpaceFilterUpdate
-const FfiConverterTypeSpaceFilterUpdate = (() => {
-    type TypeName = SpaceFilterUpdate;
-    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
-        readFromCursor(c: Cursor): TypeName {
-            switch (c.readI32()) {
-                case 1: return new SpaceFilterUpdate.Append({values: FfiConverterSequenceTypeSpaceFilter.readFromCursor(c) });
-                case 2: return new SpaceFilterUpdate.Clear();
-                case 3: return new SpaceFilterUpdate.PushFront({value: FfiConverterTypeSpaceFilter.readFromCursor(c) });
-                case 4: return new SpaceFilterUpdate.PushBack({value: FfiConverterTypeSpaceFilter.readFromCursor(c) });
-                case 5: return new SpaceFilterUpdate.PopFront();
-                case 6: return new SpaceFilterUpdate.PopBack();
-                case 7: return new SpaceFilterUpdate.Insert({index: FfiConverterUInt32.readFromCursor(c), value: FfiConverterTypeSpaceFilter.readFromCursor(c) });
-                case 8: return new SpaceFilterUpdate.Set({index: FfiConverterUInt32.readFromCursor(c), value: FfiConverterTypeSpaceFilter.readFromCursor(c) });
-                case 9: return new SpaceFilterUpdate.Remove({index: FfiConverterUInt32.readFromCursor(c) });
-                case 10: return new SpaceFilterUpdate.Truncate({length: FfiConverterUInt32.readFromCursor(c) });
-                case 11: return new SpaceFilterUpdate.Reset({values: FfiConverterSequenceTypeSpaceFilter.readFromCursor(c) });
-                default: throw new UniffiInternalError.UnexpectedEnumCase();
-            }
-        }
-        writeIntoCursor(value: TypeName, c: Cursor): void {
-            switch (value.tag) {
-                case SpaceFilterUpdate_Tags.Append: {
-                    c.writeI32(1);
-                    const inner = value.inner;
-                    FfiConverterSequenceTypeSpaceFilter.writeIntoCursor(inner.values, c);
-                    return;
-                }
-                case SpaceFilterUpdate_Tags.Clear: {
-                    c.writeI32(2);
-                    return;
-                }
-                case SpaceFilterUpdate_Tags.PushFront: {
-                    c.writeI32(3);
-                    const inner = value.inner;
-                    FfiConverterTypeSpaceFilter.writeIntoCursor(inner.value, c);
-                    return;
-                }
-                case SpaceFilterUpdate_Tags.PushBack: {
-                    c.writeI32(4);
-                    const inner = value.inner;
-                    FfiConverterTypeSpaceFilter.writeIntoCursor(inner.value, c);
-                    return;
-                }
-                case SpaceFilterUpdate_Tags.PopFront: {
-                    c.writeI32(5);
-                    return;
-                }
-                case SpaceFilterUpdate_Tags.PopBack: {
-                    c.writeI32(6);
-                    return;
-                }
-                case SpaceFilterUpdate_Tags.Insert: {
-                    c.writeI32(7);
-                    const inner = value.inner;
-                    FfiConverterUInt32.writeIntoCursor(inner.index, c);
-                    FfiConverterTypeSpaceFilter.writeIntoCursor(inner.value, c);
-                    return;
-                }
-                case SpaceFilterUpdate_Tags.Set: {
-                    c.writeI32(8);
-                    const inner = value.inner;
-                    FfiConverterUInt32.writeIntoCursor(inner.index, c);
-                    FfiConverterTypeSpaceFilter.writeIntoCursor(inner.value, c);
-                    return;
-                }
-                case SpaceFilterUpdate_Tags.Remove: {
-                    c.writeI32(9);
-                    const inner = value.inner;
-                    FfiConverterUInt32.writeIntoCursor(inner.index, c);
-                    return;
-                }
-                case SpaceFilterUpdate_Tags.Truncate: {
-                    c.writeI32(10);
-                    const inner = value.inner;
-                    FfiConverterUInt32.writeIntoCursor(inner.length, c);
-                    return;
-                }
-                case SpaceFilterUpdate_Tags.Reset: {
-                    c.writeI32(11);
-                    const inner = value.inner;
-                    FfiConverterSequenceTypeSpaceFilter.writeIntoCursor(inner.values, c);
-                    return;
-                }
-                default:
-                    // Throwing from here means that SpaceFilterUpdate_Tags hasn't matched an ordinal.
-                    throw new UniffiInternalError.UnexpectedEnumCase();
-            }
-        }
-        allocationSize(value: TypeName): number {
-            switch (value.tag) {
-                case SpaceFilterUpdate_Tags.Append: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterSequenceTypeSpaceFilter.allocationSize(inner.values);
-                    return size;
-                }
-                case SpaceFilterUpdate_Tags.Clear: {
-                    return 4;
-                }
-                case SpaceFilterUpdate_Tags.PushFront: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterTypeSpaceFilter.allocationSize(inner.value);
-                    return size;
-                }
-                case SpaceFilterUpdate_Tags.PushBack: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterTypeSpaceFilter.allocationSize(inner.value);
-                    return size;
-                }
-                case SpaceFilterUpdate_Tags.PopFront: {
-                    return 4;
-                }
-                case SpaceFilterUpdate_Tags.PopBack: {
-                    return 4;
-                }
-                case SpaceFilterUpdate_Tags.Insert: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterUInt32.allocationSize(inner.index);
-                    size += FfiConverterTypeSpaceFilter.allocationSize(inner.value);
-                    return size;
-                }
-                case SpaceFilterUpdate_Tags.Set: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterUInt32.allocationSize(inner.index);
-                    size += FfiConverterTypeSpaceFilter.allocationSize(inner.value);
-                    return size;
-                }
-                case SpaceFilterUpdate_Tags.Remove: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterUInt32.allocationSize(inner.index);
-                    return size;
-                }
-                case SpaceFilterUpdate_Tags.Truncate: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterUInt32.allocationSize(inner.length);
-                    return size;
-                }
-                case SpaceFilterUpdate_Tags.Reset: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterSequenceTypeSpaceFilter.allocationSize(inner.values);
-                    return size;
-                }
-                default: throw new UniffiInternalError.UnexpectedEnumCase();
-            }
-        }
-    }
-    return new FFIConverter();
-})();
-
-
-// Enum: SpaceListUpdate
-export enum SpaceListUpdate_Tags {
-    Append = "Append",
-    Clear = "Clear",
-    PushFront = "PushFront",
-    PushBack = "PushBack",
-    PopFront = "PopFront",
-    PopBack = "PopBack",
-    Insert = "Insert",
-    Set = "Set",
-    Remove = "Remove",
-    Truncate = "Truncate",
-    Reset = "Reset"
-}
-export const SpaceListUpdate = (() => {
-
-    type Append__interface = {
-        tag: SpaceListUpdate_Tags.Append;
-        inner: 
-Readonly<{values: Array<SpaceRoom>}>
-    };
-    class Append_ extends UniffiEnum implements Append__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
-        readonly tag = SpaceListUpdate_Tags.Append;
-        readonly inner: 
-Readonly<{values: Array<SpaceRoom>}>;
-        constructor(
-inner: {values: Array<SpaceRoom> }) {
-            super("SpaceListUpdate", "Append");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {values: Array<SpaceRoom> }): Append_ {
-            return new Append_(inner);
-        }
-
-        static instanceOf(obj: any): obj is Append_ {
-            return obj.tag === SpaceListUpdate_Tags.Append;
-        }
-
-    }
-
-    type Clear__interface = {
-        tag: SpaceListUpdate_Tags.Clear
-    };
-    class Clear_ extends UniffiEnum implements Clear__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
-        readonly tag = SpaceListUpdate_Tags.Clear;
-        constructor() {
-            super("SpaceListUpdate", "Clear");
-        }
-
-        static new(): Clear_ {
-            return new Clear_();
-        }
-
-        static instanceOf(obj: any): obj is Clear_ {
-            return obj.tag === SpaceListUpdate_Tags.Clear;
-        }
-
-    }
-
-    type PushFront__interface = {
-        tag: SpaceListUpdate_Tags.PushFront;
-        inner: 
-Readonly<{value: SpaceRoom}>
-    };
-    class PushFront_ extends UniffiEnum implements PushFront__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
-        readonly tag = SpaceListUpdate_Tags.PushFront;
-        readonly inner: 
-Readonly<{value: SpaceRoom}>;
-        constructor(
-inner: {value: SpaceRoom }) {
-            super("SpaceListUpdate", "PushFront");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {value: SpaceRoom }): PushFront_ {
-            return new PushFront_(inner);
-        }
-
-        static instanceOf(obj: any): obj is PushFront_ {
-            return obj.tag === SpaceListUpdate_Tags.PushFront;
-        }
-
-    }
-
-    type PushBack__interface = {
-        tag: SpaceListUpdate_Tags.PushBack;
-        inner: 
-Readonly<{value: SpaceRoom}>
-    };
-    class PushBack_ extends UniffiEnum implements PushBack__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
-        readonly tag = SpaceListUpdate_Tags.PushBack;
-        readonly inner: 
-Readonly<{value: SpaceRoom}>;
-        constructor(
-inner: {value: SpaceRoom }) {
-            super("SpaceListUpdate", "PushBack");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {value: SpaceRoom }): PushBack_ {
-            return new PushBack_(inner);
-        }
-
-        static instanceOf(obj: any): obj is PushBack_ {
-            return obj.tag === SpaceListUpdate_Tags.PushBack;
-        }
-
-    }
-
-    type PopFront__interface = {
-        tag: SpaceListUpdate_Tags.PopFront
-    };
-    class PopFront_ extends UniffiEnum implements PopFront__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
-        readonly tag = SpaceListUpdate_Tags.PopFront;
-        constructor() {
-            super("SpaceListUpdate", "PopFront");
-        }
-
-        static new(): PopFront_ {
-            return new PopFront_();
-        }
-
-        static instanceOf(obj: any): obj is PopFront_ {
-            return obj.tag === SpaceListUpdate_Tags.PopFront;
-        }
-
-    }
-
-    type PopBack__interface = {
-        tag: SpaceListUpdate_Tags.PopBack
-    };
-    class PopBack_ extends UniffiEnum implements PopBack__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
-        readonly tag = SpaceListUpdate_Tags.PopBack;
-        constructor() {
-            super("SpaceListUpdate", "PopBack");
-        }
-
-        static new(): PopBack_ {
-            return new PopBack_();
-        }
-
-        static instanceOf(obj: any): obj is PopBack_ {
-            return obj.tag === SpaceListUpdate_Tags.PopBack;
-        }
-
-    }
-
-    type Insert__interface = {
-        tag: SpaceListUpdate_Tags.Insert;
-        inner: 
-Readonly<{index: number; value: SpaceRoom}>
-    };
-    class Insert_ extends UniffiEnum implements Insert__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
-        readonly tag = SpaceListUpdate_Tags.Insert;
-        readonly inner: 
-Readonly<{index: number; value: SpaceRoom}>;
-        constructor(
-inner: {index: number; value: SpaceRoom }) {
-            super("SpaceListUpdate", "Insert");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {index: number; value: SpaceRoom }): Insert_ {
-            return new Insert_(inner);
-        }
-
-        static instanceOf(obj: any): obj is Insert_ {
-            return obj.tag === SpaceListUpdate_Tags.Insert;
-        }
-
-    }
-
-    type Set__interface = {
-        tag: SpaceListUpdate_Tags.Set;
-        inner: 
-Readonly<{index: number; value: SpaceRoom}>
-    };
-    class Set_ extends UniffiEnum implements Set__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
-        readonly tag = SpaceListUpdate_Tags.Set;
-        readonly inner: 
-Readonly<{index: number; value: SpaceRoom}>;
-        constructor(
-inner: {index: number; value: SpaceRoom }) {
-            super("SpaceListUpdate", "Set");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {index: number; value: SpaceRoom }): Set_ {
-            return new Set_(inner);
-        }
-
-        static instanceOf(obj: any): obj is Set_ {
-            return obj.tag === SpaceListUpdate_Tags.Set;
-        }
-
-    }
-
-    type Remove__interface = {
-        tag: SpaceListUpdate_Tags.Remove;
-        inner: 
-Readonly<{index: number}>
-    };
-    class Remove_ extends UniffiEnum implements Remove__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
-        readonly tag = SpaceListUpdate_Tags.Remove;
-        readonly inner: 
-Readonly<{index: number}>;
-        constructor(
-inner: {index: number }) {
-            super("SpaceListUpdate", "Remove");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {index: number }): Remove_ {
-            return new Remove_(inner);
-        }
-
-        static instanceOf(obj: any): obj is Remove_ {
-            return obj.tag === SpaceListUpdate_Tags.Remove;
-        }
-
-    }
-
-    type Truncate__interface = {
-        tag: SpaceListUpdate_Tags.Truncate;
-        inner: 
-Readonly<{length: number}>
-    };
-    class Truncate_ extends UniffiEnum implements Truncate__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
-        readonly tag = SpaceListUpdate_Tags.Truncate;
-        readonly inner: 
-Readonly<{length: number}>;
-        constructor(
-inner: {length: number }) {
-            super("SpaceListUpdate", "Truncate");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {length: number }): Truncate_ {
-            return new Truncate_(inner);
-        }
-
-        static instanceOf(obj: any): obj is Truncate_ {
-            return obj.tag === SpaceListUpdate_Tags.Truncate;
-        }
-
-    }
-
-    type Reset__interface = {
-        tag: SpaceListUpdate_Tags.Reset;
-        inner: 
-Readonly<{values: Array<SpaceRoom>}>
-    };
-    class Reset_ extends UniffiEnum implements Reset__interface {
-        /**
-         * @private
-         * This field is private and should not be used, use `tag` instead.
-         */
-        readonly [uniffiTypeNameSymbol] = "SpaceListUpdate";
-        readonly tag = SpaceListUpdate_Tags.Reset;
-        readonly inner: 
-Readonly<{values: Array<SpaceRoom>}>;
-        constructor(
-inner: {values: Array<SpaceRoom> }) {
-            super("SpaceListUpdate", "Reset");
-
-            this.inner = Object.freeze(inner);
-        }
-        static new(
-inner: {values: Array<SpaceRoom> }): Reset_ {
-            return new Reset_(inner);
-        }
-
-        static instanceOf(obj: any): obj is Reset_ {
-            return obj.tag === SpaceListUpdate_Tags.Reset;
-        }
-
-    }
-
-    function instanceOf(obj: any): obj is SpaceListUpdate {
-        return obj[uniffiTypeNameSymbol] === "SpaceListUpdate";
-    }
-
-    return Object.freeze({
-        instanceOf,
-  Append: Append_, 
-  Clear: Clear_, 
-  PushFront: PushFront_, 
-  PushBack: PushBack_, 
-  PopFront: PopFront_, 
-  PopBack: PopBack_, 
-  Insert: Insert_, 
-  Set: Set_, 
-  Remove: Remove_, 
-  Truncate: Truncate_, 
-  Reset: Reset_
-    });
-
-})();
-export type SpaceListUpdate = InstanceType<
-    typeof SpaceListUpdate['Append' | 'Clear' | 'PushFront' | 'PushBack' | 'PopFront' | 'PopBack' | 'Insert' | 'Set' | 'Remove' | 'Truncate' | 'Reset']
->;
-
-// FfiConverter for enum SpaceListUpdate
-const FfiConverterTypeSpaceListUpdate = (() => {
-    type TypeName = SpaceListUpdate;
-    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
-        readFromCursor(c: Cursor): TypeName {
-            switch (c.readI32()) {
-                case 1: return new SpaceListUpdate.Append({values: FfiConverterSequenceTypeSpaceRoom.readFromCursor(c) });
-                case 2: return new SpaceListUpdate.Clear();
-                case 3: return new SpaceListUpdate.PushFront({value: FfiConverterTypeSpaceRoom.readFromCursor(c) });
-                case 4: return new SpaceListUpdate.PushBack({value: FfiConverterTypeSpaceRoom.readFromCursor(c) });
-                case 5: return new SpaceListUpdate.PopFront();
-                case 6: return new SpaceListUpdate.PopBack();
-                case 7: return new SpaceListUpdate.Insert({index: FfiConverterUInt32.readFromCursor(c), value: FfiConverterTypeSpaceRoom.readFromCursor(c) });
-                case 8: return new SpaceListUpdate.Set({index: FfiConverterUInt32.readFromCursor(c), value: FfiConverterTypeSpaceRoom.readFromCursor(c) });
-                case 9: return new SpaceListUpdate.Remove({index: FfiConverterUInt32.readFromCursor(c) });
-                case 10: return new SpaceListUpdate.Truncate({length: FfiConverterUInt32.readFromCursor(c) });
-                case 11: return new SpaceListUpdate.Reset({values: FfiConverterSequenceTypeSpaceRoom.readFromCursor(c) });
-                default: throw new UniffiInternalError.UnexpectedEnumCase();
-            }
-        }
-        writeIntoCursor(value: TypeName, c: Cursor): void {
-            switch (value.tag) {
-                case SpaceListUpdate_Tags.Append: {
-                    c.writeI32(1);
-                    const inner = value.inner;
-                    FfiConverterSequenceTypeSpaceRoom.writeIntoCursor(inner.values, c);
-                    return;
-                }
-                case SpaceListUpdate_Tags.Clear: {
-                    c.writeI32(2);
-                    return;
-                }
-                case SpaceListUpdate_Tags.PushFront: {
-                    c.writeI32(3);
-                    const inner = value.inner;
-                    FfiConverterTypeSpaceRoom.writeIntoCursor(inner.value, c);
-                    return;
-                }
-                case SpaceListUpdate_Tags.PushBack: {
-                    c.writeI32(4);
-                    const inner = value.inner;
-                    FfiConverterTypeSpaceRoom.writeIntoCursor(inner.value, c);
-                    return;
-                }
-                case SpaceListUpdate_Tags.PopFront: {
-                    c.writeI32(5);
-                    return;
-                }
-                case SpaceListUpdate_Tags.PopBack: {
-                    c.writeI32(6);
-                    return;
-                }
-                case SpaceListUpdate_Tags.Insert: {
-                    c.writeI32(7);
-                    const inner = value.inner;
-                    FfiConverterUInt32.writeIntoCursor(inner.index, c);
-                    FfiConverterTypeSpaceRoom.writeIntoCursor(inner.value, c);
-                    return;
-                }
-                case SpaceListUpdate_Tags.Set: {
-                    c.writeI32(8);
-                    const inner = value.inner;
-                    FfiConverterUInt32.writeIntoCursor(inner.index, c);
-                    FfiConverterTypeSpaceRoom.writeIntoCursor(inner.value, c);
-                    return;
-                }
-                case SpaceListUpdate_Tags.Remove: {
-                    c.writeI32(9);
-                    const inner = value.inner;
-                    FfiConverterUInt32.writeIntoCursor(inner.index, c);
-                    return;
-                }
-                case SpaceListUpdate_Tags.Truncate: {
-                    c.writeI32(10);
-                    const inner = value.inner;
-                    FfiConverterUInt32.writeIntoCursor(inner.length, c);
-                    return;
-                }
-                case SpaceListUpdate_Tags.Reset: {
-                    c.writeI32(11);
-                    const inner = value.inner;
-                    FfiConverterSequenceTypeSpaceRoom.writeIntoCursor(inner.values, c);
-                    return;
-                }
-                default:
-                    // Throwing from here means that SpaceListUpdate_Tags hasn't matched an ordinal.
-                    throw new UniffiInternalError.UnexpectedEnumCase();
-            }
-        }
-        allocationSize(value: TypeName): number {
-            switch (value.tag) {
-                case SpaceListUpdate_Tags.Append: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterSequenceTypeSpaceRoom.allocationSize(inner.values);
-                    return size;
-                }
-                case SpaceListUpdate_Tags.Clear: {
-                    return 4;
-                }
-                case SpaceListUpdate_Tags.PushFront: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterTypeSpaceRoom.allocationSize(inner.value);
-                    return size;
-                }
-                case SpaceListUpdate_Tags.PushBack: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterTypeSpaceRoom.allocationSize(inner.value);
-                    return size;
-                }
-                case SpaceListUpdate_Tags.PopFront: {
-                    return 4;
-                }
-                case SpaceListUpdate_Tags.PopBack: {
-                    return 4;
-                }
-                case SpaceListUpdate_Tags.Insert: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterUInt32.allocationSize(inner.index);
-                    size += FfiConverterTypeSpaceRoom.allocationSize(inner.value);
-                    return size;
-                }
-                case SpaceListUpdate_Tags.Set: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterUInt32.allocationSize(inner.index);
-                    size += FfiConverterTypeSpaceRoom.allocationSize(inner.value);
-                    return size;
-                }
-                case SpaceListUpdate_Tags.Remove: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterUInt32.allocationSize(inner.index);
-                    return size;
-                }
-                case SpaceListUpdate_Tags.Truncate: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterUInt32.allocationSize(inner.length);
-                    return size;
-                }
-                case SpaceListUpdate_Tags.Reset: {
-                    const inner = value.inner;
-                    let size = 4;
-                    size += FfiConverterSequenceTypeSpaceRoom.allocationSize(inner.values);
-                    return size;
-                }
-                default: throw new UniffiInternalError.UnexpectedEnumCase();
-            }
         }
     }
     return new FFIConverter();
@@ -49675,6 +53020,171 @@ const uniffiCallbackInterfaceDehydratedDeviceEventListener: { vtable: any; regis
 // FfiConverter protocol for callback interfaces
 const FfiConverterTypeDehydratedDeviceEventListener = new FfiConverterCallback<DehydratedDeviceEventListener>();
 
+/**
+ * A secret storage key.
+ */
+export interface SecretStorageKeyLike {
+    
+/**
+ * The base-58 representation of the key to present to the user.
+ *
+ * _Note_: This returns a copy of the private key material of the
+ * [`SecretStorageKey`] as a string. The caller needs to ensure that this
+ * string is zeroized.
+ */
+    toBase58(): string;
+}
+/**
+ * @deprecated Use `SecretStorageKeyLike` instead.
+ */
+export type SecretStorageKeyInterface = SecretStorageKeyLike;
+
+
+/**
+ * A secret storage key.
+ */
+export class SecretStorageKey extends UniffiAbstractObject implements SecretStorageKeyLike {
+
+    readonly [uniffiTypeNameSymbol] = "SecretStorageKey";
+    readonly [destructorGuardSymbol]: UniffiGcObject;
+    readonly [pointerLiteralSymbol]: UniffiHandle;
+/**
+ * Create a new random secret storage key.
+ */
+    constructor() {
+        super();
+        const pointer =
+            uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_constructor_secretstoragekey_new(
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+        this[pointerLiteralSymbol] = pointer;
+        this[destructorGuardSymbol] = uniffiTypeSecretStorageKeyObjectFactory.bless(pointer);
+    }
+
+    
+/**
+ * Create a new secret storage key from a passphrase.
+ */
+    static newFromPassphrase(passphrase: string): SecretStorageKeyLike {
+    return FfiConverterTypeSecretStorageKey.lift(uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_constructor_secretstoragekey_new_from_passphrase(
+        FfiConverterString.lower(passphrase, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    ));
+    }
+    
+
+    
+/**
+ * The base-58 representation of the key to present to the user.
+ *
+ * _Note_: This returns a copy of the private key material of the
+ * [`SecretStorageKey`] as a string. The caller needs to ensure that this
+ * string is zeroized.
+ */
+    toBase58(): string {
+    const __rb: Uint8Array = uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_secretstoragekey_to_base58(
+                uniffiTypeSecretStorageKeyObjectFactory.clonePointer(this),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+    try {
+        return FfiConverterString.lift(__rb);
+    } finally {
+        nativeModule().rustbuffer_free(__rb);
+    }
+    }
+    
+
+    uniffiDestroy(): void {
+        const ptr = (this as any)[destructorGuardSymbol];
+        if (ptr !== undefined) {
+            const pointer = uniffiTypeSecretStorageKeyObjectFactory.pointer(this);
+            uniffiTypeSecretStorageKeyObjectFactory.freePointer(pointer);
+            uniffiTypeSecretStorageKeyObjectFactory.unbless(ptr);
+            delete (this as any)[destructorGuardSymbol];
+        }
+    }
+
+    static instanceOf(obj_: any): obj_ is SecretStorageKey {
+        return uniffiTypeSecretStorageKeyObjectFactory.isConcreteType(obj_);
+    }
+
+    
+}
+
+const uniffiTypeSecretStorageKeyObjectFactory: UniffiObjectFactory<SecretStorageKeyLike> = (() => {
+    
+    /// <reference lib="es2021" />
+    const registry = typeof FinalizationRegistry !== 'undefined' ? new FinalizationRegistry<UniffiHandle>((heldValue: UniffiHandle) => {
+        uniffiTypeSecretStorageKeyObjectFactory.freePointer(heldValue);
+    }) : null;
+    
+    return {
+    create(pointer: UniffiHandle): SecretStorageKeyLike {
+        const instance = Object.create(SecretStorageKey.prototype);
+        instance[pointerLiteralSymbol] = pointer;
+        instance[destructorGuardSymbol] = this.bless(pointer);
+        instance[uniffiTypeNameSymbol] = "SecretStorageKey";
+        return instance;
+    },
+
+    
+    bless(p: UniffiHandle): UniffiGcObject {
+        const ptr = {
+            p, // make sure this object doesn't get optimized away.
+            markDestroyed: () => undefined,
+        };
+        if (registry) {
+            registry.register(ptr, p, ptr);
+        }
+        return ptr;
+    },
+
+    unbless(ptr_: UniffiGcObject) {
+        if (registry) {
+            registry.unregister(ptr_);
+        }
+    },
+
+    pointer(obj_: SecretStorageKeyLike): UniffiHandle {
+        if ((obj_ as any)[destructorGuardSymbol] === undefined) {
+            throw new UniffiInternalError.UnexpectedNullPointer();
+        }
+        return (obj_ as any)[pointerLiteralSymbol];
+    },
+
+    clonePointer(obj_: SecretStorageKeyLike): UniffiHandle {
+        const pointer = this.pointer(obj_);
+        return uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_clone_secretstoragekey(pointer, callStatus),
+            /*liftString:*/ FfiConverterString.lift
+        );
+    },
+
+    freePointer(pointer: UniffiHandle): void {
+        uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_free_secretstoragekey(pointer, callStatus),
+            /*liftString:*/ FfiConverterString.lift
+        );
+    },
+
+    isConcreteType(obj_: any): obj_ is SecretStorageKeyLike {
+        return obj_[destructorGuardSymbol] && obj_[uniffiTypeNameSymbol] === "SecretStorageKey";
+    },
+}})();
+const FfiConverterTypeSecretStorageKey = new FfiConverterObject(uniffiTypeSecretStorageKeyObjectFactory);
+
 
 export interface EnableRecoveryProgressListener {
     
@@ -49958,7 +53468,7 @@ export interface IdentityResetHandleLike {
  * 3. Go through the cross-signing key reset flow
  * 4. Finally, re-enable key backups only if they were enabled before
  */
-    reset(auth: AuthData | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+    reset(auth: AuthData, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 }
 /**
  * @deprecated Use `IdentityResetHandleLike` instead.
@@ -50029,12 +53539,12 @@ private constructor(pointer: UniffiHandle) {
  * 3. Go through the cross-signing key reset flow
  * 4. Finally, re-enable key backups only if they were enabled before
  */
-    async reset(auth: AuthData | undefined, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    async reset(auth: AuthData, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
     return await uniffiRustCallAsync(
             /*rustCaller:*/ uniffiCaller,
             /*rustFutureFunc:*/ () => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_identityresethandle_reset(
-                    uniffiTypeIdentityResetHandleObjectFactory.clonePointer(this),FfiConverterOptionalTypeAuthData.lower(auth, nativeModule().rustbuffer_alloc)
+                    uniffiTypeIdentityResetHandleObjectFactory.clonePointer(this),FfiConverterTypeAuthData.lower(auth, nativeModule().rustbuffer_alloc)
                 );
             },
             /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
@@ -50550,11 +54060,12 @@ export interface EncryptionLike {
     backupState(): BackupState;
     backupStateListener(listener: BackupStateListener): TaskHandleLike;
 /**
- * Build a fresh dehydrated device, encrypt it with the supplied pickle
- * key, and upload it to the homeserver. Returns the new device ID.
+ * Build a fresh dehydrated device, encrypt it with the supplied
+ * dehydration key, and upload it to the homeserver. Returns the new device
+ * ID.
  *
- * The pickle key is a 32-byte secret, base64 encoded. Callers are
- * responsible for storing the pickle key safely (typically in Secret
+ * The dehydration key is a 32-byte secret, base64 encoded. Callers are
+ * responsible for storing the dehydration key safely (typically in Secret
  * Storage via [`Encryption::start_dehydrated_devices`]).
  */
     createDehydratedDevice(displayName: string | undefined, pickleKey: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
@@ -50581,15 +54092,33 @@ export interface EncryptionLike {
  */
     ed25519Key(asyncOpts_?: { signal: AbortSignal }): Promise<string | undefined>;
     enableBackups(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
-    enableRecovery(waitForBackupsToUpload: boolean, passphrase: string | undefined, progressListener: EnableRecoveryProgressListener, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
 /**
- * Does the user have other devices that the current device can verify
- * against?
+ * Enable recovery on the account.
  *
- * The device must be signed by the user's cross-signing key, must have an
- * identity, and must not be a dehydrated device.
+ * # Arguments
+ *
+ * - `wait_for_backups_to_upload` - Should the enabling of the recovery
+ * also wait for _all_ room keys to be uploaded to the server-side key
+ * backup?
+ * - `key` - The key to use to encrypt secret storage.  If `None`, a new
+ * key will be randomly generated.  A key can be generated from a
+ * passphrase by using [`SecretStorageKey::new_from_passphrase`].
+ * - `progress_listener` - A listener to track the progress of enabling
+ * recovery.
+ *
+ * Returns the base58-representation of the secret storage key.
+ */
+    enableRecovery(waitForBackupsToUpload: boolean, key: SecretStorageKeyLike | undefined, progressListener: EnableRecoveryProgressListener, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
+    exportRoomKeys(path: string, passphrase: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+/**
+ * Does the user have devices, other than the current one, that the
+ * current device can verify against?
+ *
+ * The device must be signed by the user's cross-signing key, must support
+ * Olm (have a Curve25519 key), and must not be a dehydrated device.
  */
     hasDevicesToVerifyAgainst(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<boolean>;
+    importRoomKeys(path: string, passphrase: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<RoomKeyImportSummary>;
 /**
  * This method will import all the private cross-signing keys and the
  * private part of a backup key and its accompanying version into the
@@ -50644,8 +54173,9 @@ export interface EncryptionLike {
     resetIdentity(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<IdentityResetHandleLike | undefined>;
     resetRecoveryKey(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
 /**
- * Start using dehydrated devices for this client, resolving the pickle key
- * through Secret Storage and scheduling weekly rotation.
+ * Start using dehydrated devices for this client, resolving the
+ * dehydration key through Secret Storage and scheduling weekly
+ * rotation.
  *
  * The Rust-side copy of the recovery key is zeroized after Secret Storage
  * has been unlocked; the caller keeps responsibility for the string it
@@ -50774,11 +54304,12 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
- * Build a fresh dehydrated device, encrypt it with the supplied pickle
- * key, and upload it to the homeserver. Returns the new device ID.
+ * Build a fresh dehydrated device, encrypt it with the supplied
+ * dehydration key, and upload it to the homeserver. Returns the new device
+ * ID.
  *
- * The pickle key is a 32-byte secret, base64 encoded. Callers are
- * responsible for storing the pickle key safely (typically in Secret
+ * The dehydration key is a 32-byte secret, base64 encoded. Callers are
+ * responsible for storing the dehydration key safely (typically in Secret
  * Storage via [`Encryption::start_dehydrated_devices`]).
  */
     async createDehydratedDevice(displayName: string | undefined, pickleKey: string, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
@@ -50966,12 +54497,28 @@ private constructor(pointer: UniffiHandle) {
         );
     }
     
-    async enableRecovery(waitForBackupsToUpload: boolean, passphrase: string | undefined, progressListener: EnableRecoveryProgressListener, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
+/**
+ * Enable recovery on the account.
+ *
+ * # Arguments
+ *
+ * - `wait_for_backups_to_upload` - Should the enabling of the recovery
+ * also wait for _all_ room keys to be uploaded to the server-side key
+ * backup?
+ * - `key` - The key to use to encrypt secret storage.  If `None`, a new
+ * key will be randomly generated.  A key can be generated from a
+ * passphrase by using [`SecretStorageKey::new_from_passphrase`].
+ * - `progress_listener` - A listener to track the progress of enabling
+ * recovery.
+ *
+ * Returns the base58-representation of the secret storage key.
+ */
+    async enableRecovery(waitForBackupsToUpload: boolean, key: SecretStorageKeyLike | undefined, progressListener: EnableRecoveryProgressListener, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
     return await uniffiRustCallAsync(
             /*rustCaller:*/ uniffiCaller,
             /*rustFutureFunc:*/ () => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_encryption_enable_recovery(
-                    uniffiTypeEncryptionObjectFactory.clonePointer(this),FfiConverterBool.lower(waitForBackupsToUpload, nativeModule().rustbuffer_alloc),FfiConverterOptionalString.lower(passphrase, nativeModule().rustbuffer_alloc),FfiConverterTypeEnableRecoveryProgressListener.lower(progressListener, nativeModule().rustbuffer_alloc)
+                    uniffiTypeEncryptionObjectFactory.clonePointer(this),FfiConverterBool.lower(waitForBackupsToUpload, nativeModule().rustbuffer_alloc),FfiConverterOptionalTypeSecretStorageKey.lower(key, nativeModule().rustbuffer_alloc),FfiConverterTypeEnableRecoveryProgressListener.lower(progressListener, nativeModule().rustbuffer_alloc)
                 );
             },
             /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
@@ -50999,12 +54546,31 @@ private constructor(pointer: UniffiHandle) {
         );
     }
     
+    async exportRoomKeys(path: string, passphrase: string, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_encryption_export_room_keys(
+                    uniffiTypeEncryptionObjectFactory.clonePointer(this),FfiConverterString.lower(path, nativeModule().rustbuffer_alloc),FfiConverterString.lower(passphrase, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
 /**
- * Does the user have other devices that the current device can verify
- * against?
+ * Does the user have devices, other than the current one, that the
+ * current device can verify against?
  *
- * The device must be signed by the user's cross-signing key, must have an
- * identity, and must not be a dehydrated device.
+ * The device must be signed by the user's cross-signing key, must support
+ * Olm (have a Curve25519 key), and must not be a dehydrated device.
  */
     async hasDevicesToVerifyAgainst(asyncOpts_?: { signal: AbortSignal }): Promise<boolean> /*throws*/ {
     return await uniffiRustCallAsync(
@@ -51027,6 +54593,39 @@ private constructor(pointer: UniffiHandle) {
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
             /*asyncOpts:*/ asyncOpts_,
             /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+    async importRoomKeys(path: string, passphrase: string, asyncOpts_?: { signal: AbortSignal }): Promise<RoomKeyImportSummary> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_encryption_import_room_keys(
+                    uniffiTypeEncryptionObjectFactory.clonePointer(this),FfiConverterString.lower(path, nativeModule().rustbuffer_alloc),FfiConverterString.lower(passphrase, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterTypeRoomKeyImportSummary.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeRoomKeyImportError.lift.bind(FfiConverterTypeRoomKeyImportError)
         );
     }
     
@@ -51329,8 +54928,9 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
- * Start using dehydrated devices for this client, resolving the pickle key
- * through Secret Storage and scheduling weekly rotation.
+ * Start using dehydrated devices for this client, resolving the
+ * dehydration key through Secret Storage and scheduling weekly
+ * rotation.
  *
  * The Rust-side copy of the recovery key is zeroized after Secret Storage
  * has been unlocked; the caller keeps responsibility for the string it
@@ -51572,6 +55172,61 @@ const uniffiTypeEncryptionObjectFactory: UniffiObjectFactory<EncryptionLike> = (
     },
 }})();
 const FfiConverterTypeEncryption = new FfiConverterObject(uniffiTypeEncryptionObjectFactory);
+
+
+export interface ProgressWatcher {
+    
+    transmissionProgress(progress: TransmissionProgress): void;
+}
+
+
+
+// Put the implementation in a struct so we don't pollute the top-level namespace
+const uniffiCallbackInterfaceProgressWatcher: { vtable: any; register: () => void; } = {
+    // Create the VTable using a series of closures.
+    // ts automatically converts these into C callback functions.
+    vtable: {
+        transmission_progress: (
+            uniffiHandle: bigint,
+            progress: Uint8Array,) => {
+            const uniffiMakeCall = 
+            ()
+            : void => {
+                const jsCallback = FfiConverterTypeProgressWatcher.lift(uniffiHandle);
+                return jsCallback.transmissionProgress(
+                    FfiConverterTypeTransmissionProgress.lift(progress)
+                )
+            };
+            const uniffiResult = UniffiResult.ready<void>();
+            const uniffiHandleSuccess = (obj: any) => {};
+            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
+                UniffiResult.writeError(uniffiResult, code, errBuf);
+            };
+            uniffiTraitInterfaceCall(
+                /*makeCall:*/ uniffiMakeCall,
+                /*handleSuccess:*/ uniffiHandleSuccess,
+                /*handleError:*/ uniffiHandleError,
+                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
+                /*alloc:*/ nativeModule().rustbuffer_alloc,
+            )
+            return uniffiResult;
+        },
+        uniffi_free: (uniffiHandle: UniffiHandle): void => {
+            // this will throw a stale handle error if the handle isn't found.
+            FfiConverterTypeProgressWatcher.drop(uniffiHandle);
+        },
+        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
+            return FfiConverterTypeProgressWatcher.clone(uniffiHandle);
+        }
+    },
+    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_progresswatcher(
+            uniffiCallbackInterfaceProgressWatcher.vtable
+        );
+    },
+};
+
+// FfiConverter protocol for callback interfaces
+const FfiConverterTypeProgressWatcher = new FfiConverterCallback<ProgressWatcher>();
 
 /**
  * A file handle that takes ownership of a media file on disk. When the handle
@@ -52617,6 +56272,9 @@ const FfiConverterTypeNotificationSettings = new FfiConverterObject(uniffiTypeNo
 export interface SessionVerificationControllerDelegate {
     
     didReceiveVerificationRequest(details: SessionVerificationRequestDetails): void;
+/**
+ * The other side accepted a verification request we sent.
+ */
     didAcceptVerificationRequest(): void;
     didStartSasVerification(): void;
     didReceiveVerificationData(data: SessionVerificationData): void;
@@ -53785,6 +57443,190 @@ const uniffiCallbackInterfaceGrantGeneratedQrLoginProgressListener: { vtable: an
 // FfiConverter protocol for callback interfaces
 const FfiConverterTypeGrantGeneratedQrLoginProgressListener = new FfiConverterCallback<GrantGeneratedQrLoginProgressListener>();
 
+/**
+ * A handle to a single login grant attempt started by
+ * [`GrantLoginWithQrCodeHandler::scan`] or
+ * [`GrantLoginWithQrCodeHandler::generate`].
+ *
+ * Use [`Self::wait`] to wait for the attempt to finish and obtain its
+ * result, and [`Self::cancel`] to request that it be aborted cooperatively.
+ */
+export interface GrantLoginWithQrCodeTaskLike {
+    
+/**
+ * Request this login grant attempt to abort cooperatively. This will
+ * make the task tear down its running work and then return the
+ * `Cancelled` error from [`Self::wait`].
+ *
+ * Cancelling is idempotent: if the attempt hasn't started running yet, it
+ * won't be started and [`Self::wait`] returns `Cancelled` right away.
+ * Calling this more than once, or after the attempt has already finished,
+ * has no effect.
+ */
+    cancel(): void;
+/**
+ * Wait for the login grant attempt to finish and return its result.
+ *
+ * If [`Self::cancel`] has been called, this returns
+ * [`HumanQrGrantLoginError::Cancelled`] once the attempt has finished
+ * tearing down its running task.
+ */
+    wait(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+}
+/**
+ * @deprecated Use `GrantLoginWithQrCodeTaskLike` instead.
+ */
+export type GrantLoginWithQrCodeTaskInterface = GrantLoginWithQrCodeTaskLike;
+
+
+/**
+ * A handle to a single login grant attempt started by
+ * [`GrantLoginWithQrCodeHandler::scan`] or
+ * [`GrantLoginWithQrCodeHandler::generate`].
+ *
+ * Use [`Self::wait`] to wait for the attempt to finish and obtain its
+ * result, and [`Self::cancel`] to request that it be aborted cooperatively.
+ */
+export class GrantLoginWithQrCodeTask extends UniffiAbstractObject implements GrantLoginWithQrCodeTaskLike {
+
+    readonly [uniffiTypeNameSymbol] = "GrantLoginWithQrCodeTask";
+    readonly [destructorGuardSymbol]: UniffiGcObject;
+    readonly [pointerLiteralSymbol]: UniffiHandle;
+    // No primary constructor declared for this class.
+private constructor(pointer: UniffiHandle) {
+    super();
+    this[pointerLiteralSymbol] = pointer;
+    this[destructorGuardSymbol] = uniffiTypeGrantLoginWithQrCodeTaskObjectFactory.bless(pointer);
+}
+
+    
+
+    
+/**
+ * Request this login grant attempt to abort cooperatively. This will
+ * make the task tear down its running work and then return the
+ * `Cancelled` error from [`Self::wait`].
+ *
+ * Cancelling is idempotent: if the attempt hasn't started running yet, it
+ * won't be started and [`Self::wait`] returns `Cancelled` right away.
+ * Calling this more than once, or after the attempt has already finished,
+ * has no effect.
+ */
+    cancel(): void {uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => { nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_grantloginwithqrcodetask_cancel(
+                uniffiTypeGrantLoginWithQrCodeTaskObjectFactory.clonePointer(this),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+    }
+    
+/**
+ * Wait for the login grant attempt to finish and return its result.
+ *
+ * If [`Self::cancel`] has been called, this returns
+ * [`HumanQrGrantLoginError::Cancelled`] once the attempt has finished
+ * tearing down its running task.
+ */
+    async wait(asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_grantloginwithqrcodetask_wait(
+                    uniffiTypeGrantLoginWithQrCodeTaskObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeHumanQrGrantLoginError.lift.bind(FfiConverterTypeHumanQrGrantLoginError)
+        );
+    }
+    
+
+    uniffiDestroy(): void {
+        const ptr = (this as any)[destructorGuardSymbol];
+        if (ptr !== undefined) {
+            const pointer = uniffiTypeGrantLoginWithQrCodeTaskObjectFactory.pointer(this);
+            uniffiTypeGrantLoginWithQrCodeTaskObjectFactory.freePointer(pointer);
+            uniffiTypeGrantLoginWithQrCodeTaskObjectFactory.unbless(ptr);
+            delete (this as any)[destructorGuardSymbol];
+        }
+    }
+
+    static instanceOf(obj_: any): obj_ is GrantLoginWithQrCodeTask {
+        return uniffiTypeGrantLoginWithQrCodeTaskObjectFactory.isConcreteType(obj_);
+    }
+
+    
+}
+
+const uniffiTypeGrantLoginWithQrCodeTaskObjectFactory: UniffiObjectFactory<GrantLoginWithQrCodeTaskLike> = (() => {
+    
+    /// <reference lib="es2021" />
+    const registry = typeof FinalizationRegistry !== 'undefined' ? new FinalizationRegistry<UniffiHandle>((heldValue: UniffiHandle) => {
+        uniffiTypeGrantLoginWithQrCodeTaskObjectFactory.freePointer(heldValue);
+    }) : null;
+    
+    return {
+    create(pointer: UniffiHandle): GrantLoginWithQrCodeTaskLike {
+        const instance = Object.create(GrantLoginWithQrCodeTask.prototype);
+        instance[pointerLiteralSymbol] = pointer;
+        instance[destructorGuardSymbol] = this.bless(pointer);
+        instance[uniffiTypeNameSymbol] = "GrantLoginWithQrCodeTask";
+        return instance;
+    },
+
+    
+    bless(p: UniffiHandle): UniffiGcObject {
+        const ptr = {
+            p, // make sure this object doesn't get optimized away.
+            markDestroyed: () => undefined,
+        };
+        if (registry) {
+            registry.register(ptr, p, ptr);
+        }
+        return ptr;
+    },
+
+    unbless(ptr_: UniffiGcObject) {
+        if (registry) {
+            registry.unregister(ptr_);
+        }
+    },
+
+    pointer(obj_: GrantLoginWithQrCodeTaskLike): UniffiHandle {
+        if ((obj_ as any)[destructorGuardSymbol] === undefined) {
+            throw new UniffiInternalError.UnexpectedNullPointer();
+        }
+        return (obj_ as any)[pointerLiteralSymbol];
+    },
+
+    clonePointer(obj_: GrantLoginWithQrCodeTaskLike): UniffiHandle {
+        const pointer = this.pointer(obj_);
+        return uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_clone_grantloginwithqrcodetask(pointer, callStatus),
+            /*liftString:*/ FfiConverterString.lift
+        );
+    },
+
+    freePointer(pointer: UniffiHandle): void {
+        uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_free_grantloginwithqrcodetask(pointer, callStatus),
+            /*liftString:*/ FfiConverterString.lift
+        );
+    },
+
+    isConcreteType(obj_: any): obj_ is GrantLoginWithQrCodeTaskLike {
+        return obj_[destructorGuardSymbol] && obj_[uniffiTypeNameSymbol] === "GrantLoginWithQrCodeTask";
+    },
+}})();
+const FfiConverterTypeGrantLoginWithQrCodeTask = new FfiConverterObject(uniffiTypeGrantLoginWithQrCodeTaskObjectFactory);
+
 
 export interface GrantQrLoginProgressListener {
     
@@ -53848,8 +57690,13 @@ export interface GrantLoginWithQrCodeHandlerLike {
 /**
  * This method allows you to grant login by generating a QR code.
  *
- * This device needs to call this method and handle its progress updates to
- * generate a QR code which the new device can scan to log in.
+ * This device needs to call this method and handle the returned
+ * [`GrantLoginWithQrCodeTask`]'s progress updates to generate a QR code
+ * which the new device can scan to log in.
+ *
+ * This spawns the login process in the background and returns
+ * immediately with a [`GrantLoginWithQrCodeTask`] that can be used to
+ * wait for the login to finish, or to cancel it.
  *
  * This method uses the login mechanism described in [MSC4108]. As such, it
  * requires OAuth 2.0 support.
@@ -53864,12 +57711,17 @@ export interface GrantLoginWithQrCodeHandlerLike {
  *
  * [MSC4108]: https://github.com/matrix-org/matrix-spec-proposals/pull/4108
  */
-    generate(progressListener: GrantGeneratedQrLoginProgressListener, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+    generate(progressListener: GrantGeneratedQrLoginProgressListener) /*throws*/: GrantLoginWithQrCodeTaskLike;
 /**
  * This method allows you to grant login with a scanned QR code.
  *
- * The new device needs to display the QR code which this device can scan,
- * call this method and handle its progress updates to grant the login.
+ * The new device needs to display the QR code which this device can
+ * scan, call this method and handle the returned
+ * [`GrantLoginWithQrCodeTask`]'s progress updates to grant the login.
+ *
+ * This spawns the login process in the background and returns
+ * immediately with a [`GrantLoginWithQrCodeTask`] that can be used to
+ * wait for the login to finish, or to cancel it.
  *
  * This method uses the login mechanism described in [MSC4108]. As such, it
  * requires OAuth 2.0 support.
@@ -53885,7 +57737,7 @@ export interface GrantLoginWithQrCodeHandlerLike {
  *
  * [MSC4108]: https://github.com/matrix-org/matrix-spec-proposals/pull/4108
  */
-    scan(qrCodeData: QrCodeDataLike, progressListener: GrantQrLoginProgressListener, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+    scan(qrCodeData: QrCodeDataLike, progressListener: GrantQrLoginProgressListener) /*throws*/: GrantLoginWithQrCodeTaskLike;
 }
 /**
  * @deprecated Use `GrantLoginWithQrCodeHandlerLike` instead.
@@ -53914,8 +57766,13 @@ private constructor(pointer: UniffiHandle) {
 /**
  * This method allows you to grant login by generating a QR code.
  *
- * This device needs to call this method and handle its progress updates to
- * generate a QR code which the new device can scan to log in.
+ * This device needs to call this method and handle the returned
+ * [`GrantLoginWithQrCodeTask`]'s progress updates to generate a QR code
+ * which the new device can scan to log in.
+ *
+ * This spawns the login process in the background and returns
+ * immediately with a [`GrantLoginWithQrCodeTask`] that can be used to
+ * wait for the login to finish, or to cancel it.
  *
  * This method uses the login mechanism described in [MSC4108]. As such, it
  * requires OAuth 2.0 support.
@@ -53930,30 +57787,29 @@ private constructor(pointer: UniffiHandle) {
  *
  * [MSC4108]: https://github.com/matrix-org/matrix-spec-proposals/pull/4108
  */
-    async generate(progressListener: GrantGeneratedQrLoginProgressListener, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
+    generate(progressListener: GrantGeneratedQrLoginProgressListener): GrantLoginWithQrCodeTaskLike /*throws*/ {
+    return FfiConverterTypeGrantLoginWithQrCodeTask.lift(uniffiCaller.rustCallWithError(
+            /*liftError:*/ FfiConverterTypeHumanQrGrantLoginError.lift.bind(FfiConverterTypeHumanQrGrantLoginError),
+            /*caller:*/ (callStatus) => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_grantloginwithqrcodehandler_generate(
-                    uniffiTypeGrantLoginWithQrCodeHandlerObjectFactory.clonePointer(this),FfiConverterTypeGrantGeneratedQrLoginProgressListener.lower(progressListener, nativeModule().rustbuffer_alloc)
-                );
+                uniffiTypeGrantLoginWithQrCodeHandlerObjectFactory.clonePointer(this),
+        FfiConverterTypeGrantGeneratedQrLoginProgressListener.lower(progressListener, nativeModule().rustbuffer_alloc),
+                callStatus);
             },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
-            /*liftFunc:*/ (_v) => {},
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeHumanQrGrantLoginError.lift.bind(FfiConverterTypeHumanQrGrantLoginError)
-        );
+    ));
     }
     
 /**
  * This method allows you to grant login with a scanned QR code.
  *
- * The new device needs to display the QR code which this device can scan,
- * call this method and handle its progress updates to grant the login.
+ * The new device needs to display the QR code which this device can
+ * scan, call this method and handle the returned
+ * [`GrantLoginWithQrCodeTask`]'s progress updates to grant the login.
+ *
+ * This spawns the login process in the background and returns
+ * immediately with a [`GrantLoginWithQrCodeTask`] that can be used to
+ * wait for the login to finish, or to cancel it.
  *
  * This method uses the login mechanism described in [MSC4108]. As such, it
  * requires OAuth 2.0 support.
@@ -53969,23 +57825,18 @@ private constructor(pointer: UniffiHandle) {
  *
  * [MSC4108]: https://github.com/matrix-org/matrix-spec-proposals/pull/4108
  */
-    async scan(qrCodeData: QrCodeDataLike, progressListener: GrantQrLoginProgressListener, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
+    scan(qrCodeData: QrCodeDataLike, progressListener: GrantQrLoginProgressListener): GrantLoginWithQrCodeTaskLike /*throws*/ {
+    return FfiConverterTypeGrantLoginWithQrCodeTask.lift(uniffiCaller.rustCallWithError(
+            /*liftError:*/ FfiConverterTypeHumanQrGrantLoginError.lift.bind(FfiConverterTypeHumanQrGrantLoginError),
+            /*caller:*/ (callStatus) => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_grantloginwithqrcodehandler_scan(
-                    uniffiTypeGrantLoginWithQrCodeHandlerObjectFactory.clonePointer(this),FfiConverterTypeQrCodeData.lower(qrCodeData, nativeModule().rustbuffer_alloc),FfiConverterTypeGrantQrLoginProgressListener.lower(progressListener, nativeModule().rustbuffer_alloc)
-                );
+                uniffiTypeGrantLoginWithQrCodeHandlerObjectFactory.clonePointer(this),
+        FfiConverterTypeQrCodeData.lower(qrCodeData, nativeModule().rustbuffer_alloc),
+        FfiConverterTypeGrantQrLoginProgressListener.lower(progressListener, nativeModule().rustbuffer_alloc),
+                callStatus);
             },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
-            /*liftFunc:*/ (_v) => {},
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeHumanQrGrantLoginError.lift.bind(FfiConverterTypeHumanQrGrantLoginError)
-        );
+    ));
     }
     
 
@@ -54123,6 +57974,188 @@ const uniffiCallbackInterfaceGeneratedQrLoginProgressListener: { vtable: any; re
 // FfiConverter protocol for callback interfaces
 const FfiConverterTypeGeneratedQrLoginProgressListener = new FfiConverterCallback<GeneratedQrLoginProgressListener>();
 
+/**
+ * A handle to a single login attempt started by
+ * [`LoginWithQrCodeHandler::scan`] or [`LoginWithQrCodeHandler::generate`].
+ *
+ * Use [`Self::wait`] to wait for the attempt to finish and obtain its
+ * result, and [`Self::cancel`] to request that it be aborted cooperatively.
+ */
+export interface LoginWithQrCodeTaskLike {
+    
+/**
+ * Request this login attempt to abort cooperatively. This will make the
+ * task tear down its running work and then return the `Cancelled` error
+ * from [`Self::wait`].
+ *
+ * Cancelling is idempotent: if the attempt hasn't started running yet, it
+ * won't be started and [`Self::wait`] returns `Cancelled` right away.
+ * Calling this more than once, or after the attempt has already finished,
+ * has no effect.
+ */
+    cancel(): void;
+/**
+ * Wait for the login attempt to finish and return its result.
+ *
+ * If [`Self::cancel`] has been called, this returns
+ * [`HumanQrLoginError::Cancelled`] once the attempt has finished tearing
+ * down its running task.
+ */
+    wait(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+}
+/**
+ * @deprecated Use `LoginWithQrCodeTaskLike` instead.
+ */
+export type LoginWithQrCodeTaskInterface = LoginWithQrCodeTaskLike;
+
+
+/**
+ * A handle to a single login attempt started by
+ * [`LoginWithQrCodeHandler::scan`] or [`LoginWithQrCodeHandler::generate`].
+ *
+ * Use [`Self::wait`] to wait for the attempt to finish and obtain its
+ * result, and [`Self::cancel`] to request that it be aborted cooperatively.
+ */
+export class LoginWithQrCodeTask extends UniffiAbstractObject implements LoginWithQrCodeTaskLike {
+
+    readonly [uniffiTypeNameSymbol] = "LoginWithQrCodeTask";
+    readonly [destructorGuardSymbol]: UniffiGcObject;
+    readonly [pointerLiteralSymbol]: UniffiHandle;
+    // No primary constructor declared for this class.
+private constructor(pointer: UniffiHandle) {
+    super();
+    this[pointerLiteralSymbol] = pointer;
+    this[destructorGuardSymbol] = uniffiTypeLoginWithQrCodeTaskObjectFactory.bless(pointer);
+}
+
+    
+
+    
+/**
+ * Request this login attempt to abort cooperatively. This will make the
+ * task tear down its running work and then return the `Cancelled` error
+ * from [`Self::wait`].
+ *
+ * Cancelling is idempotent: if the attempt hasn't started running yet, it
+ * won't be started and [`Self::wait`] returns `Cancelled` right away.
+ * Calling this more than once, or after the attempt has already finished,
+ * has no effect.
+ */
+    cancel(): void {uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => { nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_loginwithqrcodetask_cancel(
+                uniffiTypeLoginWithQrCodeTaskObjectFactory.clonePointer(this),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+    }
+    
+/**
+ * Wait for the login attempt to finish and return its result.
+ *
+ * If [`Self::cancel`] has been called, this returns
+ * [`HumanQrLoginError::Cancelled`] once the attempt has finished tearing
+ * down its running task.
+ */
+    async wait(asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_loginwithqrcodetask_wait(
+                    uniffiTypeLoginWithQrCodeTaskObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeHumanQrLoginError.lift.bind(FfiConverterTypeHumanQrLoginError)
+        );
+    }
+    
+
+    uniffiDestroy(): void {
+        const ptr = (this as any)[destructorGuardSymbol];
+        if (ptr !== undefined) {
+            const pointer = uniffiTypeLoginWithQrCodeTaskObjectFactory.pointer(this);
+            uniffiTypeLoginWithQrCodeTaskObjectFactory.freePointer(pointer);
+            uniffiTypeLoginWithQrCodeTaskObjectFactory.unbless(ptr);
+            delete (this as any)[destructorGuardSymbol];
+        }
+    }
+
+    static instanceOf(obj_: any): obj_ is LoginWithQrCodeTask {
+        return uniffiTypeLoginWithQrCodeTaskObjectFactory.isConcreteType(obj_);
+    }
+
+    
+}
+
+const uniffiTypeLoginWithQrCodeTaskObjectFactory: UniffiObjectFactory<LoginWithQrCodeTaskLike> = (() => {
+    
+    /// <reference lib="es2021" />
+    const registry = typeof FinalizationRegistry !== 'undefined' ? new FinalizationRegistry<UniffiHandle>((heldValue: UniffiHandle) => {
+        uniffiTypeLoginWithQrCodeTaskObjectFactory.freePointer(heldValue);
+    }) : null;
+    
+    return {
+    create(pointer: UniffiHandle): LoginWithQrCodeTaskLike {
+        const instance = Object.create(LoginWithQrCodeTask.prototype);
+        instance[pointerLiteralSymbol] = pointer;
+        instance[destructorGuardSymbol] = this.bless(pointer);
+        instance[uniffiTypeNameSymbol] = "LoginWithQrCodeTask";
+        return instance;
+    },
+
+    
+    bless(p: UniffiHandle): UniffiGcObject {
+        const ptr = {
+            p, // make sure this object doesn't get optimized away.
+            markDestroyed: () => undefined,
+        };
+        if (registry) {
+            registry.register(ptr, p, ptr);
+        }
+        return ptr;
+    },
+
+    unbless(ptr_: UniffiGcObject) {
+        if (registry) {
+            registry.unregister(ptr_);
+        }
+    },
+
+    pointer(obj_: LoginWithQrCodeTaskLike): UniffiHandle {
+        if ((obj_ as any)[destructorGuardSymbol] === undefined) {
+            throw new UniffiInternalError.UnexpectedNullPointer();
+        }
+        return (obj_ as any)[pointerLiteralSymbol];
+    },
+
+    clonePointer(obj_: LoginWithQrCodeTaskLike): UniffiHandle {
+        const pointer = this.pointer(obj_);
+        return uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_clone_loginwithqrcodetask(pointer, callStatus),
+            /*liftString:*/ FfiConverterString.lift
+        );
+    },
+
+    freePointer(pointer: UniffiHandle): void {
+        uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_free_loginwithqrcodetask(pointer, callStatus),
+            /*liftString:*/ FfiConverterString.lift
+        );
+    },
+
+    isConcreteType(obj_: any): obj_ is LoginWithQrCodeTaskLike {
+        return obj_[destructorGuardSymbol] && obj_[uniffiTypeNameSymbol] === "LoginWithQrCodeTask";
+    },
+}})();
+const FfiConverterTypeLoginWithQrCodeTask = new FfiConverterObject(uniffiTypeLoginWithQrCodeTaskObjectFactory);
+
 
 export interface QrLoginProgressListener {
     
@@ -54186,9 +58219,13 @@ export interface LoginWithQrCodeHandlerLike {
 /**
  * This method allows you to log in by generating a QR code.
  *
- * This device needs to call this method and handle its progress updates to
- * generate a QR code which the existing device can scan and grant the log
- * in.
+ * This device needs to call this method and handle the returned
+ * [`LoginWithQrCodeTask`]'s progress updates to generate a QR code which
+ * the existing device can scan and grant the log in.
+ *
+ * This spawns the login process in the background and returns
+ * immediately with a [`LoginWithQrCodeTask`] that can be used to wait
+ * for the login to finish, or to cancel it.
  *
  * This method uses the login mechanism described in [MSC4108]. As such, it
  * requires OAuth 2.0 support.
@@ -54203,12 +58240,17 @@ export interface LoginWithQrCodeHandlerLike {
  *
  * [MSC4108]: https://github.com/matrix-org/matrix-spec-proposals/pull/4108
  */
-    generate(progressListener: GeneratedQrLoginProgressListener, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+    generate(progressListener: GeneratedQrLoginProgressListener) /*throws*/: LoginWithQrCodeTaskLike;
 /**
  * This method allows you to log in with a scanned QR code.
  *
  * The existing device needs to display the QR code which this device can
- * scan, call this method and handle its progress updates to log in.
+ * scan, call this method and handle the returned [`LoginWithQrCodeTask`]'s
+ * progress updates to log in.
+ *
+ * This spawns the login process in the background and returns
+ * immediately with a [`LoginWithQrCodeTask`] that can be used to wait
+ * for the login to finish, or to cancel it.
  *
  * For the login to succeed, the [`Client`] associated with the
  * [`LoginWithQrCodeHandler`] must have been built with
@@ -54228,7 +58270,7 @@ export interface LoginWithQrCodeHandlerLike {
  *
  * [MSC4108]: https://github.com/matrix-org/matrix-spec-proposals/pull/4108
  */
-    scan(qrCodeData: QrCodeDataLike, progressListener: QrLoginProgressListener, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+    scan(qrCodeData: QrCodeDataLike, progressListener: QrLoginProgressListener) /*throws*/: LoginWithQrCodeTaskLike;
 }
 /**
  * @deprecated Use `LoginWithQrCodeHandlerLike` instead.
@@ -54257,9 +58299,13 @@ private constructor(pointer: UniffiHandle) {
 /**
  * This method allows you to log in by generating a QR code.
  *
- * This device needs to call this method and handle its progress updates to
- * generate a QR code which the existing device can scan and grant the log
- * in.
+ * This device needs to call this method and handle the returned
+ * [`LoginWithQrCodeTask`]'s progress updates to generate a QR code which
+ * the existing device can scan and grant the log in.
+ *
+ * This spawns the login process in the background and returns
+ * immediately with a [`LoginWithQrCodeTask`] that can be used to wait
+ * for the login to finish, or to cancel it.
  *
  * This method uses the login mechanism described in [MSC4108]. As such, it
  * requires OAuth 2.0 support.
@@ -54274,30 +58320,29 @@ private constructor(pointer: UniffiHandle) {
  *
  * [MSC4108]: https://github.com/matrix-org/matrix-spec-proposals/pull/4108
  */
-    async generate(progressListener: GeneratedQrLoginProgressListener, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
+    generate(progressListener: GeneratedQrLoginProgressListener): LoginWithQrCodeTaskLike /*throws*/ {
+    return FfiConverterTypeLoginWithQrCodeTask.lift(uniffiCaller.rustCallWithError(
+            /*liftError:*/ FfiConverterTypeHumanQrLoginError.lift.bind(FfiConverterTypeHumanQrLoginError),
+            /*caller:*/ (callStatus) => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_loginwithqrcodehandler_generate(
-                    uniffiTypeLoginWithQrCodeHandlerObjectFactory.clonePointer(this),FfiConverterTypeGeneratedQrLoginProgressListener.lower(progressListener, nativeModule().rustbuffer_alloc)
-                );
+                uniffiTypeLoginWithQrCodeHandlerObjectFactory.clonePointer(this),
+        FfiConverterTypeGeneratedQrLoginProgressListener.lower(progressListener, nativeModule().rustbuffer_alloc),
+                callStatus);
             },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
-            /*liftFunc:*/ (_v) => {},
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeHumanQrLoginError.lift.bind(FfiConverterTypeHumanQrLoginError)
-        );
+    ));
     }
     
 /**
  * This method allows you to log in with a scanned QR code.
  *
  * The existing device needs to display the QR code which this device can
- * scan, call this method and handle its progress updates to log in.
+ * scan, call this method and handle the returned [`LoginWithQrCodeTask`]'s
+ * progress updates to log in.
+ *
+ * This spawns the login process in the background and returns
+ * immediately with a [`LoginWithQrCodeTask`] that can be used to wait
+ * for the login to finish, or to cancel it.
  *
  * For the login to succeed, the [`Client`] associated with the
  * [`LoginWithQrCodeHandler`] must have been built with
@@ -54317,23 +58362,18 @@ private constructor(pointer: UniffiHandle) {
  *
  * [MSC4108]: https://github.com/matrix-org/matrix-spec-proposals/pull/4108
  */
-    async scan(qrCodeData: QrCodeDataLike, progressListener: QrLoginProgressListener, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
+    scan(qrCodeData: QrCodeDataLike, progressListener: QrLoginProgressListener): LoginWithQrCodeTaskLike /*throws*/ {
+    return FfiConverterTypeLoginWithQrCodeTask.lift(uniffiCaller.rustCallWithError(
+            /*liftError:*/ FfiConverterTypeHumanQrLoginError.lift.bind(FfiConverterTypeHumanQrLoginError),
+            /*caller:*/ (callStatus) => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_loginwithqrcodehandler_scan(
-                    uniffiTypeLoginWithQrCodeHandlerObjectFactory.clonePointer(this),FfiConverterTypeQrCodeData.lower(qrCodeData, nativeModule().rustbuffer_alloc),FfiConverterTypeQrLoginProgressListener.lower(progressListener, nativeModule().rustbuffer_alloc)
-                );
+                uniffiTypeLoginWithQrCodeHandlerObjectFactory.clonePointer(this),
+        FfiConverterTypeQrCodeData.lower(qrCodeData, nativeModule().rustbuffer_alloc),
+        FfiConverterTypeQrLoginProgressListener.lower(progressListener, nativeModule().rustbuffer_alloc),
+                callStatus);
             },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
-            /*liftFunc:*/ (_v) => {},
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeHumanQrLoginError.lift.bind(FfiConverterTypeHumanQrLoginError)
-        );
+    ));
     }
     
 
@@ -54803,6 +58843,65 @@ const uniffiCallbackInterfaceRoomAccountDataListener: { vtable: any; register: (
 
 // FfiConverter protocol for callback interfaces
 const FfiConverterTypeRoomAccountDataListener = new FfiConverterCallback<RoomAccountDataListener>();
+
+
+/**
+ * A callback interface for receiving updates of the total unread notification
+ * count.
+ */
+export interface TotalUnreadNotificationsListener {
+    
+    onUpdate(count: bigint): void;
+}
+
+
+
+// Put the implementation in a struct so we don't pollute the top-level namespace
+const uniffiCallbackInterfaceTotalUnreadNotificationsListener: { vtable: any; register: () => void; } = {
+    // Create the VTable using a series of closures.
+    // ts automatically converts these into C callback functions.
+    vtable: {
+        on_update: (
+            uniffiHandle: bigint,
+            count: bigint,) => {
+            const uniffiMakeCall = 
+            ()
+            : void => {
+                const jsCallback = FfiConverterTypeTotalUnreadNotificationsListener.lift(uniffiHandle);
+                return jsCallback.onUpdate(
+                    FfiConverterUInt64.lift(count)
+                )
+            };
+            const uniffiResult = UniffiResult.ready<void>();
+            const uniffiHandleSuccess = (obj: any) => {};
+            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
+                UniffiResult.writeError(uniffiResult, code, errBuf);
+            };
+            uniffiTraitInterfaceCall(
+                /*makeCall:*/ uniffiMakeCall,
+                /*handleSuccess:*/ uniffiHandleSuccess,
+                /*handleError:*/ uniffiHandleError,
+                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
+                /*alloc:*/ nativeModule().rustbuffer_alloc,
+            )
+            return uniffiResult;
+        },
+        uniffi_free: (uniffiHandle: UniffiHandle): void => {
+            // this will throw a stale handle error if the handle isn't found.
+            FfiConverterTypeTotalUnreadNotificationsListener.drop(uniffiHandle);
+        },
+        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
+            return FfiConverterTypeTotalUnreadNotificationsListener.clone(uniffiHandle);
+        }
+    },
+    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_totalunreadnotificationslistener(
+            uniffiCallbackInterfaceTotalUnreadNotificationsListener.vtable
+        );
+    },
+};
+
+// FfiConverter protocol for callback interfaces
+const FfiConverterTypeTotalUnreadNotificationsListener = new FfiConverterCallback<TotalUnreadNotificationsListener>();
 
 
 /**
@@ -55359,1459 +59458,6 @@ const uniffiCallbackInterfaceUnableToDecryptDelegate: { vtable: any; register: (
 const FfiConverterTypeUnableToDecryptDelegate = new FfiConverterCallback<UnableToDecryptDelegate>();
 
 /**
- * The `LeaveSpaceHandle` processes rooms to be left in the order they were
- * provided by the [`SpaceService`] and annotates them with extra data to
- * inform the leave process e.g. if the current user is the last room admin.
- *
- * Once the upstream client decides what rooms should actually be left, the
- * handle provides a method to execute that too.
- */
-export interface LeaveSpaceHandleLike {
-    
-/**
- * Bulk leave the given rooms. Stops when encountering an error.
- */
-    leave(roomIds: Array<string>, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
-/**
- * A list of rooms to be left which next to normal [`SpaceRoom`] data also
- * include leave specific information.
- */
-    rooms(): Array<LeaveSpaceRoom>;
-}
-/**
- * @deprecated Use `LeaveSpaceHandleLike` instead.
- */
-export type LeaveSpaceHandleInterface = LeaveSpaceHandleLike;
-
-
-/**
- * The `LeaveSpaceHandle` processes rooms to be left in the order they were
- * provided by the [`SpaceService`] and annotates them with extra data to
- * inform the leave process e.g. if the current user is the last room admin.
- *
- * Once the upstream client decides what rooms should actually be left, the
- * handle provides a method to execute that too.
- */
-export class LeaveSpaceHandle extends UniffiAbstractObject implements LeaveSpaceHandleLike {
-
-    readonly [uniffiTypeNameSymbol] = "LeaveSpaceHandle";
-    readonly [destructorGuardSymbol]: UniffiGcObject;
-    readonly [pointerLiteralSymbol]: UniffiHandle;
-    // No primary constructor declared for this class.
-private constructor(pointer: UniffiHandle) {
-    super();
-    this[pointerLiteralSymbol] = pointer;
-    this[destructorGuardSymbol] = uniffiTypeLeaveSpaceHandleObjectFactory.bless(pointer);
-}
-
-    
-
-    
-/**
- * Bulk leave the given rooms. Stops when encountering an error.
- */
-    async leave(roomIds: Array<string>, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_leavespacehandle_leave(
-                    uniffiTypeLeaveSpaceHandleObjectFactory.clonePointer(this),FfiConverterSequenceString.lower(roomIds, nativeModule().rustbuffer_alloc)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
-            /*liftFunc:*/ (_v) => {},
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
-        );
-    }
-    
-/**
- * A list of rooms to be left which next to normal [`SpaceRoom`] data also
- * include leave specific information.
- */
-    rooms(): Array<LeaveSpaceRoom> {
-    const __rb: Uint8Array = uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_leavespacehandle_rooms(
-                uniffiTypeLeaveSpaceHandleObjectFactory.clonePointer(this),
-                callStatus);
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-    );
-    try {
-        return FfiConverterSequenceTypeLeaveSpaceRoom.lift(__rb);
-    } finally {
-        nativeModule().rustbuffer_free(__rb);
-    }
-    }
-    
-
-    uniffiDestroy(): void {
-        const ptr = (this as any)[destructorGuardSymbol];
-        if (ptr !== undefined) {
-            const pointer = uniffiTypeLeaveSpaceHandleObjectFactory.pointer(this);
-            uniffiTypeLeaveSpaceHandleObjectFactory.freePointer(pointer);
-            uniffiTypeLeaveSpaceHandleObjectFactory.unbless(ptr);
-            delete (this as any)[destructorGuardSymbol];
-        }
-    }
-
-    static instanceOf(obj_: any): obj_ is LeaveSpaceHandle {
-        return uniffiTypeLeaveSpaceHandleObjectFactory.isConcreteType(obj_);
-    }
-
-    
-}
-
-const uniffiTypeLeaveSpaceHandleObjectFactory: UniffiObjectFactory<LeaveSpaceHandleLike> = (() => {
-    
-    /// <reference lib="es2021" />
-    const registry = typeof FinalizationRegistry !== 'undefined' ? new FinalizationRegistry<UniffiHandle>((heldValue: UniffiHandle) => {
-        uniffiTypeLeaveSpaceHandleObjectFactory.freePointer(heldValue);
-    }) : null;
-    
-    return {
-    create(pointer: UniffiHandle): LeaveSpaceHandleLike {
-        const instance = Object.create(LeaveSpaceHandle.prototype);
-        instance[pointerLiteralSymbol] = pointer;
-        instance[destructorGuardSymbol] = this.bless(pointer);
-        instance[uniffiTypeNameSymbol] = "LeaveSpaceHandle";
-        return instance;
-    },
-
-    
-    bless(p: UniffiHandle): UniffiGcObject {
-        const ptr = {
-            p, // make sure this object doesn't get optimized away.
-            markDestroyed: () => undefined,
-        };
-        if (registry) {
-            registry.register(ptr, p, ptr);
-        }
-        return ptr;
-    },
-
-    unbless(ptr_: UniffiGcObject) {
-        if (registry) {
-            registry.unregister(ptr_);
-        }
-    },
-
-    pointer(obj_: LeaveSpaceHandleLike): UniffiHandle {
-        if ((obj_ as any)[destructorGuardSymbol] === undefined) {
-            throw new UniffiInternalError.UnexpectedNullPointer();
-        }
-        return (obj_ as any)[pointerLiteralSymbol];
-    },
-
-    clonePointer(obj_: LeaveSpaceHandleLike): UniffiHandle {
-        const pointer = this.pointer(obj_);
-        return uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_clone_leavespacehandle(pointer, callStatus),
-            /*liftString:*/ FfiConverterString.lift
-        );
-    },
-
-    freePointer(pointer: UniffiHandle): void {
-        uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_free_leavespacehandle(pointer, callStatus),
-            /*liftString:*/ FfiConverterString.lift
-        );
-    },
-
-    isConcreteType(obj_: any): obj_ is LeaveSpaceHandleLike {
-        return obj_[destructorGuardSymbol] && obj_[uniffiTypeNameSymbol] === "LeaveSpaceHandle";
-    },
-}})();
-const FfiConverterTypeLeaveSpaceHandle = new FfiConverterObject(uniffiTypeLeaveSpaceHandleObjectFactory);
-
-
-export interface SpaceRoomListPaginationStateListener {
-    
-    onUpdate(paginationState: SpaceRoomListPaginationState): void;
-}
-
-
-
-// Put the implementation in a struct so we don't pollute the top-level namespace
-const uniffiCallbackInterfaceSpaceRoomListPaginationStateListener: { vtable: any; register: () => void; } = {
-    // Create the VTable using a series of closures.
-    // ts automatically converts these into C callback functions.
-    vtable: {
-        on_update: (
-            uniffiHandle: bigint,
-            paginationState: Uint8Array,) => {
-            const uniffiMakeCall = 
-            ()
-            : void => {
-                const jsCallback = FfiConverterTypeSpaceRoomListPaginationStateListener.lift(uniffiHandle);
-                return jsCallback.onUpdate(
-                    FfiConverterTypeSpaceRoomListPaginationState.lift(paginationState)
-                )
-            };
-            const uniffiResult = UniffiResult.ready<void>();
-            const uniffiHandleSuccess = (obj: any) => {};
-            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
-                UniffiResult.writeError(uniffiResult, code, errBuf);
-            };
-            uniffiTraitInterfaceCall(
-                /*makeCall:*/ uniffiMakeCall,
-                /*handleSuccess:*/ uniffiHandleSuccess,
-                /*handleError:*/ uniffiHandleError,
-                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
-                /*alloc:*/ nativeModule().rustbuffer_alloc,
-            )
-            return uniffiResult;
-        },
-        uniffi_free: (uniffiHandle: UniffiHandle): void => {
-            // this will throw a stale handle error if the handle isn't found.
-            FfiConverterTypeSpaceRoomListPaginationStateListener.drop(uniffiHandle);
-        },
-        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
-            return FfiConverterTypeSpaceRoomListPaginationStateListener.clone(uniffiHandle);
-        }
-    },
-    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spaceroomlistpaginationstatelistener(
-            uniffiCallbackInterfaceSpaceRoomListPaginationStateListener.vtable
-        );
-    },
-};
-
-// FfiConverter protocol for callback interfaces
-const FfiConverterTypeSpaceRoomListPaginationStateListener = new FfiConverterCallback<SpaceRoomListPaginationStateListener>();
-
-
-export interface SpaceRoomListEntriesListener {
-    
-    onUpdate(rooms: Array<SpaceListUpdate>): void;
-}
-
-
-
-// Put the implementation in a struct so we don't pollute the top-level namespace
-const uniffiCallbackInterfaceSpaceRoomListEntriesListener: { vtable: any; register: () => void; } = {
-    // Create the VTable using a series of closures.
-    // ts automatically converts these into C callback functions.
-    vtable: {
-        on_update: (
-            uniffiHandle: bigint,
-            rooms: Uint8Array,) => {
-            const uniffiMakeCall = 
-            ()
-            : void => {
-                const jsCallback = FfiConverterTypeSpaceRoomListEntriesListener.lift(uniffiHandle);
-                return jsCallback.onUpdate(
-                    FfiConverterSequenceTypeSpaceListUpdate.lift(rooms)
-                )
-            };
-            const uniffiResult = UniffiResult.ready<void>();
-            const uniffiHandleSuccess = (obj: any) => {};
-            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
-                UniffiResult.writeError(uniffiResult, code, errBuf);
-            };
-            uniffiTraitInterfaceCall(
-                /*makeCall:*/ uniffiMakeCall,
-                /*handleSuccess:*/ uniffiHandleSuccess,
-                /*handleError:*/ uniffiHandleError,
-                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
-                /*alloc:*/ nativeModule().rustbuffer_alloc,
-            )
-            return uniffiResult;
-        },
-        uniffi_free: (uniffiHandle: UniffiHandle): void => {
-            // this will throw a stale handle error if the handle isn't found.
-            FfiConverterTypeSpaceRoomListEntriesListener.drop(uniffiHandle);
-        },
-        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
-            return FfiConverterTypeSpaceRoomListEntriesListener.clone(uniffiHandle);
-        }
-    },
-    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spaceroomlistentrieslistener(
-            uniffiCallbackInterfaceSpaceRoomListEntriesListener.vtable
-        );
-    },
-};
-
-// FfiConverter protocol for callback interfaces
-const FfiConverterTypeSpaceRoomListEntriesListener = new FfiConverterCallback<SpaceRoomListEntriesListener>();
-
-
-export interface SpaceRoomListSpaceListener {
-    
-    onUpdate(space: SpaceRoom | undefined): void;
-}
-
-
-
-// Put the implementation in a struct so we don't pollute the top-level namespace
-const uniffiCallbackInterfaceSpaceRoomListSpaceListener: { vtable: any; register: () => void; } = {
-    // Create the VTable using a series of closures.
-    // ts automatically converts these into C callback functions.
-    vtable: {
-        on_update: (
-            uniffiHandle: bigint,
-            space: Uint8Array,) => {
-            const uniffiMakeCall = 
-            ()
-            : void => {
-                const jsCallback = FfiConverterTypeSpaceRoomListSpaceListener.lift(uniffiHandle);
-                return jsCallback.onUpdate(
-                    FfiConverterOptionalTypeSpaceRoom.lift(space)
-                )
-            };
-            const uniffiResult = UniffiResult.ready<void>();
-            const uniffiHandleSuccess = (obj: any) => {};
-            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
-                UniffiResult.writeError(uniffiResult, code, errBuf);
-            };
-            uniffiTraitInterfaceCall(
-                /*makeCall:*/ uniffiMakeCall,
-                /*handleSuccess:*/ uniffiHandleSuccess,
-                /*handleError:*/ uniffiHandleError,
-                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
-                /*alloc:*/ nativeModule().rustbuffer_alloc,
-            )
-            return uniffiResult;
-        },
-        uniffi_free: (uniffiHandle: UniffiHandle): void => {
-            // this will throw a stale handle error if the handle isn't found.
-            FfiConverterTypeSpaceRoomListSpaceListener.drop(uniffiHandle);
-        },
-        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
-            return FfiConverterTypeSpaceRoomListSpaceListener.clone(uniffiHandle);
-        }
-    },
-    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spaceroomlistspacelistener(
-            uniffiCallbackInterfaceSpaceRoomListSpaceListener.vtable
-        );
-    },
-};
-
-// FfiConverter protocol for callback interfaces
-const FfiConverterTypeSpaceRoomListSpaceListener = new FfiConverterCallback<SpaceRoomListSpaceListener>();
-
-/**
- * The `SpaceRoomList` represents a paginated list of direct rooms that belong
- * to a particular space.
- *
- * It can be used to paginate through the list (and have live updates on the
- * pagination state) as well as subscribe to changes as rooms are joined or
- * left.
- *
- * The `SpaceRoomList` also automatically subscribes to client room changes and
- * updates the list accordingly as rooms are joined or left.
- */
-export interface SpaceRoomListLike {
-    
-/**
- * Ask the list to retrieve the next page if the end hasn't been reached
- * yet. Otherwise it no-ops.
- */
-    paginate(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
-/**
- * Returns if the room list is currently paginating or not.
- */
-    paginationState(): SpaceRoomListPaginationState;
-/**
- * Clears the room list back to its initial state so that any new changes
- * to the hierarchy will be included the next time [`Self::paginate`] is
- * called.
- *
- * This is useful when you've added or removed children from the space as
- * the list is based on a cached state that lives server-side, meaning the
- * /hierarchy request needs to be restarted from scratch to pick up the
- * changes.
- */
-    reset(asyncOpts_?: { signal: AbortSignal }): Promise<void>;
-/**
- * Return the current list of rooms.
- */
-    rooms(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>>;
-/**
- * Returns the space of the room list if known.
- */
-    space(): SpaceRoom | undefined;
-/**
- * Subscribe to pagination updates.
- */
-    subscribeToPaginationStateUpdates(listener: SpaceRoomListPaginationStateListener): TaskHandleLike;
-/**
- * Subscribes to room list updates.
- */
-    subscribeToRoomUpdate(listener: SpaceRoomListEntriesListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike>;
-/**
- * Subscribe to space updates.
- */
-    subscribeToSpaceUpdates(listener: SpaceRoomListSpaceListener): TaskHandleLike;
-}
-/**
- * @deprecated Use `SpaceRoomListLike` instead.
- */
-export type SpaceRoomListInterface = SpaceRoomListLike;
-
-
-/**
- * The `SpaceRoomList` represents a paginated list of direct rooms that belong
- * to a particular space.
- *
- * It can be used to paginate through the list (and have live updates on the
- * pagination state) as well as subscribe to changes as rooms are joined or
- * left.
- *
- * The `SpaceRoomList` also automatically subscribes to client room changes and
- * updates the list accordingly as rooms are joined or left.
- */
-export class SpaceRoomList extends UniffiAbstractObject implements SpaceRoomListLike {
-
-    readonly [uniffiTypeNameSymbol] = "SpaceRoomList";
-    readonly [destructorGuardSymbol]: UniffiGcObject;
-    readonly [pointerLiteralSymbol]: UniffiHandle;
-    // No primary constructor declared for this class.
-private constructor(pointer: UniffiHandle) {
-    super();
-    this[pointerLiteralSymbol] = pointer;
-    this[destructorGuardSymbol] = uniffiTypeSpaceRoomListObjectFactory.bless(pointer);
-}
-
-    
-
-    
-/**
- * Ask the list to retrieve the next page if the end hasn't been reached
- * yet. Otherwise it no-ops.
- */
-    async paginate(asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_paginate(
-                    uniffiTypeSpaceRoomListObjectFactory.clonePointer(this)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
-            /*liftFunc:*/ (_v) => {},
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
-        );
-    }
-    
-/**
- * Returns if the room list is currently paginating or not.
- */
-    paginationState(): SpaceRoomListPaginationState {
-    const __rb: Uint8Array = uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_pagination_state(
-                uniffiTypeSpaceRoomListObjectFactory.clonePointer(this),
-                callStatus);
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-    );
-    try {
-        return FfiConverterTypeSpaceRoomListPaginationState.lift(__rb);
-    } finally {
-        nativeModule().rustbuffer_free(__rb);
-    }
-    }
-    
-/**
- * Clears the room list back to its initial state so that any new changes
- * to the hierarchy will be included the next time [`Self::paginate`] is
- * called.
- *
- * This is useful when you've added or removed children from the space as
- * the list is based on a cached state that lives server-side, meaning the
- * /hierarchy request needs to be restarted from scratch to pick up the
- * changes.
- */
-    async reset(asyncOpts_?: { signal: AbortSignal }): Promise<void> {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_reset(
-                    uniffiTypeSpaceRoomListObjectFactory.clonePointer(this)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
-            /*liftFunc:*/ (_v) => {},
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            
-        );
-    }
-    
-/**
- * Return the current list of rooms.
- */
-    async rooms(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>> {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_rooms(
-                    uniffiTypeSpaceRoomListObjectFactory.clonePointer(this)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            // Borrowed view over foreign memory: the call site owns the free,
-            // as on the sync paths. Unconditional — a no-op where buffers are
-            // already JS-owned.
-            /*liftFunc:*/ (__rb) => {
-                try {
-                    return FfiConverterSequenceTypeSpaceRoom.lift(__rb);
-                } finally {
-                    nativeModule().rustbuffer_free(__rb);
-                }
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            
-        );
-    }
-    
-/**
- * Returns the space of the room list if known.
- */
-    space(): SpaceRoom | undefined {
-    const __rb: Uint8Array = uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_space(
-                uniffiTypeSpaceRoomListObjectFactory.clonePointer(this),
-                callStatus);
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-    );
-    try {
-        return FfiConverterOptionalTypeSpaceRoom.lift(__rb);
-    } finally {
-        nativeModule().rustbuffer_free(__rb);
-    }
-    }
-    
-/**
- * Subscribe to pagination updates.
- */
-    subscribeToPaginationStateUpdates(listener: SpaceRoomListPaginationStateListener): TaskHandleLike {
-    return FfiConverterTypeTaskHandle.lift(uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_subscribe_to_pagination_state_updates(
-                uniffiTypeSpaceRoomListObjectFactory.clonePointer(this),
-        FfiConverterTypeSpaceRoomListPaginationStateListener.lower(listener, nativeModule().rustbuffer_alloc),
-                callStatus);
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-    ));
-    }
-    
-/**
- * Subscribes to room list updates.
- */
-    async subscribeToRoomUpdate(listener: SpaceRoomListEntriesListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike> {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_subscribe_to_room_update(
-                    uniffiTypeSpaceRoomListObjectFactory.clonePointer(this),FfiConverterTypeSpaceRoomListEntriesListener.lower(listener, nativeModule().rustbuffer_alloc)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u64,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_u64,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u64,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_u64,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            /*liftFunc:*/ FfiConverterTypeTaskHandle.lift.bind(FfiConverterTypeTaskHandle),
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            
-        );
-    }
-    
-/**
- * Subscribe to space updates.
- */
-    subscribeToSpaceUpdates(listener: SpaceRoomListSpaceListener): TaskHandleLike {
-    return FfiConverterTypeTaskHandle.lift(uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceroomlist_subscribe_to_space_updates(
-                uniffiTypeSpaceRoomListObjectFactory.clonePointer(this),
-        FfiConverterTypeSpaceRoomListSpaceListener.lower(listener, nativeModule().rustbuffer_alloc),
-                callStatus);
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-    ));
-    }
-    
-
-    uniffiDestroy(): void {
-        const ptr = (this as any)[destructorGuardSymbol];
-        if (ptr !== undefined) {
-            const pointer = uniffiTypeSpaceRoomListObjectFactory.pointer(this);
-            uniffiTypeSpaceRoomListObjectFactory.freePointer(pointer);
-            uniffiTypeSpaceRoomListObjectFactory.unbless(ptr);
-            delete (this as any)[destructorGuardSymbol];
-        }
-    }
-
-    static instanceOf(obj_: any): obj_ is SpaceRoomList {
-        return uniffiTypeSpaceRoomListObjectFactory.isConcreteType(obj_);
-    }
-
-    
-}
-
-const uniffiTypeSpaceRoomListObjectFactory: UniffiObjectFactory<SpaceRoomListLike> = (() => {
-    
-    /// <reference lib="es2021" />
-    const registry = typeof FinalizationRegistry !== 'undefined' ? new FinalizationRegistry<UniffiHandle>((heldValue: UniffiHandle) => {
-        uniffiTypeSpaceRoomListObjectFactory.freePointer(heldValue);
-    }) : null;
-    
-    return {
-    create(pointer: UniffiHandle): SpaceRoomListLike {
-        const instance = Object.create(SpaceRoomList.prototype);
-        instance[pointerLiteralSymbol] = pointer;
-        instance[destructorGuardSymbol] = this.bless(pointer);
-        instance[uniffiTypeNameSymbol] = "SpaceRoomList";
-        return instance;
-    },
-
-    
-    bless(p: UniffiHandle): UniffiGcObject {
-        const ptr = {
-            p, // make sure this object doesn't get optimized away.
-            markDestroyed: () => undefined,
-        };
-        if (registry) {
-            registry.register(ptr, p, ptr);
-        }
-        return ptr;
-    },
-
-    unbless(ptr_: UniffiGcObject) {
-        if (registry) {
-            registry.unregister(ptr_);
-        }
-    },
-
-    pointer(obj_: SpaceRoomListLike): UniffiHandle {
-        if ((obj_ as any)[destructorGuardSymbol] === undefined) {
-            throw new UniffiInternalError.UnexpectedNullPointer();
-        }
-        return (obj_ as any)[pointerLiteralSymbol];
-    },
-
-    clonePointer(obj_: SpaceRoomListLike): UniffiHandle {
-        const pointer = this.pointer(obj_);
-        return uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_clone_spaceroomlist(pointer, callStatus),
-            /*liftString:*/ FfiConverterString.lift
-        );
-    },
-
-    freePointer(pointer: UniffiHandle): void {
-        uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_free_spaceroomlist(pointer, callStatus),
-            /*liftString:*/ FfiConverterString.lift
-        );
-    },
-
-    isConcreteType(obj_: any): obj_ is SpaceRoomListLike {
-        return obj_[destructorGuardSymbol] && obj_[uniffiTypeNameSymbol] === "SpaceRoomList";
-    },
-}})();
-const FfiConverterTypeSpaceRoomList = new FfiConverterObject(uniffiTypeSpaceRoomListObjectFactory);
-
-
-export interface SpaceServiceSpaceFiltersListener {
-    
-    onUpdate(filterUpdates: Array<SpaceFilterUpdate>): void;
-}
-
-
-
-// Put the implementation in a struct so we don't pollute the top-level namespace
-const uniffiCallbackInterfaceSpaceServiceSpaceFiltersListener: { vtable: any; register: () => void; } = {
-    // Create the VTable using a series of closures.
-    // ts automatically converts these into C callback functions.
-    vtable: {
-        on_update: (
-            uniffiHandle: bigint,
-            filterUpdates: Uint8Array,) => {
-            const uniffiMakeCall = 
-            ()
-            : void => {
-                const jsCallback = FfiConverterTypeSpaceServiceSpaceFiltersListener.lift(uniffiHandle);
-                return jsCallback.onUpdate(
-                    FfiConverterSequenceTypeSpaceFilterUpdate.lift(filterUpdates)
-                )
-            };
-            const uniffiResult = UniffiResult.ready<void>();
-            const uniffiHandleSuccess = (obj: any) => {};
-            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
-                UniffiResult.writeError(uniffiResult, code, errBuf);
-            };
-            uniffiTraitInterfaceCall(
-                /*makeCall:*/ uniffiMakeCall,
-                /*handleSuccess:*/ uniffiHandleSuccess,
-                /*handleError:*/ uniffiHandleError,
-                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
-                /*alloc:*/ nativeModule().rustbuffer_alloc,
-            )
-            return uniffiResult;
-        },
-        uniffi_free: (uniffiHandle: UniffiHandle): void => {
-            // this will throw a stale handle error if the handle isn't found.
-            FfiConverterTypeSpaceServiceSpaceFiltersListener.drop(uniffiHandle);
-        },
-        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
-            return FfiConverterTypeSpaceServiceSpaceFiltersListener.clone(uniffiHandle);
-        }
-    },
-    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spaceservicespacefilterslistener(
-            uniffiCallbackInterfaceSpaceServiceSpaceFiltersListener.vtable
-        );
-    },
-};
-
-// FfiConverter protocol for callback interfaces
-const FfiConverterTypeSpaceServiceSpaceFiltersListener = new FfiConverterCallback<SpaceServiceSpaceFiltersListener>();
-
-
-export interface SpaceServiceJoinedSpacesListener {
-    
-    onUpdate(roomUpdates: Array<SpaceListUpdate>): void;
-}
-
-
-
-// Put the implementation in a struct so we don't pollute the top-level namespace
-const uniffiCallbackInterfaceSpaceServiceJoinedSpacesListener: { vtable: any; register: () => void; } = {
-    // Create the VTable using a series of closures.
-    // ts automatically converts these into C callback functions.
-    vtable: {
-        on_update: (
-            uniffiHandle: bigint,
-            roomUpdates: Uint8Array,) => {
-            const uniffiMakeCall = 
-            ()
-            : void => {
-                const jsCallback = FfiConverterTypeSpaceServiceJoinedSpacesListener.lift(uniffiHandle);
-                return jsCallback.onUpdate(
-                    FfiConverterSequenceTypeSpaceListUpdate.lift(roomUpdates)
-                )
-            };
-            const uniffiResult = UniffiResult.ready<void>();
-            const uniffiHandleSuccess = (obj: any) => {};
-            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
-                UniffiResult.writeError(uniffiResult, code, errBuf);
-            };
-            uniffiTraitInterfaceCall(
-                /*makeCall:*/ uniffiMakeCall,
-                /*handleSuccess:*/ uniffiHandleSuccess,
-                /*handleError:*/ uniffiHandleError,
-                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
-                /*alloc:*/ nativeModule().rustbuffer_alloc,
-            )
-            return uniffiResult;
-        },
-        uniffi_free: (uniffiHandle: UniffiHandle): void => {
-            // this will throw a stale handle error if the handle isn't found.
-            FfiConverterTypeSpaceServiceJoinedSpacesListener.drop(uniffiHandle);
-        },
-        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
-            return FfiConverterTypeSpaceServiceJoinedSpacesListener.clone(uniffiHandle);
-        }
-    },
-    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spaceservicejoinedspaceslistener(
-            uniffiCallbackInterfaceSpaceServiceJoinedSpacesListener.vtable
-        );
-    },
-};
-
-// FfiConverter protocol for callback interfaces
-const FfiConverterTypeSpaceServiceJoinedSpacesListener = new FfiConverterCallback<SpaceServiceJoinedSpacesListener>();
-
-/**
- * The main entry point into the Spaces facilities.
- *
- * The spaces service is responsible for retrieving one's joined rooms,
- * building a graph out of their `m.space.parent` and `m.space.child` state
- * events, and providing access to the top-level spaces and their children.
- */
-export interface SpaceServiceLike {
-    
-    addChildToSpace(childId: string, spaceId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
-/**
- * Returns a flattened list containing all the spaces where the user has
- * permission to send `m.space.child` state events.
- *
- * Note: Unlike [`Self::top_level_joined_spaces()`], this method does not
- * recompute the space graph, nor does it notify subscribers about changes.
- */
-    editableSpaces(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>>;
-/**
- * Returns the corresponding `SpaceRoom` for the given room ID, or `None`
- * if it isn't known.
- */
-    getSpaceRoom(roomId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<SpaceRoom | undefined>;
-/**
- * Returns the room IDs of all known direct parents of the given child
- * space or room.
- *
- * This is a much cheaper version of [`Self::joined_parents_of_child()`]
- * that doesn't build any `SpaceRoom` instances, it only reads the existing
- * space graph.
- *
- * The returned IDs are always joined spaces, as that's all the space graph
- * includes. Note that an empty result either means that the child is a
- * top-level space (which has no direct parents) or the child isn't part of
- * the space graph at all. See [`Self::top_level_ancestors_of()`] if you
- * need that particular level of detail.
- *
- * Note: Unlike [`Self::top_level_joined_spaces()`], this method does not
- * recompute the space graph nor notify subscribers about changes.
- */
-    joinedParentIdsOfChild(childId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<Array<string>>;
-/**
- * Returns all known direct-parents of a given space room ID.
- */
-    joinedParentsOfChild(childId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<Array<SpaceRoom>>;
-/**
- * Start a space leave process returning a [`LeaveSpaceHandle`] from which
- * rooms can be retrieved in reversed BFS order starting from the requested
- * `space_id` graph node. If the room is unknown then an error will be
- * returned.
- *
- * Once the rooms to be left are chosen the handle can be used to leave
- * them.
- */
-    leaveSpace(spaceId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<LeaveSpaceHandleLike>;
-    removeChildFromSpace(childId: string, spaceId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
-/**
- * Space filters provide access to a custom subset of the space graph that
- * can be used in tandem with the [`crate::RoomListService`] to narrow down
- * the presented rooms.
- *
- * They are limited to the first 2 levels of the graph, with the first
- * level only containing direct descendants while the second holds the rest
- * of them recursively.
- */
-    spaceFilters(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceFilter>>;
-/**
- * Returns a `SpaceRoomList` for the given space ID.
- */
-    spaceRoomList(spaceId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<SpaceRoomListLike>;
-/**
- * Subscribe to changes or updates to the space filters.
- */
-    subscribeToSpaceFilters(listener: SpaceServiceSpaceFiltersListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike>;
-/**
- * Subscribes to updates on the joined spaces list. If space rooms are
- * joined or left, the stream will yield diffs that reflect the changes.
- */
-    subscribeToTopLevelJoinedSpaces(listener: SpaceServiceJoinedSpacesListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike>;
-/**
- * Returns the room IDs of the top-level joined space(s) that the given
- * child room/space descends from, by walking the space graph upwards.
- *
- * A room/space can be the child of multiple spaces, so this might return
- * multiple top-level spaces (in no order).
- *
- * A top-level space is its own only ancestor, which makes
- * `top_level_ancestors_of(id) == [id]` a cheap top-level space check.
- *
- * Returns an empty vector if the room isn't part of the graph, which is
- * notably the case for a room that was joined too recently for the graph
- * to have been rebuilt.
- *
- * Note: Unlike [`Self::top_level_joined_spaces()`], this method does not
- * recompute the space graph nor notify subscribers about changes.
- */
-    topLevelAncestorsOf(childId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<Array<string>>;
-/**
- * Returns a list of all the top-level joined spaces. It will eagerly
- * compute the latest version and also notify subscribers if there were any
- * changes.
- */
-    topLevelJoinedSpaces(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>>;
-}
-/**
- * @deprecated Use `SpaceServiceLike` instead.
- */
-export type SpaceServiceInterface = SpaceServiceLike;
-
-
-/**
- * The main entry point into the Spaces facilities.
- *
- * The spaces service is responsible for retrieving one's joined rooms,
- * building a graph out of their `m.space.parent` and `m.space.child` state
- * events, and providing access to the top-level spaces and their children.
- */
-export class SpaceService extends UniffiAbstractObject implements SpaceServiceLike {
-
-    readonly [uniffiTypeNameSymbol] = "SpaceService";
-    readonly [destructorGuardSymbol]: UniffiGcObject;
-    readonly [pointerLiteralSymbol]: UniffiHandle;
-    // No primary constructor declared for this class.
-private constructor(pointer: UniffiHandle) {
-    super();
-    this[pointerLiteralSymbol] = pointer;
-    this[destructorGuardSymbol] = uniffiTypeSpaceServiceObjectFactory.bless(pointer);
-}
-
-    
-
-    
-    async addChildToSpace(childId: string, spaceId: string, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_add_child_to_space(
-                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(childId, nativeModule().rustbuffer_alloc),FfiConverterString.lower(spaceId, nativeModule().rustbuffer_alloc)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
-            /*liftFunc:*/ (_v) => {},
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
-        );
-    }
-    
-/**
- * Returns a flattened list containing all the spaces where the user has
- * permission to send `m.space.child` state events.
- *
- * Note: Unlike [`Self::top_level_joined_spaces()`], this method does not
- * recompute the space graph, nor does it notify subscribers about changes.
- */
-    async editableSpaces(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>> {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_editable_spaces(
-                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            // Borrowed view over foreign memory: the call site owns the free,
-            // as on the sync paths. Unconditional — a no-op where buffers are
-            // already JS-owned.
-            /*liftFunc:*/ (__rb) => {
-                try {
-                    return FfiConverterSequenceTypeSpaceRoom.lift(__rb);
-                } finally {
-                    nativeModule().rustbuffer_free(__rb);
-                }
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            
-        );
-    }
-    
-/**
- * Returns the corresponding `SpaceRoom` for the given room ID, or `None`
- * if it isn't known.
- */
-    async getSpaceRoom(roomId: string, asyncOpts_?: { signal: AbortSignal }): Promise<SpaceRoom | undefined> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_get_space_room(
-                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(roomId, nativeModule().rustbuffer_alloc)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            // Borrowed view over foreign memory: the call site owns the free,
-            // as on the sync paths. Unconditional — a no-op where buffers are
-            // already JS-owned.
-            /*liftFunc:*/ (__rb) => {
-                try {
-                    return FfiConverterOptionalTypeSpaceRoom.lift(__rb);
-                } finally {
-                    nativeModule().rustbuffer_free(__rb);
-                }
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
-        );
-    }
-    
-/**
- * Returns the room IDs of all known direct parents of the given child
- * space or room.
- *
- * This is a much cheaper version of [`Self::joined_parents_of_child()`]
- * that doesn't build any `SpaceRoom` instances, it only reads the existing
- * space graph.
- *
- * The returned IDs are always joined spaces, as that's all the space graph
- * includes. Note that an empty result either means that the child is a
- * top-level space (which has no direct parents) or the child isn't part of
- * the space graph at all. See [`Self::top_level_ancestors_of()`] if you
- * need that particular level of detail.
- *
- * Note: Unlike [`Self::top_level_joined_spaces()`], this method does not
- * recompute the space graph nor notify subscribers about changes.
- */
-    async joinedParentIdsOfChild(childId: string, asyncOpts_?: { signal: AbortSignal }): Promise<Array<string>> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_joined_parent_ids_of_child(
-                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(childId, nativeModule().rustbuffer_alloc)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            // Borrowed view over foreign memory: the call site owns the free,
-            // as on the sync paths. Unconditional — a no-op where buffers are
-            // already JS-owned.
-            /*liftFunc:*/ (__rb) => {
-                try {
-                    return FfiConverterSequenceString.lift(__rb);
-                } finally {
-                    nativeModule().rustbuffer_free(__rb);
-                }
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
-        );
-    }
-    
-/**
- * Returns all known direct-parents of a given space room ID.
- */
-    async joinedParentsOfChild(childId: string, asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_joined_parents_of_child(
-                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(childId, nativeModule().rustbuffer_alloc)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            // Borrowed view over foreign memory: the call site owns the free,
-            // as on the sync paths. Unconditional — a no-op where buffers are
-            // already JS-owned.
-            /*liftFunc:*/ (__rb) => {
-                try {
-                    return FfiConverterSequenceTypeSpaceRoom.lift(__rb);
-                } finally {
-                    nativeModule().rustbuffer_free(__rb);
-                }
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
-        );
-    }
-    
-/**
- * Start a space leave process returning a [`LeaveSpaceHandle`] from which
- * rooms can be retrieved in reversed BFS order starting from the requested
- * `space_id` graph node. If the room is unknown then an error will be
- * returned.
- *
- * Once the rooms to be left are chosen the handle can be used to leave
- * them.
- */
-    async leaveSpace(spaceId: string, asyncOpts_?: { signal: AbortSignal }): Promise<LeaveSpaceHandleLike> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_leave_space(
-                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(spaceId, nativeModule().rustbuffer_alloc)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u64,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_u64,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u64,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_u64,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            /*liftFunc:*/ FfiConverterTypeLeaveSpaceHandle.lift.bind(FfiConverterTypeLeaveSpaceHandle),
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
-        );
-    }
-    
-    async removeChildFromSpace(childId: string, spaceId: string, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_remove_child_from_space(
-                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(childId, nativeModule().rustbuffer_alloc),FfiConverterString.lower(spaceId, nativeModule().rustbuffer_alloc)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
-            /*liftFunc:*/ (_v) => {},
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
-        );
-    }
-    
-/**
- * Space filters provide access to a custom subset of the space graph that
- * can be used in tandem with the [`crate::RoomListService`] to narrow down
- * the presented rooms.
- *
- * They are limited to the first 2 levels of the graph, with the first
- * level only containing direct descendants while the second holds the rest
- * of them recursively.
- */
-    async spaceFilters(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceFilter>> {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_space_filters(
-                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            // Borrowed view over foreign memory: the call site owns the free,
-            // as on the sync paths. Unconditional — a no-op where buffers are
-            // already JS-owned.
-            /*liftFunc:*/ (__rb) => {
-                try {
-                    return FfiConverterSequenceTypeSpaceFilter.lift(__rb);
-                } finally {
-                    nativeModule().rustbuffer_free(__rb);
-                }
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            
-        );
-    }
-    
-/**
- * Returns a `SpaceRoomList` for the given space ID.
- */
-    async spaceRoomList(spaceId: string, asyncOpts_?: { signal: AbortSignal }): Promise<SpaceRoomListLike> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_space_room_list(
-                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(spaceId, nativeModule().rustbuffer_alloc)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u64,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_u64,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u64,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_u64,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            /*liftFunc:*/ FfiConverterTypeSpaceRoomList.lift.bind(FfiConverterTypeSpaceRoomList),
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
-        );
-    }
-    
-/**
- * Subscribe to changes or updates to the space filters.
- */
-    async subscribeToSpaceFilters(listener: SpaceServiceSpaceFiltersListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike> {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_subscribe_to_space_filters(
-                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterTypeSpaceServiceSpaceFiltersListener.lower(listener, nativeModule().rustbuffer_alloc)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u64,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_u64,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u64,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_u64,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            /*liftFunc:*/ FfiConverterTypeTaskHandle.lift.bind(FfiConverterTypeTaskHandle),
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            
-        );
-    }
-    
-/**
- * Subscribes to updates on the joined spaces list. If space rooms are
- * joined or left, the stream will yield diffs that reflect the changes.
- */
-    async subscribeToTopLevelJoinedSpaces(listener: SpaceServiceJoinedSpacesListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike> {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_subscribe_to_top_level_joined_spaces(
-                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterTypeSpaceServiceJoinedSpacesListener.lower(listener, nativeModule().rustbuffer_alloc)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u64,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_u64,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u64,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_u64,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            /*liftFunc:*/ FfiConverterTypeTaskHandle.lift.bind(FfiConverterTypeTaskHandle),
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            
-        );
-    }
-    
-/**
- * Returns the room IDs of the top-level joined space(s) that the given
- * child room/space descends from, by walking the space graph upwards.
- *
- * A room/space can be the child of multiple spaces, so this might return
- * multiple top-level spaces (in no order).
- *
- * A top-level space is its own only ancestor, which makes
- * `top_level_ancestors_of(id) == [id]` a cheap top-level space check.
- *
- * Returns an empty vector if the room isn't part of the graph, which is
- * notably the case for a room that was joined too recently for the graph
- * to have been rebuilt.
- *
- * Note: Unlike [`Self::top_level_joined_spaces()`], this method does not
- * recompute the space graph nor notify subscribers about changes.
- */
-    async topLevelAncestorsOf(childId: string, asyncOpts_?: { signal: AbortSignal }): Promise<Array<string>> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_top_level_ancestors_of(
-                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this),FfiConverterString.lower(childId, nativeModule().rustbuffer_alloc)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            // Borrowed view over foreign memory: the call site owns the free,
-            // as on the sync paths. Unconditional — a no-op where buffers are
-            // already JS-owned.
-            /*liftFunc:*/ (__rb) => {
-                try {
-                    return FfiConverterSequenceString.lift(__rb);
-                } finally {
-                    nativeModule().rustbuffer_free(__rb);
-                }
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
-        );
-    }
-    
-/**
- * Returns a list of all the top-level joined spaces. It will eagerly
- * compute the latest version and also notify subscribers if there were any
- * changes.
- */
-    async topLevelJoinedSpaces(asyncOpts_?: { signal: AbortSignal }): Promise<Array<SpaceRoom>> {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_spaceservice_top_level_joined_spaces(
-                    uniffiTypeSpaceServiceObjectFactory.clonePointer(this)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            // Borrowed view over foreign memory: the call site owns the free,
-            // as on the sync paths. Unconditional — a no-op where buffers are
-            // already JS-owned.
-            /*liftFunc:*/ (__rb) => {
-                try {
-                    return FfiConverterSequenceTypeSpaceRoom.lift(__rb);
-                } finally {
-                    nativeModule().rustbuffer_free(__rb);
-                }
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            
-        );
-    }
-    
-
-    uniffiDestroy(): void {
-        const ptr = (this as any)[destructorGuardSymbol];
-        if (ptr !== undefined) {
-            const pointer = uniffiTypeSpaceServiceObjectFactory.pointer(this);
-            uniffiTypeSpaceServiceObjectFactory.freePointer(pointer);
-            uniffiTypeSpaceServiceObjectFactory.unbless(ptr);
-            delete (this as any)[destructorGuardSymbol];
-        }
-    }
-
-    static instanceOf(obj_: any): obj_ is SpaceService {
-        return uniffiTypeSpaceServiceObjectFactory.isConcreteType(obj_);
-    }
-
-    
-}
-
-const uniffiTypeSpaceServiceObjectFactory: UniffiObjectFactory<SpaceServiceLike> = (() => {
-    
-    /// <reference lib="es2021" />
-    const registry = typeof FinalizationRegistry !== 'undefined' ? new FinalizationRegistry<UniffiHandle>((heldValue: UniffiHandle) => {
-        uniffiTypeSpaceServiceObjectFactory.freePointer(heldValue);
-    }) : null;
-    
-    return {
-    create(pointer: UniffiHandle): SpaceServiceLike {
-        const instance = Object.create(SpaceService.prototype);
-        instance[pointerLiteralSymbol] = pointer;
-        instance[destructorGuardSymbol] = this.bless(pointer);
-        instance[uniffiTypeNameSymbol] = "SpaceService";
-        return instance;
-    },
-
-    
-    bless(p: UniffiHandle): UniffiGcObject {
-        const ptr = {
-            p, // make sure this object doesn't get optimized away.
-            markDestroyed: () => undefined,
-        };
-        if (registry) {
-            registry.register(ptr, p, ptr);
-        }
-        return ptr;
-    },
-
-    unbless(ptr_: UniffiGcObject) {
-        if (registry) {
-            registry.unregister(ptr_);
-        }
-    },
-
-    pointer(obj_: SpaceServiceLike): UniffiHandle {
-        if ((obj_ as any)[destructorGuardSymbol] === undefined) {
-            throw new UniffiInternalError.UnexpectedNullPointer();
-        }
-        return (obj_ as any)[pointerLiteralSymbol];
-    },
-
-    clonePointer(obj_: SpaceServiceLike): UniffiHandle {
-        const pointer = this.pointer(obj_);
-        return uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_clone_spaceservice(pointer, callStatus),
-            /*liftString:*/ FfiConverterString.lift
-        );
-    },
-
-    freePointer(pointer: UniffiHandle): void {
-        uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_free_spaceservice(pointer, callStatus),
-            /*liftString:*/ FfiConverterString.lift
-        );
-    },
-
-    isConcreteType(obj_: any): obj_ is SpaceServiceLike {
-        return obj_[destructorGuardSymbol] && obj_[uniffiTypeNameSymbol] === "SpaceService";
-    },
-}})();
-const FfiConverterTypeSpaceService = new FfiConverterObject(uniffiTypeSpaceServiceObjectFactory);
-
-/**
  * An object encapsulating the SSO login flow
  */
 export interface SsoHandlerLike {
@@ -57149,6 +59795,61 @@ const uniffiCallbackInterfaceIgnoredUsersListener: { vtable: any; register: () =
 
 // FfiConverter protocol for callback interfaces
 const FfiConverterTypeIgnoredUsersListener = new FfiConverterCallback<IgnoredUsersListener>();
+
+
+export interface InvitePermissionListener {
+    
+    onChange(invitePermission: InvitePermissionState): void;
+}
+
+
+
+// Put the implementation in a struct so we don't pollute the top-level namespace
+const uniffiCallbackInterfaceInvitePermissionListener: { vtable: any; register: () => void; } = {
+    // Create the VTable using a series of closures.
+    // ts automatically converts these into C callback functions.
+    vtable: {
+        on_change: (
+            uniffiHandle: bigint,
+            invitePermission: Uint8Array,) => {
+            const uniffiMakeCall = 
+            ()
+            : void => {
+                const jsCallback = FfiConverterTypeInvitePermissionListener.lift(uniffiHandle);
+                return jsCallback.onChange(
+                    FfiConverterTypeInvitePermissionState.lift(invitePermission)
+                )
+            };
+            const uniffiResult = UniffiResult.ready<void>();
+            const uniffiHandleSuccess = (obj: any) => {};
+            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
+                UniffiResult.writeError(uniffiResult, code, errBuf);
+            };
+            uniffiTraitInterfaceCall(
+                /*makeCall:*/ uniffiMakeCall,
+                /*handleSuccess:*/ uniffiHandleSuccess,
+                /*handleError:*/ uniffiHandleError,
+                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
+                /*alloc:*/ nativeModule().rustbuffer_alloc,
+            )
+            return uniffiResult;
+        },
+        uniffi_free: (uniffiHandle: UniffiHandle): void => {
+            // this will throw a stale handle error if the handle isn't found.
+            FfiConverterTypeInvitePermissionListener.drop(uniffiHandle);
+        },
+        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
+            return FfiConverterTypeInvitePermissionListener.clone(uniffiHandle);
+        }
+    },
+    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_invitepermissionlistener(
+            uniffiCallbackInterfaceInvitePermissionListener.vtable
+        );
+    },
+};
+
+// FfiConverter protocol for callback interfaces
+const FfiConverterTypeInvitePermissionListener = new FfiConverterCallback<InvitePermissionListener>();
 
 
 export interface MediaPreviewConfigListener {
@@ -57952,61 +60653,6 @@ const uniffiCallbackInterfaceSyncListenerV2: { vtable: any; register: () => void
 // FfiConverter protocol for callback interfaces
 const FfiConverterTypeSyncListenerV2 = new FfiConverterCallback<SyncListenerV2>();
 
-
-export interface ProgressWatcher {
-    
-    transmissionProgress(progress: TransmissionProgress): void;
-}
-
-
-
-// Put the implementation in a struct so we don't pollute the top-level namespace
-const uniffiCallbackInterfaceProgressWatcher: { vtable: any; register: () => void; } = {
-    // Create the VTable using a series of closures.
-    // ts automatically converts these into C callback functions.
-    vtable: {
-        transmission_progress: (
-            uniffiHandle: bigint,
-            progress: Uint8Array,) => {
-            const uniffiMakeCall = 
-            ()
-            : void => {
-                const jsCallback = FfiConverterTypeProgressWatcher.lift(uniffiHandle);
-                return jsCallback.transmissionProgress(
-                    FfiConverterTypeTransmissionProgress.lift(progress)
-                )
-            };
-            const uniffiResult = UniffiResult.ready<void>();
-            const uniffiHandleSuccess = (obj: any) => {};
-            const uniffiHandleError = (code: number, errBuf: UniffiByteArray) => {
-                UniffiResult.writeError(uniffiResult, code, errBuf);
-            };
-            uniffiTraitInterfaceCall(
-                /*makeCall:*/ uniffiMakeCall,
-                /*handleSuccess:*/ uniffiHandleSuccess,
-                /*handleError:*/ uniffiHandleError,
-                /*lowerString:*/ FfiConverterString.lower.bind(FfiConverterString),
-                /*alloc:*/ nativeModule().rustbuffer_alloc,
-            )
-            return uniffiResult;
-        },
-        uniffi_free: (uniffiHandle: UniffiHandle): void => {
-            // this will throw a stale handle error if the handle isn't found.
-            FfiConverterTypeProgressWatcher.drop(uniffiHandle);
-        },
-        uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
-            return FfiConverterTypeProgressWatcher.clone(uniffiHandle);
-        }
-    },
-    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_progresswatcher(
-            uniffiCallbackInterfaceProgressWatcher.vtable
-        );
-    },
-};
-
-// FfiConverter protocol for callback interfaces
-const FfiConverterTypeProgressWatcher = new FfiConverterCallback<ProgressWatcher>();
-
 export interface ClientLike {
     
 /**
@@ -58055,6 +60701,56 @@ export interface ClientLike {
  */
     canDeactivateAccount(): boolean;
 /**
+ * Checks which modes of QR code login this client supports to grant a
+ * login to a new client.
+ *
+ * This is meant for an existing client that is logged in. For a new
+ * client that wants to log in, use
+ * [`Client::check_qr_login_support()`] instead.
+ *
+ * Call this before offering to grant a login with a QR code, to only offer
+ * the supported modes to the user. For example, this avoids the
+ * [`HumanQrGrantLoginError::UnsupportedProtocol`] error when the
+ * authorization server doesn't support the device authorization grant.
+ *
+ * This returns [`QrCodeLoginSupport::Unsupported`] unless OAuth 2.0 was
+ * used to log in this client and the authorization server supports the
+ * device authorization grant. Otherwise, scanning a QR code is supported,
+ * and generating a QR code is supported if the homeserver supports
+ * creating rendezvous sessions.
+ *
+ * Returns an error if the support can't be fetched from the servers, so
+ * that it can be retried later.
+ *
+ * Granting a login also requires this device to have the private
+ * cross-signing keys, which is usually the case once it is verified. This
+ * isn't checked here, because it can change when this device is verified.
+ * Otherwise, granting a login fails with
+ * [`HumanQrGrantLoginError::MissingSecretsBackup`].
+ *
+ * [`HumanQrGrantLoginError::MissingSecretsBackup`]: crate::qr_code::HumanQrGrantLoginError::MissingSecretsBackup
+ * [`HumanQrGrantLoginError::UnsupportedProtocol`]: crate::qr_code::HumanQrGrantLoginError::UnsupportedProtocol
+ */
+    checkQrGrantLoginSupport(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<QrCodeLoginSupport>;
+/**
+ * Checks which modes of QR code login this client supports to log in.
+ *
+ * This is meant for a new client that isn't logged in yet. For an
+ * existing client that wants to grant a login to a new client, use
+ * [`Client::check_qr_grant_login_support()`] instead.
+ *
+ * Call this before offering to log in with a QR code, to only offer the
+ * supported modes to the user.
+ *
+ * Scanning a QR code is always supported, so this never returns
+ * [`QrCodeLoginSupport::Unsupported`]. Generating a QR code is supported
+ * if the homeserver supports creating rendezvous sessions.
+ *
+ * Returns an error if the support can't be fetched from the homeserver,
+ * so that it can be retried later.
+ */
+    checkQrLoginSupport(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<QrCodeLoginSupport>;
+/**
  * Clear all the non-critical caches for this Client instance.
  *
  * WARNING: This will clear all the caches, including the base store (state
@@ -58072,11 +60768,12 @@ export interface ClientLike {
  * it via dropping the previous and re-creating it, restarting their
  * application, or any other similar means.
  *
- * - This will get rid of the backing state store file, if provided.
  * - This will empty all the room's persisted event caches, so all rooms
  * will start as if they were empty.
- * - This will empty the media cache according to the current media
- * retention policy.
+ * - This will delete the search index.
+ * - This will close all the stores, then get rid of the backing state
+ * store, event cache store and media store files, if provided. The
+ * crypto store is kept.
  */
     clearCaches(syncService: SyncServiceLike | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
@@ -58094,9 +60791,9 @@ export interface ClientLike {
     createRoom(request: CreateRoomParameters, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
 /**
  * Login using JWT This is an implementation of the custom_login
- * https://docs.rs/matrix-sdk/latest/matrix_sdk/matrix_auth/struct.MatrixAuth.html#method.login_custom
+ * <https://docs.rs/matrix-sdk/latest/matrix_sdk/matrix_auth/struct.MatrixAuth.html#method.login_custom>
  * For more information on logging in with JWT:
- * https://element-hq.github.io/synapse/latest/jwt.html
+ * <https://element-hq.github.io/synapse/latest/jwt.html>
  */
     customLoginWithJwt(jwt: string, initialDeviceName: string | undefined, deviceId: string | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
@@ -58104,14 +60801,11 @@ export interface ClientLike {
  * `encryption::reset_identity` this will only work with password-based
  * authentication (`m.login.password`)
  *
- * # Arguments
- *
- * - `auth_data` - This request uses the [User-Interactive Authentication
- * API][uiaa]. The first request needs to set this to `None` and will
- * always fail and the same request needs to be made but this time with
- * some `auth_data` provided.
+ * This sends the initial unauthenticated request to retrieve a User-
+ * Interactive Authentication session, then completes it with the given
+ * password.
  */
-    deactivateAccount(authData: AuthData | undefined, eraseData: boolean, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+    deactivateAccount(password: string, eraseData: boolean, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
  * Deletes a pusher of given pusher ids
  */
@@ -58123,9 +60817,10 @@ export interface ClientLike {
  *
  * Some deployments must not emit any request to the well-known URI of
  * their domain. When disabled, [`Client::tile_server`] returns `None`,
- * [`Client::well_known_rtc_transports`] returns an empty list, and
- * [`Client::discover_rtc_transports`] doesn't fall back to the well-known
- * `m.rtc_foci`, relying only on the MSC4143 discovery endpoint.
+ * [`matrix_sdk::Client::well_known_rtc_transports`] returns an empty list,
+ * and [`matrix_sdk::Client::discover_rtc_transports`] doesn't fall
+ * back to the well-known `m.rtc_foci`, relying only on the MSC4143
+ * discovery endpoint.
  */
     disableWellKnownLookup(disable: boolean): void;
 /**
@@ -58135,8 +60830,8 @@ export interface ClientLike {
  * `GET /_matrix/client/v1/rtc/transports` endpoint (MSC4143). If the
  * homeserver doesn't implement that endpoint, this falls back to the
  * `m.rtc_foci` field of the well-known, unless well-known discovery was
- * disabled with [`ClientBuilder::disable_well_known_lookup`] or
- * [`Client::disable_well_known_lookup`].
+ * disabled with [`crate::ClientBuilder::disable_well_known_lookup`] or
+ * [`crate::Client::disable_well_known_lookup`].
  *
  * Returns `None` if neither source could provide transports, which is kept
  * distinct from an empty list, i.e. a homeserver that advertises no
@@ -58170,6 +60865,41 @@ export interface ClientLike {
  */
     fetchMediaPreviewConfig(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<MediaPreviewConfig | undefined>;
 /**
+ * Fetch the presence of a user from the homeserver.
+ */
+    fetchPresence(userId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<PresenceInfo>;
+/**
+ * Fetch the server's message retention policy configuration.
+ *
+ * Returns the server-level retention policy limits and any per-room
+ * overrides defined by the server, or `None` if the homeserver doesn't
+ * implement the endpoint.
+ *
+ * This always makes a request to the homeserver. On success, the
+ * response is stored in the client's cache and persisted in the state
+ * store, so it can be read with [`Client::retention_configuration`],
+ * even after a restart without connectivity.
+ *
+ * See
+ * [MSC1763](https://github.com/matrix-org/matrix-spec-proposals/pull/1763)
+ * for more info.
+ */
+    fetchRetentionConfiguration(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<RetentionConfiguration | undefined>;
+/**
+ * Get a media file's content from the cache only, without fetching it from
+ * the network.
+ *
+ * Returns `None` if it isn't cached.
+ */
+    getCachedMediaContent(mediaSource: MediaSourceLike, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<ArrayBuffer | undefined>;
+/**
+ * Get a media thumbnail from the cache only, without fetching it from the
+ * network.
+ *
+ * Returns `None` if it isn't cached.
+ */
+    getCachedMediaThumbnail(mediaSource: MediaSourceLike, width: bigint, height: bigint, animated: boolean, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<ArrayBuffer | undefined>;
+/**
  * Get the first existing DM room with the given user, if any.
  */
     getDmRoom(userId: string) /*throws*/: RoomLike | undefined;
@@ -58183,23 +60913,36 @@ export interface ClientLike {
  */
     getInviteAvatarsDisplayPolicy(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<InviteAvatars | undefined>;
 /**
+ * Get the room invite permission stored in the cache.
+ *
+ * A missing configuration is treated as unrestricted.
+ */
+    getInvitePermission(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<InvitePermissionState>;
+/**
  * Gets the `max_upload_size` value from the homeserver, which controls the
  * max size a media upload request can have.
  */
     getMaxMediaUploadSize(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<bigint>;
-    getMediaContent(mediaSource: MediaSourceLike, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<ArrayBuffer>;
+    getMediaContent(mediaSource: MediaSourceLike, progressWatcher: ProgressWatcher | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<ArrayBuffer>;
 /**
  * Retrieves a media file from the media source
  *
  * Not available on Wasm platforms, due to lack of accessible file system.
  */
-    getMediaFile(mediaSource: MediaSourceLike, filename: string | undefined, mimeType: string, useCache: boolean, tempDir: string | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<MediaFileHandleLike>;
+    getMediaFile(mediaSource: MediaSourceLike, filename: string | undefined, mimeType: string, useCache: boolean, tempDir: string | undefined, progressWatcher: ProgressWatcher | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<MediaFileHandleLike>;
 /**
  * Get the media previews timeline display policy currently stored in the
  * cache.
  */
     getMediaPreviewDisplayPolicy(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<MediaPreviews | undefined>;
-    getMediaThumbnail(mediaSource: MediaSourceLike, width: bigint, height: bigint, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<ArrayBuffer>;
+    getMediaThumbnail(mediaSource: MediaSourceLike, width: bigint, height: bigint, animated: boolean, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<ArrayBuffer>;
+/**
+ * Gets the rooms the current user shares with `user_id`.
+ *
+ * Pass the `next_batch` of a previous result as `from` to get the next
+ * batch, or `None` for the first one.
+ */
+    getMutualRooms(userId: string, from: string | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<MutualRooms>;
     getNotificationSettings(asyncOpts_?: { signal: AbortSignal }): Promise<NotificationSettingsLike>;
     getProfile(userId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<UserProfile>;
     getRecentlyVisitedRooms(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<Array<string>>;
@@ -58234,17 +60977,6 @@ export interface ClientLike {
  */
     getStoreSizes(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<StoreSizes>;
 /**
- * Allows generic GET requests to be made through the SDK's internal HTTP
- * client. This is useful when the caller's native HTTP client wouldn't
- * have the same configuration (such as certificates, proxies, etc.) This
- * method returns the raw bytes of the response, so that any kind of
- * resource can be fetched including images, files, etc.
- *
- * Note: When an HTTP error occurs, the error response can be found in the
- * `ClientError::Generic`'s `details` field.
- */
-    getUrl(url: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<ArrayBuffer>;
-/**
  * Get the homeserver-generated preview for a URL, as OpenGraph JSON.
  *
  * # Arguments
@@ -58254,6 +60986,18 @@ export interface ClientLike {
  * timestamp in milliseconds. Deprecated since Matrix 1.11; pass `None`.
  */
     getUrlPreview(url: string, ts: bigint | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string | undefined>;
+/**
+ * Whether the user has joined at least one encrypted room, spaces
+ * excluded.
+ *
+ * The local cache is consulted first, falling back to asking the
+ * homeserver directly if no encrypted room is known. If the server
+ * does not answer in `timeout_ms` milliseconds, this returns an error.
+ *
+ * Clients should treat errors as "maybe encrypted", not as "not
+ * encrypted".
+ */
+    hasEncryptedRooms(timeout: number, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<boolean>;
 /**
  * The homeserver this client is configured to use.
  */
@@ -58272,14 +61016,27 @@ export interface ClientLike {
  * `GET /_matrix/client/v1/rtc/transports` endpoint (MSC4143). If the
  * homeserver doesn't implement it, the well-known `m.rtc_foci` are used as
  * a fallback, unless well-known discovery was disabled with
- * [`ClientBuilder::disable_well_known_lookup`] or
+ * [`crate::ClientBuilder::disable_well_known_lookup`] or
  * [`Client::disable_well_known_lookup`].
+ *
+ * Both the `m.livekit` and the legacy `livekit` transport types count as
+ * LiveKit support.
  */
     isLivekitRtcSupported(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<boolean>;
 /**
- * Checks if the server supports login using a QR code.
+ * Checks if this client can grant a login to a new client by
+ * generating a QR code.
+ *
+ * This is only meant for an existing client that is logged in,
+ * despite its name. It is equivalent to checking whether
+ * [`Client::check_qr_grant_login_support()`] returns
+ * `QrCodeLoginSupport::ScanAndGenerate`.
  */
     isLoginWithQrCodeSupported(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<boolean>;
+/**
+ * Checks if the server supports the mutual rooms API.
+ */
+    isMutualRoomsApiSupported(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<boolean>;
 /**
  * Checks if the server supports the Profiles sliding sync extension.
  */
@@ -58288,6 +61045,10 @@ export interface ClientLike {
  * Checks if the server supports the report room API.
  */
     isReportRoomApiSupported(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<boolean>;
+/**
+ * Checks if the server supports the report user API.
+ */
+    isReportUserApiSupported(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<boolean>;
 /**
  * Checks if a room alias is not in use yet.
  *
@@ -58349,7 +61110,7 @@ export interface ClientLike {
  * all events in a room including those inside threads.
  *
  * This is useful to mitigate backend led wrong iOS app badges and work
- * around https://github.com/element-hq/element-x-ios/issues/3151
+ * around <https://github.com/element-hq/element-x-ios/issues/3151>
  */
     markAllRoomsAsRead(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
@@ -58398,6 +61159,18 @@ export interface ClientLike {
  */
     observeRoomAccountDataEvent(roomId: string, eventType: RoomAccountDataEventType, listener: RoomAccountDataListener) /*throws*/: TaskHandleLike;
 /**
+ * Subscribe to the total unread notification count of this [`Client`].
+ *
+ * The listener is called at most once every `min_interval` when new
+ * [`RoomInfoNotableUpdate`] are received. This interval mode is to avoid
+ * calculating hundreds of new values in a very small amount of time.
+ *
+ * An initial value will be reported as soon as the subscription starts.
+ *
+ * Use the returned [`TaskHandle`] to cancel the subscription.
+ */
+    observeTotalUnreadNotifications(listener: TotalUnreadNotificationsListener, minInterval: number): TaskHandleLike;
+/**
  * Perform database optimizations if any are available, i.e. vacuuming in
  * SQLite.
  */
@@ -58423,10 +61196,27 @@ export interface ClientLike {
  */
     pause(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
+ * [`Self::photon_create_room`], for a room only ever reached by
+ * mailbox (axion): nothing of it is sent to a user by name, and who
+ * cannot be reached otherwise is not invited.
+ */
+    photonCreateAxionOnlyRoom(name: string | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
+/**
  * Create a photon room and return its id. Invite, join, send and kick
  * then work through the ordinary room APIs.
  */
     photonCreateRoom(name: string | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
+/**
+ * [`Self::photon_create_room`], sequenced for vanilla MLS if
+ * `vanilla_mls` (no forks; membership frozen without the arbiter).
+ */
+    photonCreateRoomWith(name: string | undefined, vanillaMls: boolean, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
+/**
+ * Debugging: the room whose MLS group holds this user's devices (its
+ * tree is drawn with [`Self::photon_export_mls`]). `None` before the
+ * device has one, and in a build without hadron.
+ */
+    photonDeviceGroup(asyncOpts_?: { signal: AbortSignal }): Promise<string | undefined>;
 /**
  * Start handling photon traffic. Call once after login and before
  * syncing, so invites and events arriving over to-device are seen.
@@ -58437,10 +61227,25 @@ export interface ClientLike {
  */
     photonEnable(requireCrossSignedDevices: boolean, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
+ * Debugging: a photon room's MLS group as this device holds it (epoch,
+ * held DMLS epochs, ratchet tree leaves), as JSON; `None` without a
+ * group. Always `None` in a build without fermion.
+ */
+    photonExportMls(roomId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string | undefined>;
+/**
  * Debugging: a photon room's whole DAG and resolved current state, as
  * JSON, for replaying offline.
  */
     photonExportRoom(roomId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
+/**
+ * Hadron: take up the rooms the user's account data holds that this
+ * device does not (their state, and a place in their MLS groups by an
+ * external commit), returning how many. Needs the user's cross-signing
+ * keys, so call it after recovery or verification; nobody else has to
+ * be online. The first [`Self::photon_resync`] with the keys does it
+ * too. A no-op without hadron.
+ */
+    photonRestoreRooms(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<number>;
 /**
  * Announce our extremities of every photon room to its members, so
  * peers that are behind (or new devices) fetch what they lack. Call once
@@ -58448,16 +61253,31 @@ export interface ClientLike {
  */
     photonResync(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
- * Fermion: above interval 0, the arbiter also rules as soon as this
- * many commits have been accepted since its last ruling; 0 for never.
+ * Fermion: rotate our leaf, a commit changing no membership. Lets a
+ * harness make members commit concurrently, so the room forks and the
+ * arbiter's rulings are exercised.
  */
-    photonSetEpochIntervalCommits(commits: bigint): void;
+    photonRotateLeaf(roomId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
- * Fermion: how often the arbiter of the rooms this client creates rules,
- * in ms. 0 (the default) asks it before every commit; above 0 commits
- * go out first and forks are resolved on its rulings.
+ * Whether rooms created from now on name an arbiter (the default).
  */
-    photonSetEpochIntervalMs(ms: bigint): void;
+    photonSetArbiterRooms(arbiter: boolean): void;
+/**
+ * Axion: have this device woken when a message is written to one of
+ * its mailboxes, by way of a push gateway that takes sealed devices
+ * (`gateway`: its `…/_matrix/push/v1/notify`; `gateway_key`: what its
+ * `…/_matrix/push/v1/axion_key` gives). `app_id`, `pushkey` and
+ * `data` (JSON) are a Matrix pusher's. No `pushkey`: no longer. A no-op
+ * without axion.
+ */
+    photonSetPusher(gateway: string, gatewayKey: string, appId: string, pushkey: string | undefined, data: string | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+/**
+ * Does nothing: with hadron a user's devices always share one MLS
+ * leaf. (Set recovery up, `Encryption::enable_recovery`, before
+ * creating or joining a room: a user's leaf goes into no room
+ * without a succession key.)
+ */
+    photonShareLeaf(): void;
 /**
  * Register a handler for notifications generated from sync responses.
  *
@@ -58474,6 +61294,7 @@ export interface ClientLike {
  */
     registerNotificationHandler(listener: SyncNotificationListener, asyncOpts_?: { signal: AbortSignal }): Promise<void>;
     removeAvatar(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+    reportUser(userId: string, reason: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
     requestOpenidToken(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<OpenIdToken>;
 /**
  * Empty the server version and unstable features cache.
@@ -58521,11 +61342,65 @@ export interface ClientLike {
  */
     resume(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
+ * Get the server's message retention policy configuration, from the cache
+ * if possible.
+ *
+ * If the cached value is missing or older than 6 hours, it is re-fetched
+ * from the homeserver with [`Client::fetch_retention_configuration`]. If
+ * that request fails (e.g. because there is no connectivity) and a stale
+ * value is cached, the stale value is returned instead. The only
+ * exception is when the homeserver doesn't implement the endpoint, in
+ * which case `None` is always returned.
+ *
+ * See
+ * [MSC1763](https://github.com/matrix-org/matrix-spec-proposals/pull/1763)
+ * for more info.
+ */
+    retentionConfiguration(asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<RetentionConfiguration | undefined>;
+/**
  * Checks if a room alias exists in the current homeserver.
  */
     roomAliasExists(roomAlias: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<boolean>;
     roomDirectorySearch(): RoomDirectorySearchLike;
     rooms(): Array<RoomLike>;
+/**
+ * Hand the delayed leave event of a MatrixRTC session over to the
+ * homeserver, through its `/rtc/livekit/delegate_delayed_leave` endpoint
+ * (MSC4195).
+ *
+ * # Arguments
+ *
+ * * `url` - The WebSocket URL of the LiveKit SFU that the user has
+ * connected to.
+ * * `room_id` - The room where the `m.rtc.member` event is present.
+ * * `slot_id` - The slot ID from the `m.rtc.member` event.
+ * * `member_id` - The `member.id` property of the `m.rtc.member` event.
+ * * `delay_id` - The ID of the delayed `m.rtc.member` leave event to
+ * delegate.
+ *
+ * Homeservers that don't implement the endpoint respond with an
+ * `M_UNRECOGNIZED` error.
+ */
+    rtcLivekitDelegateDelayedLeave(url: string, roomId: string, slotId: string, memberId: string, delayId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+/**
+ * Obtain a JWT to authenticate with a LiveKit SFU, through the
+ * homeserver's `/rtc/livekit/get_token` endpoint (MSC4195).
+ *
+ * # Arguments
+ *
+ * * `url` - The WebSocket URL of the LiveKit SFU to obtain a token for.
+ * * `room_id` - The room where the `m.rtc.member` event is present.
+ * * `slot_id` - The slot ID from the `m.rtc.member` event.
+ * * `member_id` - The `member.id` property of the user's own
+ * `m.rtc.member` event.
+ * * `server_name` - The server name of the sender of the `m.rtc.member`
+ * event that advertised the SFU. If `None`, the homeserver uses its own
+ * server name.
+ *
+ * Homeservers that don't implement the endpoint respond with an
+ * `M_UNRECOGNIZED` error.
+ */
+    rtcLivekitGetToken(url: string, roomId: string, slotId: string, memberId: string, serverName: string | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
 /**
  * Start a search backfill sweep in the background.
  *
@@ -58533,8 +61408,9 @@ export interface ClientLike {
  * front-loaded by recency (the last week for all rooms first, then the
  * previous week, and so on), to populate the search index.
  *
- * Requires `ClientBuilder::enable_automatic_back_pagination` to have been
- * enabled, otherwise this no-ops.
+ * Requires `ClientBuilder::enable_automatic_back_pagination` and
+ * `ClientBuilder::enable_event_cache` to have been enabled, otherwise
+ * this no-ops.
  */
     runSearchBackfill(strategy: SearchBackfillStrategy): TaskHandleLike;
     searchUsers(searchTerm: string, limit: bigint, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<SearchUsersResults>;
@@ -58604,6 +61480,10 @@ export interface ClientLike {
  */
     setInviteAvatarsDisplayPolicy(policy: InviteAvatars, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
+ * Set the room invite permission for this account.
+ */
+    setInvitePermission(action: InvitePermissionAction, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+/**
  * Set the media previews timeline display policy
  */
     setMediaPreviewDisplayPolicy(policy: MediaPreviews, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
@@ -58665,6 +61545,10 @@ export interface ClientLike {
  */
     subscribeToDuplicateKeyUploadErrors(listener: DuplicateKeyUploadErrorListener): TaskHandleLike;
     subscribeToIgnoredUsers(listener: IgnoredUsersListener): TaskHandleLike;
+/**
+ * Subscribe to changes in the room invite permission configuration.
+ */
+    subscribeToInvitePermission(listener: InvitePermissionListener, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<TaskHandleLike>;
 /**
  * Subscribe to changes in the media preview configuration.
  */
@@ -58751,6 +61635,25 @@ export interface ClientLike {
     totalUnreadNotifications(): bigint;
     trackRecentlyVisitedRoom(room: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
     unignoreUser(userId: string, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
+/**
+ * Cancel, restart or immediately send a previously scheduled delayed
+ * event ([MSC4140]).
+ *
+ * # Arguments
+ *
+ * * `delay_id` - The identifier returned by [`Room::send_delayed_event`]
+ * or [`Room::send_delayed_state_event`].
+ *
+ * * `action` - What should happen to the delayed event.
+ *
+ * * `request_config_override` - Overrides the client's request config for
+ * this request. Fields that are not set keep the client's values.
+ *
+ * [MSC4140]: https://github.com/matrix-org/matrix-spec-proposals/pull/4140
+ * [`Room::send_delayed_event`]: crate::room::Room::send_delayed_event
+ * [`Room::send_delayed_state_event`]: crate::room::Room::send_delayed_state_event
+ */
+    updateDelayedEvent(delayId: string, action: DelayedEventUpdateAction, requestConfigOverride: RequestConfigOverride | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
     uploadAvatar(mimeType: string, data: ArrayBuffer, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
     uploadMedia(mimeType: string, data: ArrayBuffer, progressWatcher: ProgressWatcher | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
 /**
@@ -58774,8 +61677,7 @@ export interface ClientLike {
  * by the spec as external providers all have their own way to handle the
  * hint. However, it should be noted that when providing a user ID as a
  * hint for MAS (with no upstream provider), then the format to use is
- * defined by [MSC4198]:
- * https://github.com/matrix-org/matrix-spec-proposals/pull/4198
+ * defined by [MSC4198].
  *
  * - `device_id` - The unique ID that will be associated with the session.
  * If not set, a random one will be generated. It can be an existing
@@ -58788,6 +61690,8 @@ export interface ClientLike {
  * and the device ID according to the
  * [specification](https://spec.matrix.org/v1.15/client-server-api/#allocated-scope-tokens)
  * are always requested.
+ *
+ * [MSC4198]: https://github.com/matrix-org/matrix-spec-proposals/pull/4198
  */
     urlForOauth(oauthConfiguration: OAuthConfiguration, prompt: OAuthPrompt | undefined, loginHint: string | undefined, deviceId: string | undefined, additionalScopes: Array<string> | undefined, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<OAuthAuthorizationDataLike>;
     userId() /*throws*/: string;
@@ -59074,6 +61978,120 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * Checks which modes of QR code login this client supports to grant a
+ * login to a new client.
+ *
+ * This is meant for an existing client that is logged in. For a new
+ * client that wants to log in, use
+ * [`Client::check_qr_login_support()`] instead.
+ *
+ * Call this before offering to grant a login with a QR code, to only offer
+ * the supported modes to the user. For example, this avoids the
+ * [`HumanQrGrantLoginError::UnsupportedProtocol`] error when the
+ * authorization server doesn't support the device authorization grant.
+ *
+ * This returns [`QrCodeLoginSupport::Unsupported`] unless OAuth 2.0 was
+ * used to log in this client and the authorization server supports the
+ * device authorization grant. Otherwise, scanning a QR code is supported,
+ * and generating a QR code is supported if the homeserver supports
+ * creating rendezvous sessions.
+ *
+ * Returns an error if the support can't be fetched from the servers, so
+ * that it can be retried later.
+ *
+ * Granting a login also requires this device to have the private
+ * cross-signing keys, which is usually the case once it is verified. This
+ * isn't checked here, because it can change when this device is verified.
+ * Otherwise, granting a login fails with
+ * [`HumanQrGrantLoginError::MissingSecretsBackup`].
+ *
+ * [`HumanQrGrantLoginError::MissingSecretsBackup`]: crate::qr_code::HumanQrGrantLoginError::MissingSecretsBackup
+ * [`HumanQrGrantLoginError::UnsupportedProtocol`]: crate::qr_code::HumanQrGrantLoginError::UnsupportedProtocol
+ */
+    async checkQrGrantLoginSupport(asyncOpts_?: { signal: AbortSignal }): Promise<QrCodeLoginSupport> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_check_qr_grant_login_support(
+                    uniffiTypeClientObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterTypeQrCodeLoginSupport.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Checks which modes of QR code login this client supports to log in.
+ *
+ * This is meant for a new client that isn't logged in yet. For an
+ * existing client that wants to grant a login to a new client, use
+ * [`Client::check_qr_grant_login_support()`] instead.
+ *
+ * Call this before offering to log in with a QR code, to only offer the
+ * supported modes to the user.
+ *
+ * Scanning a QR code is always supported, so this never returns
+ * [`QrCodeLoginSupport::Unsupported`]. Generating a QR code is supported
+ * if the homeserver supports creating rendezvous sessions.
+ *
+ * Returns an error if the support can't be fetched from the homeserver,
+ * so that it can be retried later.
+ */
+    async checkQrLoginSupport(asyncOpts_?: { signal: AbortSignal }): Promise<QrCodeLoginSupport> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_check_qr_login_support(
+                    uniffiTypeClientObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterTypeQrCodeLoginSupport.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
  * Clear all the non-critical caches for this Client instance.
  *
  * WARNING: This will clear all the caches, including the base store (state
@@ -59091,11 +62109,12 @@ private constructor(pointer: UniffiHandle) {
  * it via dropping the previous and re-creating it, restarting their
  * application, or any other similar means.
  *
- * - This will get rid of the backing state store file, if provided.
  * - This will empty all the room's persisted event caches, so all rooms
  * will start as if they were empty.
- * - This will empty the media cache according to the current media
- * retention policy.
+ * - This will delete the search index.
+ * - This will close all the stores, then get rid of the backing state
+ * store, event cache store and media store files, if provided. The
+ * crypto store is kept.
  */
     async clearCaches(syncService: SyncServiceLike | undefined, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
     return await uniffiRustCallAsync(
@@ -59213,9 +62232,9 @@ private constructor(pointer: UniffiHandle) {
     
 /**
  * Login using JWT This is an implementation of the custom_login
- * https://docs.rs/matrix-sdk/latest/matrix_sdk/matrix_auth/struct.MatrixAuth.html#method.login_custom
+ * <https://docs.rs/matrix-sdk/latest/matrix_sdk/matrix_auth/struct.MatrixAuth.html#method.login_custom>
  * For more information on logging in with JWT:
- * https://element-hq.github.io/synapse/latest/jwt.html
+ * <https://element-hq.github.io/synapse/latest/jwt.html>
  */
     async customLoginWithJwt(jwt: string, initialDeviceName: string | undefined, deviceId: string | undefined, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
     return await uniffiRustCallAsync(
@@ -59241,19 +62260,16 @@ private constructor(pointer: UniffiHandle) {
  * `encryption::reset_identity` this will only work with password-based
  * authentication (`m.login.password`)
  *
- * # Arguments
- *
- * - `auth_data` - This request uses the [User-Interactive Authentication
- * API][uiaa]. The first request needs to set this to `None` and will
- * always fail and the same request needs to be made but this time with
- * some `auth_data` provided.
+ * This sends the initial unauthenticated request to retrieve a User-
+ * Interactive Authentication session, then completes it with the given
+ * password.
  */
-    async deactivateAccount(authData: AuthData | undefined, eraseData: boolean, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    async deactivateAccount(password: string, eraseData: boolean, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
     return await uniffiRustCallAsync(
             /*rustCaller:*/ uniffiCaller,
             /*rustFutureFunc:*/ () => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_deactivate_account(
-                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterOptionalTypeAuthData.lower(authData, nativeModule().rustbuffer_alloc),FfiConverterBool.lower(eraseData, nativeModule().rustbuffer_alloc)
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterString.lower(password, nativeModule().rustbuffer_alloc),FfiConverterBool.lower(eraseData, nativeModule().rustbuffer_alloc)
                 );
             },
             /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
@@ -59312,9 +62328,10 @@ private constructor(pointer: UniffiHandle) {
  *
  * Some deployments must not emit any request to the well-known URI of
  * their domain. When disabled, [`Client::tile_server`] returns `None`,
- * [`Client::well_known_rtc_transports`] returns an empty list, and
- * [`Client::discover_rtc_transports`] doesn't fall back to the well-known
- * `m.rtc_foci`, relying only on the MSC4143 discovery endpoint.
+ * [`matrix_sdk::Client::well_known_rtc_transports`] returns an empty list,
+ * and [`matrix_sdk::Client::discover_rtc_transports`] doesn't fall
+ * back to the well-known `m.rtc_foci`, relying only on the MSC4143
+ * discovery endpoint.
  */
     disableWellKnownLookup(disable: boolean): void {uniffiCaller.rustCall(
             /*caller:*/ (callStatus) => { nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_disable_well_known_lookup(
@@ -59333,8 +62350,8 @@ private constructor(pointer: UniffiHandle) {
  * `GET /_matrix/client/v1/rtc/transports` endpoint (MSC4143). If the
  * homeserver doesn't implement that endpoint, this falls back to the
  * `m.rtc_foci` field of the well-known, unless well-known discovery was
- * disabled with [`ClientBuilder::disable_well_known_lookup`] or
- * [`Client::disable_well_known_lookup`].
+ * disabled with [`crate::ClientBuilder::disable_well_known_lookup`] or
+ * [`crate::Client::disable_well_known_lookup`].
  *
  * Returns `None` if neither source could provide transports, which is kept
  * distinct from an empty list, i.e. a homeserver that advertises no
@@ -59510,6 +62527,169 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * Fetch the presence of a user from the homeserver.
+ */
+    async fetchPresence(userId: string, asyncOpts_?: { signal: AbortSignal }): Promise<PresenceInfo> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_fetch_presence(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterString.lower(userId, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterTypePresenceInfo.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Fetch the server's message retention policy configuration.
+ *
+ * Returns the server-level retention policy limits and any per-room
+ * overrides defined by the server, or `None` if the homeserver doesn't
+ * implement the endpoint.
+ *
+ * This always makes a request to the homeserver. On success, the
+ * response is stored in the client's cache and persisted in the state
+ * store, so it can be read with [`Client::retention_configuration`],
+ * even after a restart without connectivity.
+ *
+ * See
+ * [MSC1763](https://github.com/matrix-org/matrix-spec-proposals/pull/1763)
+ * for more info.
+ */
+    async fetchRetentionConfiguration(asyncOpts_?: { signal: AbortSignal }): Promise<RetentionConfiguration | undefined> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_fetch_retention_configuration(
+                    uniffiTypeClientObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterOptionalTypeRetentionConfiguration.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Get a media file's content from the cache only, without fetching it from
+ * the network.
+ *
+ * Returns `None` if it isn't cached.
+ */
+    async getCachedMediaContent(mediaSource: MediaSourceLike, asyncOpts_?: { signal: AbortSignal }): Promise<ArrayBuffer | undefined> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_get_cached_media_content(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterTypeMediaSource.lower(mediaSource, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterOptionalBytes.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Get a media thumbnail from the cache only, without fetching it from the
+ * network.
+ *
+ * Returns `None` if it isn't cached.
+ */
+    async getCachedMediaThumbnail(mediaSource: MediaSourceLike, width: bigint, height: bigint, animated: boolean = false, asyncOpts_?: { signal: AbortSignal }): Promise<ArrayBuffer | undefined> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_get_cached_media_thumbnail(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterTypeMediaSource.lower(mediaSource, nativeModule().rustbuffer_alloc),FfiConverterUInt64.lower(width, nativeModule().rustbuffer_alloc),FfiConverterUInt64.lower(height, nativeModule().rustbuffer_alloc),FfiConverterBool.lower(animated, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterOptionalBytes.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
  * Get the first existing DM room with the given user, if any.
  */
     getDmRoom(userId: string): RoomLike | undefined /*throws*/ {
@@ -59589,6 +62769,44 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * Get the room invite permission stored in the cache.
+ *
+ * A missing configuration is treated as unrestricted.
+ */
+    async getInvitePermission(asyncOpts_?: { signal: AbortSignal }): Promise<InvitePermissionState> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_get_invite_permission(
+                    uniffiTypeClientObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterTypeInvitePermissionState.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
  * Gets the `max_upload_size` value from the homeserver, which controls the
  * max size a media upload request can have.
  */
@@ -59616,12 +62834,12 @@ private constructor(pointer: UniffiHandle) {
         );
     }
     
-    async getMediaContent(mediaSource: MediaSourceLike, asyncOpts_?: { signal: AbortSignal }): Promise<ArrayBuffer> /*throws*/ {
+    async getMediaContent(mediaSource: MediaSourceLike, progressWatcher: ProgressWatcher | undefined, asyncOpts_?: { signal: AbortSignal }): Promise<ArrayBuffer> /*throws*/ {
     return await uniffiRustCallAsync(
             /*rustCaller:*/ uniffiCaller,
             /*rustFutureFunc:*/ () => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_get_media_content(
-                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterTypeMediaSource.lower(mediaSource, nativeModule().rustbuffer_alloc)
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterTypeMediaSource.lower(mediaSource, nativeModule().rustbuffer_alloc),FfiConverterOptionalTypeProgressWatcher.lower(progressWatcher, nativeModule().rustbuffer_alloc)
                 );
             },
             /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
@@ -59654,12 +62872,12 @@ private constructor(pointer: UniffiHandle) {
  *
  * Not available on Wasm platforms, due to lack of accessible file system.
  */
-    async getMediaFile(mediaSource: MediaSourceLike, filename: string | undefined, mimeType: string, useCache: boolean, tempDir: string | undefined, asyncOpts_?: { signal: AbortSignal }): Promise<MediaFileHandleLike> /*throws*/ {
+    async getMediaFile(mediaSource: MediaSourceLike, filename: string | undefined, mimeType: string, useCache: boolean, tempDir: string | undefined, progressWatcher: ProgressWatcher | undefined, asyncOpts_?: { signal: AbortSignal }): Promise<MediaFileHandleLike> /*throws*/ {
     return await uniffiRustCallAsync(
             /*rustCaller:*/ uniffiCaller,
             /*rustFutureFunc:*/ () => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_get_media_file(
-                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterTypeMediaSource.lower(mediaSource, nativeModule().rustbuffer_alloc),FfiConverterOptionalString.lower(filename, nativeModule().rustbuffer_alloc),FfiConverterString.lower(mimeType, nativeModule().rustbuffer_alloc),FfiConverterBool.lower(useCache, nativeModule().rustbuffer_alloc),FfiConverterOptionalString.lower(tempDir, nativeModule().rustbuffer_alloc)
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterTypeMediaSource.lower(mediaSource, nativeModule().rustbuffer_alloc),FfiConverterOptionalString.lower(filename, nativeModule().rustbuffer_alloc),FfiConverterString.lower(mimeType, nativeModule().rustbuffer_alloc),FfiConverterBool.lower(useCache, nativeModule().rustbuffer_alloc),FfiConverterOptionalString.lower(tempDir, nativeModule().rustbuffer_alloc),FfiConverterOptionalTypeProgressWatcher.lower(progressWatcher, nativeModule().rustbuffer_alloc)
                 );
             },
             /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u64,
@@ -59715,12 +62933,12 @@ private constructor(pointer: UniffiHandle) {
         );
     }
     
-    async getMediaThumbnail(mediaSource: MediaSourceLike, width: bigint, height: bigint, asyncOpts_?: { signal: AbortSignal }): Promise<ArrayBuffer> /*throws*/ {
+    async getMediaThumbnail(mediaSource: MediaSourceLike, width: bigint, height: bigint, animated: boolean = false, asyncOpts_?: { signal: AbortSignal }): Promise<ArrayBuffer> /*throws*/ {
     return await uniffiRustCallAsync(
             /*rustCaller:*/ uniffiCaller,
             /*rustFutureFunc:*/ () => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_get_media_thumbnail(
-                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterTypeMediaSource.lower(mediaSource, nativeModule().rustbuffer_alloc),FfiConverterUInt64.lower(width, nativeModule().rustbuffer_alloc),FfiConverterUInt64.lower(height, nativeModule().rustbuffer_alloc)
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterTypeMediaSource.lower(mediaSource, nativeModule().rustbuffer_alloc),FfiConverterUInt64.lower(width, nativeModule().rustbuffer_alloc),FfiConverterUInt64.lower(height, nativeModule().rustbuffer_alloc),FfiConverterBool.lower(animated, nativeModule().rustbuffer_alloc)
                 );
             },
             /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
@@ -59738,6 +62956,45 @@ private constructor(pointer: UniffiHandle) {
             /*liftFunc:*/ (__rb) => {
                 try {
                     return FfiConverterArrayBuffer.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Gets the rooms the current user shares with `user_id`.
+ *
+ * Pass the `next_batch` of a previous result as `from` to get the next
+ * batch, or `None` for the first one.
+ */
+    async getMutualRooms(userId: string, from: string | undefined, asyncOpts_?: { signal: AbortSignal }): Promise<MutualRooms> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_get_mutual_rooms(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterString.lower(userId, nativeModule().rustbuffer_alloc),FfiConverterOptionalString.lower(from, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterTypeMutualRooms.lift(__rb);
                 } finally {
                     nativeModule().rustbuffer_free(__rb);
                 }
@@ -59987,49 +63244,6 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
- * Allows generic GET requests to be made through the SDK's internal HTTP
- * client. This is useful when the caller's native HTTP client wouldn't
- * have the same configuration (such as certificates, proxies, etc.) This
- * method returns the raw bytes of the response, so that any kind of
- * resource can be fetched including images, files, etc.
- *
- * Note: When an HTTP error occurs, the error response can be found in the
- * `ClientError::Generic`'s `details` field.
- */
-    async getUrl(url: string, asyncOpts_?: { signal: AbortSignal }): Promise<ArrayBuffer> /*throws*/ {
-    return await uniffiRustCallAsync(
-            /*rustCaller:*/ uniffiCaller,
-            /*rustFutureFunc:*/ () => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_get_url(
-                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterString.lower(url, nativeModule().rustbuffer_alloc)
-                );
-            },
-            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
-            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
-            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
-            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
-            // Async returns always go through the JS-side converter: the
-            // FFI symbol returns the future handle (u64), and the user-level
-            // RustBuffer comes back via the shared `rust_future_complete_*`
-            // export. The bytes the runtime hands back must be deserialized
-            // here using the per-callable return-type converter.
-            // Borrowed view over foreign memory: the call site owns the free,
-            // as on the sync paths. Unconditional — a no-op where buffers are
-            // already JS-owned.
-            /*liftFunc:*/ (__rb) => {
-                try {
-                    return FfiConverterArrayBuffer.lift(__rb);
-                } finally {
-                    nativeModule().rustbuffer_free(__rb);
-                }
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-            /*asyncOpts:*/ asyncOpts_,
-            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
-        );
-    }
-    
-/**
  * Get the homeserver-generated preview for a URL, as OpenGraph JSON.
  *
  * # Arguments
@@ -60065,6 +63279,41 @@ private constructor(pointer: UniffiHandle) {
                     nativeModule().rustbuffer_free(__rb);
                 }
             },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Whether the user has joined at least one encrypted room, spaces
+ * excluded.
+ *
+ * The local cache is consulted first, falling back to asking the
+ * homeserver directly if no encrypted room is known. If the server
+ * does not answer in `timeout_ms` milliseconds, this returns an error.
+ *
+ * Clients should treat errors as "maybe encrypted", not as "not
+ * encrypted".
+ */
+    async hasEncryptedRooms(timeout: number, asyncOpts_?: { signal: AbortSignal }): Promise<boolean> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_has_encrypted_rooms(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterDuration.lower(timeout, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_i8,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_i8,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_i8,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_i8,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            /*liftFunc:*/ FfiConverterBool.lift.bind(FfiConverterBool),
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
             /*asyncOpts:*/ asyncOpts_,
             /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
@@ -60187,8 +63436,11 @@ private constructor(pointer: UniffiHandle) {
  * `GET /_matrix/client/v1/rtc/transports` endpoint (MSC4143). If the
  * homeserver doesn't implement it, the well-known `m.rtc_foci` are used as
  * a fallback, unless well-known discovery was disabled with
- * [`ClientBuilder::disable_well_known_lookup`] or
+ * [`crate::ClientBuilder::disable_well_known_lookup`] or
  * [`Client::disable_well_known_lookup`].
+ *
+ * Both the `m.livekit` and the legacy `livekit` transport types count as
+ * LiveKit support.
  */
     async isLivekitRtcSupported(asyncOpts_?: { signal: AbortSignal }): Promise<boolean> /*throws*/ {
     return await uniffiRustCallAsync(
@@ -60215,13 +63467,46 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
- * Checks if the server supports login using a QR code.
+ * Checks if this client can grant a login to a new client by
+ * generating a QR code.
+ *
+ * This is only meant for an existing client that is logged in,
+ * despite its name. It is equivalent to checking whether
+ * [`Client::check_qr_grant_login_support()`] returns
+ * `QrCodeLoginSupport::ScanAndGenerate`.
  */
     async isLoginWithQrCodeSupported(asyncOpts_?: { signal: AbortSignal }): Promise<boolean> /*throws*/ {
     return await uniffiRustCallAsync(
             /*rustCaller:*/ uniffiCaller,
             /*rustFutureFunc:*/ () => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_is_login_with_qr_code_supported(
+                    uniffiTypeClientObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_i8,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_i8,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_i8,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_i8,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            /*liftFunc:*/ FfiConverterBool.lift.bind(FfiConverterBool),
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Checks if the server supports the mutual rooms API.
+ */
+    async isMutualRoomsApiSupported(asyncOpts_?: { signal: AbortSignal }): Promise<boolean> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_is_mutual_rooms_api_supported(
                     uniffiTypeClientObjectFactory.clonePointer(this)
                 );
             },
@@ -60276,6 +63561,33 @@ private constructor(pointer: UniffiHandle) {
             /*rustCaller:*/ uniffiCaller,
             /*rustFutureFunc:*/ () => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_is_report_room_api_supported(
+                    uniffiTypeClientObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_i8,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_i8,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_i8,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_i8,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            /*liftFunc:*/ FfiConverterBool.lift.bind(FfiConverterBool),
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Checks if the server supports the report user API.
+ */
+    async isReportUserApiSupported(asyncOpts_?: { signal: AbortSignal }): Promise<boolean> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_is_report_user_api_supported(
                     uniffiTypeClientObjectFactory.clonePointer(this)
                 );
             },
@@ -60543,7 +63855,7 @@ private constructor(pointer: UniffiHandle) {
  * all events in a room including those inside threads.
  *
  * This is useful to mitigate backend led wrong iOS app badges and work
- * around https://github.com/element-hq/element-x-ios/issues/3151
+ * around <https://github.com/element-hq/element-x-ios/issues/3151>
  */
     async markAllRoomsAsRead(asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
     return await uniffiRustCallAsync(
@@ -60703,6 +64015,30 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * Subscribe to the total unread notification count of this [`Client`].
+ *
+ * The listener is called at most once every `min_interval` when new
+ * [`RoomInfoNotableUpdate`] are received. This interval mode is to avoid
+ * calculating hundreds of new values in a very small amount of time.
+ *
+ * An initial value will be reported as soon as the subscription starts.
+ *
+ * Use the returned [`TaskHandle`] to cancel the subscription.
+ */
+    observeTotalUnreadNotifications(listener: TotalUnreadNotificationsListener, minInterval: number): TaskHandleLike {
+    return FfiConverterTypeTaskHandle.lift(uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_observe_total_unread_notifications(
+                uniffiTypeClientObjectFactory.clonePointer(this),
+        FfiConverterTypeTotalUnreadNotificationsListener.lower(listener, nativeModule().rustbuffer_alloc),
+        FfiConverterDuration.lower(minInterval, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    ));
+    }
+    
+/**
  * Perform database optimizations if any are available, i.e. vacuuming in
  * SQLite.
  */
@@ -60764,6 +64100,44 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * [`Self::photon_create_room`], for a room only ever reached by
+ * mailbox (axion): nothing of it is sent to a user by name, and who
+ * cannot be reached otherwise is not invited.
+ */
+    async photonCreateAxionOnlyRoom(name: string | undefined, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_create_axion_only_room(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterOptionalString.lower(name, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterString.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
  * Create a photon room and return its id. Invite, join, send and kick
  * then work through the ordinary room APIs.
  */
@@ -60801,6 +64175,81 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * [`Self::photon_create_room`], sequenced for vanilla MLS if
+ * `vanilla_mls` (no forks; membership frozen without the arbiter).
+ */
+    async photonCreateRoomWith(name: string | undefined, vanillaMls: boolean, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_create_room_with(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterOptionalString.lower(name, nativeModule().rustbuffer_alloc),FfiConverterBool.lower(vanillaMls, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterString.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Debugging: the room whose MLS group holds this user's devices (its
+ * tree is drawn with [`Self::photon_export_mls`]). `None` before the
+ * device has one, and in a build without hadron.
+ */
+    async photonDeviceGroup(asyncOpts_?: { signal: AbortSignal }): Promise<string | undefined> {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_device_group(
+                    uniffiTypeClientObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterOptionalString.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            
+        );
+    }
+    
+/**
  * Start handling photon traffic. Call once after login and before
  * syncing, so invites and events arriving over to-device are seen.
  *
@@ -60821,6 +64270,44 @@ private constructor(pointer: UniffiHandle) {
             /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
             /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
             /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Debugging: a photon room's MLS group as this device holds it (epoch,
+ * held DMLS epochs, ratchet tree leaves), as JSON; `None` without a
+ * group. Always `None` in a build without fermion.
+ */
+    async photonExportMls(roomId: string, asyncOpts_?: { signal: AbortSignal }): Promise<string | undefined> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_export_mls(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterString.lower(roomId, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterOptionalString.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
             /*asyncOpts:*/ asyncOpts_,
             /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
@@ -60865,6 +64352,38 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * Hadron: take up the rooms the user's account data holds that this
+ * device does not (their state, and a place in their MLS groups by an
+ * external commit), returning how many. Needs the user's cross-signing
+ * keys, so call it after recovery or verification; nobody else has to
+ * be online. The first [`Self::photon_resync`] with the keys does it
+ * too. A no-op without hadron.
+ */
+    async photonRestoreRooms(asyncOpts_?: { signal: AbortSignal }): Promise<number> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_restore_rooms(
+                    uniffiTypeClientObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u32,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_u32,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u32,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_u32,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            /*liftFunc:*/ FfiConverterUInt32.lift.bind(FfiConverterUInt32),
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
  * Announce our extremities of every photon room to its members, so
  * peers that are behind (or new devices) fetch what they lack. Call once
  * syncing has started, then every minute or so.
@@ -60889,13 +64408,36 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
- * Fermion: above interval 0, the arbiter also rules as soon as this
- * many commits have been accepted since its last ruling; 0 for never.
+ * Fermion: rotate our leaf, a commit changing no membership. Lets a
+ * harness make members commit concurrently, so the room forks and the
+ * arbiter's rulings are exercised.
  */
-    photonSetEpochIntervalCommits(commits: bigint): void {uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => { nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_commits(
+    async photonRotateLeaf(roomId: string, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_rotate_leaf(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterString.lower(roomId, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Whether rooms created from now on name an arbiter (the default).
+ */
+    photonSetArbiterRooms(arbiter: boolean): void {uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => { nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_arbiter_rooms(
                 uniffiTypeClientObjectFactory.clonePointer(this),
-        FfiConverterUInt64.lower(commits, nativeModule().rustbuffer_alloc),
+        FfiConverterBool.lower(arbiter, nativeModule().rustbuffer_alloc),
                 callStatus);
             },
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
@@ -60903,14 +64445,41 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
- * Fermion: how often the arbiter of the rooms this client creates rules,
- * in ms. 0 (the default) asks it before every commit; above 0 commits
- * go out first and forks are resolved on its rulings.
+ * Axion: have this device woken when a message is written to one of
+ * its mailboxes, by way of a push gateway that takes sealed devices
+ * (`gateway`: its `…/_matrix/push/v1/notify`; `gateway_key`: what its
+ * `…/_matrix/push/v1/axion_key` gives). `app_id`, `pushkey` and
+ * `data` (JSON) are a Matrix pusher's. No `pushkey`: no longer. A no-op
+ * without axion.
  */
-    photonSetEpochIntervalMs(ms: bigint): void {uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => { nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_epoch_interval_ms(
+    async photonSetPusher(gateway: string, gatewayKey: string, appId: string, pushkey: string | undefined, data: string | undefined, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_set_pusher(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterString.lower(gateway, nativeModule().rustbuffer_alloc),FfiConverterString.lower(gatewayKey, nativeModule().rustbuffer_alloc),FfiConverterString.lower(appId, nativeModule().rustbuffer_alloc),FfiConverterOptionalString.lower(pushkey, nativeModule().rustbuffer_alloc),FfiConverterOptionalString.lower(data, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Does nothing: with hadron a user's devices always share one MLS
+ * leaf. (Set recovery up, `Encryption::enable_recovery`, before
+ * creating or joining a room: a user's leaf goes into no room
+ * without a succession key.)
+ */
+    photonShareLeaf(): void {uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => { nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_share_leaf(
                 uniffiTypeClientObjectFactory.clonePointer(this),
-        FfiConverterUInt64.lower(ms, nativeModule().rustbuffer_alloc),
                 callStatus);
             },
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
@@ -60956,6 +64525,25 @@ private constructor(pointer: UniffiHandle) {
             /*rustFutureFunc:*/ () => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_remove_avatar(
                     uniffiTypeClientObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+    async reportUser(userId: string, reason: string, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_report_user(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterString.lower(userId, nativeModule().rustbuffer_alloc),FfiConverterString.lower(reason, nativeModule().rustbuffer_alloc)
                 );
             },
             /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
@@ -61170,6 +64758,54 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * Get the server's message retention policy configuration, from the cache
+ * if possible.
+ *
+ * If the cached value is missing or older than 6 hours, it is re-fetched
+ * from the homeserver with [`Client::fetch_retention_configuration`]. If
+ * that request fails (e.g. because there is no connectivity) and a stale
+ * value is cached, the stale value is returned instead. The only
+ * exception is when the homeserver doesn't implement the endpoint, in
+ * which case `None` is always returned.
+ *
+ * See
+ * [MSC1763](https://github.com/matrix-org/matrix-spec-proposals/pull/1763)
+ * for more info.
+ */
+    async retentionConfiguration(asyncOpts_?: { signal: AbortSignal }): Promise<RetentionConfiguration | undefined> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_retention_configuration(
+                    uniffiTypeClientObjectFactory.clonePointer(this)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterOptionalTypeRetentionConfiguration.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
  * Checks if a room alias exists in the current homeserver.
  */
     async roomAliasExists(roomAlias: string, asyncOpts_?: { signal: AbortSignal }): Promise<boolean> /*throws*/ {
@@ -61224,14 +64860,103 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * Hand the delayed leave event of a MatrixRTC session over to the
+ * homeserver, through its `/rtc/livekit/delegate_delayed_leave` endpoint
+ * (MSC4195).
+ *
+ * # Arguments
+ *
+ * * `url` - The WebSocket URL of the LiveKit SFU that the user has
+ * connected to.
+ * * `room_id` - The room where the `m.rtc.member` event is present.
+ * * `slot_id` - The slot ID from the `m.rtc.member` event.
+ * * `member_id` - The `member.id` property of the `m.rtc.member` event.
+ * * `delay_id` - The ID of the delayed `m.rtc.member` leave event to
+ * delegate.
+ *
+ * Homeservers that don't implement the endpoint respond with an
+ * `M_UNRECOGNIZED` error.
+ */
+    async rtcLivekitDelegateDelayedLeave(url: string, roomId: string, slotId: string, memberId: string, delayId: string, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_rtc_livekit_delegate_delayed_leave(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterString.lower(url, nativeModule().rustbuffer_alloc),FfiConverterString.lower(roomId, nativeModule().rustbuffer_alloc),FfiConverterString.lower(slotId, nativeModule().rustbuffer_alloc),FfiConverterString.lower(memberId, nativeModule().rustbuffer_alloc),FfiConverterString.lower(delayId, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
+ * Obtain a JWT to authenticate with a LiveKit SFU, through the
+ * homeserver's `/rtc/livekit/get_token` endpoint (MSC4195).
+ *
+ * # Arguments
+ *
+ * * `url` - The WebSocket URL of the LiveKit SFU to obtain a token for.
+ * * `room_id` - The room where the `m.rtc.member` event is present.
+ * * `slot_id` - The slot ID from the `m.rtc.member` event.
+ * * `member_id` - The `member.id` property of the user's own
+ * `m.rtc.member` event.
+ * * `server_name` - The server name of the sender of the `m.rtc.member`
+ * event that advertised the SFU. If `None`, the homeserver uses its own
+ * server name.
+ *
+ * Homeservers that don't implement the endpoint respond with an
+ * `M_UNRECOGNIZED` error.
+ */
+    async rtcLivekitGetToken(url: string, roomId: string, slotId: string, memberId: string, serverName: string | undefined, asyncOpts_?: { signal: AbortSignal }): Promise<string> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_rtc_livekit_get_token(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterString.lower(url, nativeModule().rustbuffer_alloc),FfiConverterString.lower(roomId, nativeModule().rustbuffer_alloc),FfiConverterString.lower(slotId, nativeModule().rustbuffer_alloc),FfiConverterString.lower(memberId, nativeModule().rustbuffer_alloc),FfiConverterOptionalString.lower(serverName, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_rust_buffer,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_rust_buffer,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            // Borrowed view over foreign memory: the call site owns the free,
+            // as on the sync paths. Unconditional — a no-op where buffers are
+            // already JS-owned.
+            /*liftFunc:*/ (__rb) => {
+                try {
+                    return FfiConverterString.lift(__rb);
+                } finally {
+                    nativeModule().rustbuffer_free(__rb);
+                }
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
  * Start a search backfill sweep in the background.
  *
  * Back-paginates message history for every room, down to a ~3-month floor,
  * front-loaded by recency (the last week for all rooms first, then the
  * previous week, and so on), to populate the search index.
  *
- * Requires `ClientBuilder::enable_automatic_back_pagination` to have been
- * enabled, otherwise this no-ops.
+ * Requires `ClientBuilder::enable_automatic_back_pagination` and
+ * `ClientBuilder::enable_event_cache` to have been enabled, otherwise
+ * this no-ops.
  */
     runSearchBackfill(strategy: SearchBackfillStrategy): TaskHandleLike {
     return FfiConverterTypeTaskHandle.lift(uniffiCaller.rustCall(
@@ -61546,6 +65271,28 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * Set the room invite permission for this account.
+ */
+    async setInvitePermission(action: InvitePermissionAction, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_set_invite_permission(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterTypeInvitePermissionAction.lower(action, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
+/**
  * Set the media previews timeline display policy
  */
     async setMediaPreviewDisplayPolicy(policy: MediaPreviews, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
@@ -61808,6 +65555,33 @@ private constructor(pointer: UniffiHandle) {
             },
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
     ));
+    }
+    
+/**
+ * Subscribe to changes in the room invite permission configuration.
+ */
+    async subscribeToInvitePermission(listener: InvitePermissionListener, asyncOpts_?: { signal: AbortSignal }): Promise<TaskHandleLike> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_subscribe_to_invite_permission(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterTypeInvitePermissionListener.lower(listener, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_u64,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_u64,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u64,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_u64,
+            // Async returns always go through the JS-side converter: the
+            // FFI symbol returns the future handle (u64), and the user-level
+            // RustBuffer comes back via the shared `rust_future_complete_*`
+            // export. The bytes the runtime hands back must be deserialized
+            // here using the per-callable return-type converter.
+            /*liftFunc:*/ FfiConverterTypeTaskHandle.lift.bind(FfiConverterTypeTaskHandle),
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
     }
     
 /**
@@ -62132,6 +65906,43 @@ private constructor(pointer: UniffiHandle) {
         );
     }
     
+/**
+ * Cancel, restart or immediately send a previously scheduled delayed
+ * event ([MSC4140]).
+ *
+ * # Arguments
+ *
+ * * `delay_id` - The identifier returned by [`Room::send_delayed_event`]
+ * or [`Room::send_delayed_state_event`].
+ *
+ * * `action` - What should happen to the delayed event.
+ *
+ * * `request_config_override` - Overrides the client's request config for
+ * this request. Fields that are not set keep the client's values.
+ *
+ * [MSC4140]: https://github.com/matrix-org/matrix-spec-proposals/pull/4140
+ * [`Room::send_delayed_event`]: crate::room::Room::send_delayed_event
+ * [`Room::send_delayed_state_event`]: crate::room::Room::send_delayed_state_event
+ */
+    async updateDelayedEvent(delayId: string, action: DelayedEventUpdateAction, requestConfigOverride: RequestConfigOverride | undefined = undefined, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
+    return await uniffiRustCallAsync(
+            /*rustCaller:*/ uniffiCaller,
+            /*rustFutureFunc:*/ () => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_update_delayed_event(
+                    uniffiTypeClientObjectFactory.clonePointer(this),FfiConverterString.lower(delayId, nativeModule().rustbuffer_alloc),FfiConverterTypeDelayedEventUpdateAction.lower(action, nativeModule().rustbuffer_alloc),FfiConverterOptionalTypeRequestConfigOverride.lower(requestConfigOverride, nativeModule().rustbuffer_alloc)
+                );
+            },
+            /*pollFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_poll_void,
+            /*cancelFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_cancel_void,
+            /*completeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void,
+            /*freeFunc:*/ nativeModule().ubrn_ffi_matrix_sdk_ffi_rust_future_free_void,
+            /*liftFunc:*/ (_v) => {},
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+            /*asyncOpts:*/ asyncOpts_,
+            /*errorHandler:*/ FfiConverterTypeClientError.lift.bind(FfiConverterTypeClientError)
+        );
+    }
+    
     async uploadAvatar(mimeType: string, data: ArrayBuffer, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
     return await uniffiRustCallAsync(
             /*rustCaller:*/ uniffiCaller,
@@ -62205,8 +66016,7 @@ private constructor(pointer: UniffiHandle) {
  * by the spec as external providers all have their own way to handle the
  * hint. However, it should be noted that when providing a user ID as a
  * hint for MAS (with no upstream provider), then the format to use is
- * defined by [MSC4198]:
- * https://github.com/matrix-org/matrix-spec-proposals/pull/4198
+ * defined by [MSC4198].
  *
  * - `device_id` - The unique ID that will be associated with the session.
  * If not set, a random one will be generated. It can be an existing
@@ -62219,6 +66029,8 @@ private constructor(pointer: UniffiHandle) {
  * and the device ID according to the
  * [specification](https://spec.matrix.org/v1.15/client-server-api/#allocated-scope-tokens)
  * are always requested.
+ *
+ * [MSC4198]: https://github.com/matrix-org/matrix-spec-proposals/pull/4198
  */
     async urlForOauth(oauthConfiguration: OAuthConfiguration, prompt: OAuthPrompt | undefined, loginHint: string | undefined, deviceId: string | undefined, additionalScopes: Array<string> | undefined, asyncOpts_?: { signal: AbortSignal }): Promise<OAuthAuthorizationDataLike> /*throws*/ {
     return await uniffiRustCallAsync(
@@ -62579,7 +66391,6 @@ const FfiConverterTypeClientSessionDelegate = new FfiConverterCallback<ClientSes
 
 export interface ClientBuilderLike {
     
-    addRootCertificates(certificates: Array<ArrayBuffer>): ClientBuilderLike;
 /**
  * Automatically create a backup version if no backup exists.
  */
@@ -62599,13 +66410,6 @@ export interface ClientBuilderLike {
  */
     decryptionSettings(decryptionSettings: DecryptionSettings): ClientBuilderLike;
     disableAutomaticTokenRefresh(): ClientBuilderLike;
-/**
- * Don't trust any system root certificates, only trust the certificates
- * provided through
- * [`add_root_certificates`][ClientBuilder::add_root_certificates].
- */
-    disableBuiltInRootCertificates(): ClientBuilderLike;
-    disableSslVerification(): ClientBuilderLike;
 /**
  * Disable all the `.well-known/matrix/client` lookups, both the one
  * performed by `ClientBuilder::build` to discover the homeserver, and all
@@ -62662,7 +66466,6 @@ export interface ClientBuilderLike {
  * Use IndexedDB as the session storage.
  */
     indexeddbStore(config: IndexedDbStoreBuilderLike): ClientBuilderLike;
-    proxy(url: string): ClientBuilderLike;
 /**
  * Add a default request config to this client.
  */
@@ -62691,7 +66494,7 @@ export interface ClientBuilderLike {
  *
  * When building a client for restoration, prefer to use
  * [`Self::homeserver_url`] as the restoration will pick up the user ID
- * from the [`Session`], and using this will result in a needless request
+ * from the session, and using this will result in a needless request
  * to re-discover the homeserver.
  *
  * The following methods are mutually exclusive: [`Self::homeserver_url`],
@@ -62728,9 +66531,11 @@ export interface ClientBuilderLike {
  * Tell the client that the system is memory constrained, like in a push
  * notification process for example.
  *
- * So far, at the time of writing (2025-04-07), it changes the defaults of
- * `matrix_sdk::SqliteStoreConfig` (if the `sqlite` feature is enabled).
- * Please check `matrix_sdk::SqliteStoreConfig::with_low_memory_config`.
+ * It disables the Event Cache and the Latest Events, see
+ * [`matrix_sdk::ClientBuilder::with_event_cache`]. With a SQLite store,
+ * it also stops existing databases from being converted to incremental
+ * auto-vacuum, see
+ * `matrix_sdk_sqlite::SqliteStoreConfig::convert_to_incremental_auto_vacuum`.
  */
     systemIsMemoryConstrained(): ClientBuilderLike;
 /**
@@ -62738,7 +66543,6 @@ export interface ClientBuilderLike {
  * experimental support for MSC4306 (threads subscriptions) or not.
  */
     threadsEnabled(enabled: boolean, threadSubscriptions: boolean): ClientBuilderLike;
-    userAgent(userAgent: string): ClientBuilderLike;
 }
 /**
  * @deprecated Use `ClientBuilderLike` instead.
@@ -62767,18 +66571,6 @@ export class ClientBuilder extends UniffiAbstractObject implements ClientBuilder
 
     
 
-    
-    addRootCertificates(certificates: Array<ArrayBuffer>): ClientBuilderLike {
-    return FfiConverterTypeClientBuilder.lift(uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_clientbuilder_add_root_certificates(
-                uniffiTypeClientBuilderObjectFactory.clonePointer(this),
-        FfiConverterSequenceBytes.lower(certificates, nativeModule().rustbuffer_alloc),
-                callStatus);
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-    ));
-    }
     
 /**
  * Automatically create a backup version if no backup exists.
@@ -62880,33 +66672,6 @@ export class ClientBuilder extends UniffiAbstractObject implements ClientBuilder
     return FfiConverterTypeClientBuilder.lift(uniffiCaller.rustCall(
             /*caller:*/ (callStatus) => {
                 return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_clientbuilder_disable_automatic_token_refresh(
-                uniffiTypeClientBuilderObjectFactory.clonePointer(this),
-                callStatus);
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-    ));
-    }
-    
-/**
- * Don't trust any system root certificates, only trust the certificates
- * provided through
- * [`add_root_certificates`][ClientBuilder::add_root_certificates].
- */
-    disableBuiltInRootCertificates(): ClientBuilderLike {
-    return FfiConverterTypeClientBuilder.lift(uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_clientbuilder_disable_built_in_root_certificates(
-                uniffiTypeClientBuilderObjectFactory.clonePointer(this),
-                callStatus);
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-    ));
-    }
-    
-    disableSslVerification(): ClientBuilderLike {
-    return FfiConverterTypeClientBuilder.lift(uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_clientbuilder_disable_ssl_verification(
                 uniffiTypeClientBuilderObjectFactory.clonePointer(this),
                 callStatus);
             },
@@ -63046,18 +66811,6 @@ export class ClientBuilder extends UniffiAbstractObject implements ClientBuilder
     ));
     }
     
-    proxy(url: string): ClientBuilderLike {
-    return FfiConverterTypeClientBuilder.lift(uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_clientbuilder_proxy(
-                uniffiTypeClientBuilderObjectFactory.clonePointer(this),
-        FfiConverterString.lower(url, nativeModule().rustbuffer_alloc),
-                callStatus);
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-    ));
-    }
-    
 /**
  * Add a default request config to this client.
  */
@@ -63119,7 +66872,7 @@ export class ClientBuilder extends UniffiAbstractObject implements ClientBuilder
  *
  * When building a client for restoration, prefer to use
  * [`Self::homeserver_url`] as the restoration will pick up the user ID
- * from the [`Session`], and using this will result in a needless request
+ * from the session, and using this will result in a needless request
  * to re-discover the homeserver.
  *
  * The following methods are mutually exclusive: [`Self::homeserver_url`],
@@ -63200,9 +66953,11 @@ export class ClientBuilder extends UniffiAbstractObject implements ClientBuilder
  * Tell the client that the system is memory constrained, like in a push
  * notification process for example.
  *
- * So far, at the time of writing (2025-04-07), it changes the defaults of
- * `matrix_sdk::SqliteStoreConfig` (if the `sqlite` feature is enabled).
- * Please check `matrix_sdk::SqliteStoreConfig::with_low_memory_config`.
+ * It disables the Event Cache and the Latest Events, see
+ * [`matrix_sdk::ClientBuilder::with_event_cache`]. With a SQLite store,
+ * it also stops existing databases from being converted to incremental
+ * auto-vacuum, see
+ * `matrix_sdk_sqlite::SqliteStoreConfig::convert_to_incremental_auto_vacuum`.
  */
     systemIsMemoryConstrained(): ClientBuilderLike {
     return FfiConverterTypeClientBuilder.lift(uniffiCaller.rustCall(
@@ -63226,18 +66981,6 @@ export class ClientBuilder extends UniffiAbstractObject implements ClientBuilder
                 uniffiTypeClientBuilderObjectFactory.clonePointer(this),
         FfiConverterBool.lower(enabled, nativeModule().rustbuffer_alloc),
         FfiConverterBool.lower(threadSubscriptions, nativeModule().rustbuffer_alloc),
-                callStatus);
-            },
-            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
-    ));
-    }
-    
-    userAgent(userAgent: string): ClientBuilderLike {
-    return FfiConverterTypeClientBuilder.lift(uniffiCaller.rustCall(
-            /*caller:*/ (callStatus) => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_clientbuilder_user_agent(
-                uniffiTypeClientBuilderObjectFactory.clonePointer(this),
-        FfiConverterString.lower(userAgent, nativeModule().rustbuffer_alloc),
                 callStatus);
             },
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
@@ -63845,6 +67588,9 @@ const FfiConverterSequenceTypeTimelineEvent = new FfiConverterArray(FfiConverter
 // FfiConverter for PushFormat | undefined
 const FfiConverterOptionalTypePushFormat = new FfiConverterOptional(FfiConverterTypePushFormat);
 
+// FfiConverter for Array<ImagePackImage>
+const FfiConverterSequenceTypeImagePackImage = new FfiConverterArray(FfiConverterTypeImagePackImage);
+
 // FfiConverter for Membership | undefined
 const FfiConverterOptionalTypeMembership = new FfiConverterOptional(FfiConverterTypeMembership);
 
@@ -63878,6 +67624,15 @@ const FfiConverterSequenceTypePasswordStrengthSuggestion = new FfiConverterArray
 // FfiConverter for PasswordStrengthFeedback | undefined
 const FfiConverterOptionalTypePasswordStrengthFeedback = new FfiConverterOptional(FfiConverterTypePasswordStrengthFeedback);
 
+// FfiConverter for RoomRetentionPolicy | undefined
+const FfiConverterOptionalTypeRoomRetentionPolicy = new FfiConverterOptional(FfiConverterTypeRoomRetentionPolicy);
+
+// FfiConverter for Map<string, RoomRetentionPolicy>
+const FfiConverterMapStringTypeRoomRetentionPolicy = new FfiConverterMap(FfiConverterString, FfiConverterTypeRoomRetentionPolicy);
+
+// FfiConverter for RetentionLifetimeLimits | undefined
+const FfiConverterOptionalTypeRetentionLifetimeLimits = new FfiConverterOptional(FfiConverterTypeRetentionLifetimeLimits);
+
 // FfiConverter for PublicRoomJoinRule | undefined
 const FfiConverterOptionalTypePublicRoomJoinRule = new FfiConverterOptional(FfiConverterTypePublicRoomJoinRule);
 
@@ -63895,6 +67650,9 @@ const FfiConverterOptionalTypeRoomPowerLevels = new FfiConverterOptional(FfiConv
 
 // FfiConverter for number | undefined
 const FfiConverterOptionalUInt32 = new FfiConverterOptional(FfiConverterUInt32);
+
+// FfiConverter for EventEncryptionInfo | undefined
+const FfiConverterOptionalTypeEventEncryptionInfo = new FfiConverterOptional(FfiConverterTypeEventEncryptionInfo);
 
 // FfiConverter for Array<PatternedPushRule>
 const FfiConverterSequenceTypePatternedPushRule = new FfiConverterArray(FfiConverterTypePatternedPushRule);
@@ -63920,9 +67678,6 @@ const FfiConverterOptionalTypeThreadListItemEvent = new FfiConverterOptional(Ffi
 // FfiConverter for Array<RoomMessageEventMessageType>
 const FfiConverterSequenceTypeRoomMessageEventMessageType = new FfiConverterArray(FfiConverterTypeRoomMessageEventMessageType);
 
-// FfiConverter for EventEncryptionInfo | undefined
-const FfiConverterOptionalTypeEventEncryptionInfo = new FfiConverterOptional(FfiConverterTypeEventEncryptionInfo);
-
 // FfiConverter for Array<TraceLogPacks>
 const FfiConverterSequenceTypeTraceLogPacks = new FfiConverterArray(FfiConverterTypeTraceLogPacks);
 
@@ -63931,6 +67686,27 @@ const FfiConverterOptionalTypeTracingFileConfiguration = new FfiConverterOptiona
 
 // FfiConverter for Array<WidgetEventFilter>
 const FfiConverterSequenceTypeWidgetEventFilter = new FfiConverterArray(FfiConverterTypeWidgetEventFilter);
+
+// FfiConverter for Array<SpaceRoom>
+const FfiConverterSequenceTypeSpaceRoom = new FfiConverterArray(FfiConverterTypeSpaceRoom);
+
+// FfiConverter for SpaceRoom | undefined
+const FfiConverterOptionalTypeSpaceRoom = new FfiConverterOptional(FfiConverterTypeSpaceRoom);
+
+// FfiConverter for Array<LeaveSpaceRoom>
+const FfiConverterSequenceTypeLeaveSpaceRoom = new FfiConverterArray(FfiConverterTypeLeaveSpaceRoom);
+
+// FfiConverter for Array<SpaceFilter>
+const FfiConverterSequenceTypeSpaceFilter = new FfiConverterArray(FfiConverterTypeSpaceFilter);
+
+// FfiConverter for Array<SpaceListUpdate>
+const FfiConverterSequenceTypeSpaceListUpdate = new FfiConverterArray(FfiConverterTypeSpaceListUpdate);
+
+// FfiConverter for Array<SpaceFilterUpdate>
+const FfiConverterSequenceTypeSpaceFilterUpdate = new FfiConverterArray(FfiConverterTypeSpaceFilterUpdate);
+
+// FfiConverter for Array<ImagePack>
+const FfiConverterSequenceTypeImagePack = new FfiConverterArray(FfiConverterTypeImagePack);
 
 // FfiConverter for ThreadSubscription | undefined
 const FfiConverterOptionalTypeThreadSubscription = new FfiConverterOptional(FfiConverterTypeThreadSubscription);
@@ -63964,6 +67740,9 @@ const FfiConverterOptionalTypePredecessorRoom = new FfiConverterOptional(FfiConv
 
 // FfiConverter for RoomMemberWithSenderInfo | undefined
 const FfiConverterOptionalTypeRoomMemberWithSenderInfo = new FfiConverterOptional(FfiConverterTypeRoomMemberWithSenderInfo);
+
+// FfiConverter for RequestConfigOverride | undefined
+const FfiConverterOptionalTypeRequestConfigOverride = new FfiConverterOptional(FfiConverterTypeRequestConfigOverride);
 
 // FfiConverter for Array<RoomStateEvent>
 const FfiConverterSequenceTypeRoomStateEvent = new FfiConverterArray(FfiConverterTypeRoomStateEvent);
@@ -64034,12 +67813,6 @@ const FfiConverterSequenceTypeRoomDescription = new FfiConverterArray(FfiConvert
 // FfiConverter for Array<SessionVerificationEmojiLike>
 const FfiConverterSequenceTypeSessionVerificationEmoji = new FfiConverterArray(FfiConverterTypeSessionVerificationEmoji);
 
-// FfiConverter for Array<SpaceFilter>
-const FfiConverterSequenceTypeSpaceFilter = new FfiConverterArray(FfiConverterTypeSpaceFilter);
-
-// FfiConverter for Array<SpaceRoom>
-const FfiConverterSequenceTypeSpaceRoom = new FfiConverterArray(FfiConverterTypeSpaceRoom);
-
 // FfiConverter for AccountManagementAction | undefined
 const FfiConverterOptionalTypeAccountManagementAction = new FfiConverterOptional(FfiConverterTypeAccountManagementAction);
 
@@ -64052,14 +67825,14 @@ const FfiConverterOptionalTypeSyncService = new FfiConverterOptional(FfiConverte
 // FfiConverter for ContentScannerLike | undefined
 const FfiConverterOptionalTypeContentScanner = new FfiConverterOptional(FfiConverterTypeContentScanner);
 
-// FfiConverter for AuthData | undefined
-const FfiConverterOptionalTypeAuthData = new FfiConverterOptional(FfiConverterTypeAuthData);
-
 // FfiConverter for Array<RtcTransport>
 const FfiConverterSequenceTypeRtcTransport = new FfiConverterArray(FfiConverterTypeRtcTransport);
 
 // FfiConverter for Array<RtcTransport> | undefined
 const FfiConverterOptionalSequenceTypeRtcTransport = new FfiConverterOptional(FfiConverterSequenceTypeRtcTransport);
+
+// FfiConverter for SecretStorageKeyLike | undefined
+const FfiConverterOptionalTypeSecretStorageKey = new FfiConverterOptional(FfiConverterTypeSecretStorageKey);
 
 // FfiConverter for IdentityResetHandleLike | undefined
 const FfiConverterOptionalTypeIdentityResetHandle = new FfiConverterOptional(FfiConverterTypeIdentityResetHandle);
@@ -64073,8 +67846,17 @@ const FfiConverterOptionalTypeBackupSteadyStateListener = new FfiConverterOption
 // FfiConverter for MediaPreviewConfig | undefined
 const FfiConverterOptionalTypeMediaPreviewConfig = new FfiConverterOptional(FfiConverterTypeMediaPreviewConfig);
 
+// FfiConverter for RetentionConfiguration | undefined
+const FfiConverterOptionalTypeRetentionConfiguration = new FfiConverterOptional(FfiConverterTypeRetentionConfiguration);
+
+// FfiConverter for ArrayBuffer | undefined
+const FfiConverterOptionalBytes = new FfiConverterOptional(FfiConverterArrayBuffer);
+
 // FfiConverter for RoomLike | undefined
 const FfiConverterOptionalTypeRoom = new FfiConverterOptional(FfiConverterTypeRoom);
+
+// FfiConverter for ProgressWatcher | undefined
+const FfiConverterOptionalTypeProgressWatcher = new FfiConverterOptional(FfiConverterTypeProgressWatcher);
 
 // FfiConverter for NotificationSettingsDelegate | undefined
 const FfiConverterOptionalTypeNotificationSettingsDelegate = new FfiConverterOptional(FfiConverterTypeNotificationSettingsDelegate);
@@ -64106,32 +67888,14 @@ const FfiConverterOptionalTypeClientDelegate = new FfiConverterOptional(FfiConve
 // FfiConverter for TaskHandleLike | undefined
 const FfiConverterOptionalTypeTaskHandle = new FfiConverterOptional(FfiConverterTypeTaskHandle);
 
-// FfiConverter for SpaceRoom | undefined
-const FfiConverterOptionalTypeSpaceRoom = new FfiConverterOptional(FfiConverterTypeSpaceRoom);
-
-// FfiConverter for Array<LeaveSpaceRoom>
-const FfiConverterSequenceTypeLeaveSpaceRoom = new FfiConverterArray(FfiConverterTypeLeaveSpaceRoom);
-
-// FfiConverter for Array<SpaceListUpdate>
-const FfiConverterSequenceTypeSpaceListUpdate = new FfiConverterArray(FfiConverterTypeSpaceListUpdate);
-
-// FfiConverter for Array<SpaceFilterUpdate>
-const FfiConverterSequenceTypeSpaceFilterUpdate = new FfiConverterArray(FfiConverterTypeSpaceFilterUpdate);
-
 // FfiConverter for DuplicateOneTimeKeyErrorMessage | undefined
 const FfiConverterOptionalTypeDuplicateOneTimeKeyErrorMessage = new FfiConverterOptional(FfiConverterTypeDuplicateOneTimeKeyErrorMessage);
 
 // FfiConverter for TileServerInfo | undefined
 const FfiConverterOptionalTypeTileServerInfo = new FfiConverterOptional(FfiConverterTypeTileServerInfo);
 
-// FfiConverter for ProgressWatcher | undefined
-const FfiConverterOptionalTypeProgressWatcher = new FfiConverterOptional(FfiConverterTypeProgressWatcher);
-
 // FfiConverter for OAuthPrompt | undefined
 const FfiConverterOptionalTypeOAuthPrompt = new FfiConverterOptional(FfiConverterTypeOAuthPrompt);
-
-// FfiConverter for Array<ArrayBuffer>
-const FfiConverterSequenceBytes = new FfiConverterArray(FfiConverterArrayBuffer);
 
 // FfiConverter for MatrixEntity | undefined
 const FfiConverterOptionalTypeMatrixEntity = new FfiConverterOptional(FfiConverterTypeMatrixEntity);
@@ -64185,11 +67949,17 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_func_make_widget_driver() !== 16495) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_func_make_widget_driver");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_func_matrix_room_alias_permalink() !== 33207) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_func_matrix_room_alias_permalink");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_func_matrix_to_room_alias_permalink() !== 4370) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_func_matrix_to_room_alias_permalink");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_func_matrix_to_user_permalink() !== 8284) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_func_matrix_to_user_permalink");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_func_matrix_user_permalink() !== 54055) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_func_matrix_user_permalink");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_func_message_event_content_from_html() !== 47401) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_func_message_event_content_from_html");
@@ -64257,7 +68027,13 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_can_deactivate_account() !== 11257) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_can_deactivate_account");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_clear_caches() !== 11309) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_check_qr_grant_login_support() !== 13575) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_check_qr_grant_login_support");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_check_qr_login_support() !== 21457) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_check_qr_login_support");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_clear_caches() !== 57681) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_clear_caches");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_clear_user_status() !== 2903) {
@@ -64269,10 +68045,10 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_create_room() !== 12931) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_create_room");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_custom_login_with_jwt() !== 53586) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_custom_login_with_jwt() !== 36556) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_custom_login_with_jwt");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_deactivate_account() !== 38398) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_deactivate_account() !== 24614) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_deactivate_account");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_delete_pusher() !== 20472) {
@@ -64281,10 +68057,10 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_device_id() !== 63337) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_device_id");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_disable_well_known_lookup() !== 45272) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_disable_well_known_lookup() !== 50636) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_disable_well_known_lookup");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_discover_rtc_transports() !== 48926) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_discover_rtc_transports() !== 43424) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_discover_rtc_transports");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_display_name() !== 20054) {
@@ -64305,6 +68081,18 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_fetch_media_preview_config() !== 53942) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_fetch_media_preview_config");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_fetch_presence() !== 22330) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_fetch_presence");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_fetch_retention_configuration() !== 8358) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_fetch_retention_configuration");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_cached_media_content() !== 13649) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_cached_media_content");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_cached_media_thumbnail() !== 21249) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_cached_media_thumbnail");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_dm_room() !== 38531) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_dm_room");
     }
@@ -64314,20 +68102,26 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_invite_avatars_display_policy() !== 9547) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_invite_avatars_display_policy");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_invite_permission() !== 4291) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_invite_permission");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_max_media_upload_size() !== 54634) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_max_media_upload_size");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_media_content() !== 30321) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_media_content() !== 43841) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_media_content");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_media_file() !== 41198) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_media_file() !== 63831) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_media_file");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_media_preview_display_policy() !== 2558) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_media_preview_display_policy");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_media_thumbnail() !== 23704) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_media_thumbnail() !== 12557) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_media_thumbnail");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_mutual_rooms() !== 9136) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_mutual_rooms");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_notification_settings() !== 625) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_notification_settings");
@@ -64353,11 +68147,11 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_store_sizes() !== 47046) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_store_sizes");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_url() !== 46254) {
-        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_url");
-    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_get_url_preview() !== 42727) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_get_url_preview");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_has_encrypted_rooms() !== 65221) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_has_encrypted_rooms");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_homeserver() !== 26707) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_homeserver");
@@ -64374,17 +68168,23 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_ignored_users() !== 57288) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_ignored_users");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_is_livekit_rtc_supported() !== 26302) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_is_livekit_rtc_supported() !== 14471) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_is_livekit_rtc_supported");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_is_login_with_qr_code_supported() !== 14689) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_is_login_with_qr_code_supported() !== 13141) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_is_login_with_qr_code_supported");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_is_mutual_rooms_api_supported() !== 10526) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_is_mutual_rooms_api_supported");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_is_profiles_sliding_sync_extension_supported() !== 59683) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_is_profiles_sliding_sync_extension_supported");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_is_report_room_api_supported() !== 48577) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_is_report_room_api_supported");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_is_report_user_api_supported() !== 11976) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_is_report_user_api_supported");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_is_room_alias_available() !== 50334) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_is_room_alias_available");
@@ -64413,7 +68213,7 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_logout() !== 54411) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_logout");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_mark_all_rooms_as_read() !== 36477) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_mark_all_rooms_as_read() !== 64111) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_mark_all_rooms_as_read");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_new_grant_login_with_qr_code_handler() !== 59558) {
@@ -64434,35 +68234,62 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_observe_room_account_data_event() !== 22353) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_observe_room_account_data_event");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_observe_total_unread_notifications() !== 32386) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_observe_total_unread_notifications");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_optimize_stores() !== 53467) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_optimize_stores");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_pause() !== 23432) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_pause");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_axion_only_room() !== 62926) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_axion_only_room");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room() !== 33884) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room_with() !== 49673) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room_with");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_device_group() !== 35223) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_device_group");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable() !== 51723) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_mls() !== 24650) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_mls");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_room() !== 51996) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_room");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_restore_rooms() !== 54284) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_restore_rooms");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync() !== 63262) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_resync");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_commits() !== 29590) {
-        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_commits");
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_rotate_leaf() !== 52131) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_rotate_leaf");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms() !== 52297) {
-        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_epoch_interval_ms");
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_arbiter_rooms() !== 29573) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_arbiter_rooms");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_pusher() !== 28989) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_set_pusher");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_share_leaf() !== 57225) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_share_leaf");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_register_notification_handler() !== 39155) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_register_notification_handler");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_remove_avatar() !== 12536) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_remove_avatar");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_report_user() !== 53992) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_report_user");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_request_openid_token() !== 19654) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_request_openid_token");
@@ -64485,6 +68312,9 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_resume() !== 51366) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_resume");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_retention_configuration() !== 4682) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_retention_configuration");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_room_alias_exists() !== 5713) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_room_alias_exists");
     }
@@ -64494,7 +68324,13 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_rooms() !== 57092) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_rooms");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_run_search_backfill() !== 15363) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_rtc_livekit_delegate_delayed_leave() !== 47555) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_rtc_livekit_delegate_delayed_leave");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_rtc_livekit_get_token() !== 14544) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_rtc_livekit_get_token");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_run_search_backfill() !== 36386) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_run_search_backfill");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_search_users() !== 23484) {
@@ -64529,6 +68365,9 @@ function uniffiEnsureInitialized() {
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_set_invite_avatars_display_policy() !== 57486) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_set_invite_avatars_display_policy");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_set_invite_permission() !== 57210) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_set_invite_permission");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_set_media_preview_display_policy() !== 27881) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_set_media_preview_display_policy");
@@ -64565,6 +68404,9 @@ function uniffiEnsureInitialized() {
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_subscribe_to_ignored_users() !== 10184) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_subscribe_to_ignored_users");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_subscribe_to_invite_permission() !== 5093) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_subscribe_to_invite_permission");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_subscribe_to_media_preview_config() !== 11612) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_subscribe_to_media_preview_config");
@@ -64605,13 +68447,16 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_unignore_user() !== 2582) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_unignore_user");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_update_delayed_event() !== 33552) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_update_delayed_event");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_upload_avatar() !== 14839) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_upload_avatar");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_upload_media() !== 19621) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_upload_media");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_url_for_oauth() !== 19504) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_url_for_oauth() !== 15555) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_url_for_oauth");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_user_id() !== 11375) {
@@ -64622,9 +68467,6 @@ function uniffiEnsureInitialized() {
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_constructor_clientbuilder_new() !== 40475) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_constructor_clientbuilder_new");
-    }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_add_root_certificates() !== 60910) {
-        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_add_root_certificates");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_auto_enable_backups() !== 19978) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_auto_enable_backups");
@@ -64647,12 +68489,6 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_disable_automatic_token_refresh() !== 60164) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_disable_automatic_token_refresh");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_disable_built_in_root_certificates() !== 34380) {
-        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_disable_built_in_root_certificates");
-    }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_disable_ssl_verification() !== 17095) {
-        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_disable_ssl_verification");
-    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_disable_well_known_lookup() !== 21661) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_disable_well_known_lookup");
     }
@@ -64674,9 +68510,6 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_indexeddb_store() !== 9916) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_indexeddb_store");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_proxy() !== 56894) {
-        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_proxy");
-    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_request_config() !== 41133) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_request_config");
     }
@@ -64686,7 +68519,7 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_server_name() !== 50969) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_server_name");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_server_name_from_user_id() !== 425) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_server_name_from_user_id() !== 9335) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_server_name_from_user_id");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_server_name_or_homeserver_url() !== 50246) {
@@ -64698,14 +68531,11 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_sliding_sync_version_builder() !== 39928) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_sliding_sync_version_builder");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_system_is_memory_constrained() !== 26793) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_system_is_memory_constrained() !== 46068) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_system_is_memory_constrained");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_threads_enabled() !== 10698) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_threads_enabled");
-    }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_user_agent() !== 31638) {
-        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_user_agent");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_constructor_contentscanner_new() !== 43408) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_constructor_contentscanner_new");
@@ -64728,7 +68558,7 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_backup_state_listener() !== 14813) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_encryption_backup_state_listener");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_create_dehydrated_device() !== 21795) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_create_dehydrated_device() !== 38051) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_encryption_create_dehydrated_device");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_curve25519_key() !== 25462) {
@@ -64749,11 +68579,17 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_enable_backups() !== 61920) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_encryption_enable_backups");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_enable_recovery() !== 2033) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_enable_recovery() !== 14956) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_encryption_enable_recovery");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_has_devices_to_verify_against() !== 50754) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_export_room_keys() !== 24679) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_encryption_export_room_keys");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_has_devices_to_verify_against() !== 33386) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_encryption_has_devices_to_verify_against");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_import_room_keys() !== 32825) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_encryption_import_room_keys");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_import_secrets_bundle() !== 22967) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_encryption_import_secrets_bundle");
@@ -64788,7 +68624,7 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_reset_recovery_key() !== 15954) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_encryption_reset_recovery_key");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_start_dehydrated_devices() !== 14479) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_start_dehydrated_devices() !== 30916) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_encryption_start_dehydrated_devices");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_stop_dehydrated_devices() !== 21542) {
@@ -64809,11 +68645,17 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_encryption_wait_for_e2ee_initialization_tasks() !== 23168) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_encryption_wait_for_e2ee_initialization_tasks");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_grantloginwithqrcodehandler_generate() !== 28665) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_grantloginwithqrcodehandler_generate() !== 29631) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_grantloginwithqrcodehandler_generate");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_grantloginwithqrcodehandler_scan() !== 37215) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_grantloginwithqrcodehandler_scan() !== 58269) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_grantloginwithqrcodehandler_scan");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_grantloginwithqrcodetask_cancel() !== 48419) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_grantloginwithqrcodetask_cancel");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_grantloginwithqrcodetask_wait() !== 13704) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_grantloginwithqrcodetask_wait");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_homeservercapabilities_can_change_avatar() !== 42689) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_homeservercapabilities_can_change_avatar");
@@ -64863,7 +68705,7 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_identityresethandle_cancel() !== 14034) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_identityresethandle_cancel");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_identityresethandle_reset() !== 25202) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_identityresethandle_reset() !== 4119) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_identityresethandle_reset");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_inreplytodetails_event() !== 52000) {
@@ -64914,11 +68756,17 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_livelocationsobserver_subscribe() !== 45790) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_livelocationsobserver_subscribe");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_loginwithqrcodehandler_generate() !== 31154) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_loginwithqrcodehandler_generate() !== 46729) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_loginwithqrcodehandler_generate");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_loginwithqrcodehandler_scan() !== 58062) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_loginwithqrcodehandler_scan() !== 25416) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_loginwithqrcodehandler_scan");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_loginwithqrcodetask_cancel() !== 21247) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_loginwithqrcodetask_cancel");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_loginwithqrcodetask_wait() !== 37816) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_loginwithqrcodetask_wait");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_mediafilehandle_path() !== 42046) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_mediafilehandle_path");
@@ -65067,6 +68915,9 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_apply_power_level_changes() !== 56335) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_apply_power_level_changes");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_available_image_packs() !== 64696) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_available_image_packs");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_avatar_url() !== 4697) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_avatar_url");
     }
@@ -65190,6 +69041,12 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_mark_as_read() !== 38075) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_mark_as_read");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_matrix_event_permalink() !== 30154) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_matrix_event_permalink");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_matrix_permalink() !== 64588) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_matrix_permalink");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_matrix_to_event_permalink() !== 30684) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_matrix_to_event_permalink");
     }
@@ -65250,8 +69107,8 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_reset_power_levels() !== 32610) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_reset_power_levels");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_room_events_debug_string() !== 35772) {
-        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_room_events_debug_string");
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_room_image_packs() !== 532) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_room_image_packs");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_room_info() !== 62185) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_room_info");
@@ -65259,16 +69116,22 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_save_composer_draft() !== 42915) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_save_composer_draft");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_send_delayed_event() !== 63515) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_send_delayed_event");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_send_delayed_state_event() !== 37207) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_send_delayed_state_event");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_send_live_location() !== 42045) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_send_live_location");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_send_raw() !== 35184) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_send_raw() !== 54916) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_send_raw");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_send_single_receipt() !== 34024) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_send_single_receipt() !== 63324) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_send_single_receipt");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_send_state_event_raw() !== 47917) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_send_state_event_raw() !== 55547) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_send_state_event_raw");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_set_is_favourite() !== 1289) {
@@ -65304,11 +69167,20 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_call_decline_events() !== 12494) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_call_decline_events");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_effective_retention() !== 13068) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_effective_retention");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_identity_status_changes() !== 49969) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_identity_status_changes");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_knock_requests() !== 2463) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_knock_requests");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_members_changes() !== 37885) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_members_changes");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_message_like_events() !== 52086) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_message_like_events");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_room_info_updates() !== 32254) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_room_info_updates");
@@ -65513,6 +69385,15 @@ function uniffiEnsureInitialized() {
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_roompreview_own_membership_details() !== 16335) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_roompreview_own_membership_details");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_constructor_secretstoragekey_new() !== 34879) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_constructor_secretstoragekey_new");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_constructor_secretstoragekey_new_from_passphrase() !== 46643) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_constructor_secretstoragekey_new_from_passphrase");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_secretstoragekey_to_base58() !== 20057) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_secretstoragekey_to_base58");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_constructor_secretsbundlewithuserid_from_str() !== 28891) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_constructor_secretsbundlewithuserid_from_str");
@@ -65751,6 +69632,9 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_timeline_fetch_members() !== 22294) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_timeline_fetch_members");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_timeline_fully_read_event_id() !== 28884) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_timeline_fully_read_event_id");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_timeline_get_event_timeline_item_by_event_id() !== 61141) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_timeline_get_event_timeline_item_by_event_id");
     }
@@ -65808,6 +69692,9 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_timeline_send_reply() !== 30235) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_timeline_send_reply");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_timeline_send_sticker() !== 14137) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_timeline_send_sticker");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_timeline_send_video() !== 51811) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_timeline_send_video");
     }
@@ -65819,6 +69706,9 @@ function uniffiEnsureInitialized() {
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_timeline_subscribe_to_back_pagination_status() !== 27990) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_timeline_subscribe_to_back_pagination_status");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_timeline_subscribe_to_fully_read_event_id() !== 11489) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_timeline_subscribe_to_fully_read_event_id");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_timeline_toggle_reaction() !== 42673) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_timeline_toggle_reaction");
@@ -65893,10 +69783,18 @@ function uniffiEnsureInitialized() {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_widgetdriverhandle_send");
     }
 
+    uniffiCallbackInterfaceSpaceRoomListPaginationStateListener.register();
+    uniffiCallbackInterfaceSpaceRoomListEntriesListener.register();
+    uniffiCallbackInterfaceSpaceRoomListSpaceListener.register();
+    uniffiCallbackInterfaceSpaceServiceSpaceFiltersListener.register();
+    uniffiCallbackInterfaceSpaceServiceJoinedSpacesListener.register();
     uniffiCallbackInterfaceLiveLocationsListener.register();
     uniffiCallbackInterfaceCallDeclineListener.register();
+    uniffiCallbackInterfaceEffectiveRetentionListener.register();
     uniffiCallbackInterfaceIdentityStatusChangeListener.register();
     uniffiCallbackInterfaceKnockRequestsListener.register();
+    uniffiCallbackInterfaceRoomMembersChangesListener.register();
+    uniffiCallbackInterfaceRoomMessageLikeEventsListener.register();
     uniffiCallbackInterfaceRoomInfoListener.register();
     uniffiCallbackInterfaceSendQueueListener.register();
     uniffiCallbackInterfaceRoomStateEventsListener.register();
@@ -65905,6 +69803,7 @@ function uniffiEnsureInitialized() {
     uniffiCallbackInterfaceThreadListPaginationStateListener.register();
     uniffiCallbackInterfaceTimelineListener.register();
     uniffiCallbackInterfacePaginationStatusListener.register();
+    uniffiCallbackInterfaceFullyReadEventIdListener.register();
     uniffiCallbackInterfaceWidgetCapabilitiesProvider.register();
     uniffiCallbackInterfaceRoomListEntriesListener.register();
     uniffiCallbackInterfaceRoomListLoadingStateListener.register();
@@ -65917,6 +69816,7 @@ function uniffiEnsureInitialized() {
     uniffiCallbackInterfaceRecoveryStateListener.register();
     uniffiCallbackInterfaceVerificationStateListener.register();
     uniffiCallbackInterfaceBackupSteadyStateListener.register();
+    uniffiCallbackInterfaceProgressWatcher.register();
     uniffiCallbackInterfaceNotificationSettingsDelegate.register();
     uniffiCallbackInterfaceSessionVerificationControllerDelegate.register();
     uniffiCallbackInterfaceGrantGeneratedQrLoginProgressListener.register();
@@ -65925,25 +69825,21 @@ function uniffiEnsureInitialized() {
     uniffiCallbackInterfaceQrLoginProgressListener.register();
     uniffiCallbackInterfaceAccountDataListener.register();
     uniffiCallbackInterfaceRoomAccountDataListener.register();
+    uniffiCallbackInterfaceTotalUnreadNotificationsListener.register();
     uniffiCallbackInterfaceSyncNotificationListener.register();
     uniffiCallbackInterfaceRoomDirectorySearchEntriesListener.register();
     uniffiCallbackInterfaceClientDelegate.register();
     uniffiCallbackInterfaceUnableToDecryptDelegate.register();
-    uniffiCallbackInterfaceSpaceRoomListPaginationStateListener.register();
-    uniffiCallbackInterfaceSpaceRoomListEntriesListener.register();
-    uniffiCallbackInterfaceSpaceRoomListSpaceListener.register();
-    uniffiCallbackInterfaceSpaceServiceSpaceFiltersListener.register();
-    uniffiCallbackInterfaceSpaceServiceJoinedSpacesListener.register();
     uniffiCallbackInterfaceToDeviceMessageListener.register();
     uniffiCallbackInterfaceDuplicateKeyUploadErrorListener.register();
     uniffiCallbackInterfaceIgnoredUsersListener.register();
+    uniffiCallbackInterfaceInvitePermissionListener.register();
     uniffiCallbackInterfaceMediaPreviewConfigListener.register();
     uniffiCallbackInterfaceBeaconInfoListener.register();
     uniffiCallbackInterfaceProfileListener.register();
     uniffiCallbackInterfaceSendQueueRoomErrorListener.register();
     uniffiCallbackInterfaceSendQueueRoomUpdateListener.register();
     uniffiCallbackInterfaceSyncListenerV2.register();
-    uniffiCallbackInterfaceProgressWatcher.register();
     uniffiCallbackInterfaceClientSessionDelegate.register();
     }
 
@@ -65986,6 +69882,7 @@ export default Object.freeze({
     FfiConverterTypeDateDividerMode,
     FfiConverterTypeDehydratedDeviceError,
     FfiConverterTypeDehydratedDeviceEvent,
+    FfiConverterTypeDelayedEventUpdateAction,
     FfiConverterTypeDetectedSecretsBundle,
     FfiConverterTypeDraftAttachment,
     FfiConverterTypeDuplicateOneTimeKeyErrorMessage,
@@ -66012,6 +69909,7 @@ export default Object.freeze({
     FfiConverterTypeGeneratedQrLoginProgress,
     FfiConverterTypeGrantGeneratedQrLoginProgress,
     FfiConverterTypeGrantLoginWithQrCodeHandler,
+    FfiConverterTypeGrantLoginWithQrCodeTask,
     FfiConverterTypeGrantQrLoginProgress,
     FfiConverterTypeHistoryVisibility,
     FfiConverterTypeHomeserverCapabilities,
@@ -66024,10 +69922,14 @@ export default Object.freeze({
     FfiConverterTypeIgnoredUser,
     FfiConverterTypeImageInfo,
     FfiConverterTypeImageMessageContent,
+    FfiConverterTypeImagePack,
+    FfiConverterTypeImagePackImage,
     FfiConverterTypeInReplyToDetails,
     FfiConverterTypeIncludeThreads,
     FfiConverterTypeIndexedDbStoreBuilder,
     FfiConverterTypeInviteAvatars,
+    FfiConverterTypeInvitePermissionAction,
+    FfiConverterTypeInvitePermissionState,
     FfiConverterTypeJoinRule,
     FfiConverterTypeJsonValue,
     FfiConverterTypeKeyDerivationAlgorithm,
@@ -66047,6 +69949,7 @@ export default Object.freeze({
     FfiConverterTypeLocationContent,
     FfiConverterTypeLogLevel,
     FfiConverterTypeLoginWithQrCodeHandler,
+    FfiConverterTypeLoginWithQrCodeTask,
     FfiConverterTypeMatrixEntity,
     FfiConverterTypeMatrixId,
     FfiConverterTypeMediaFileHandle,
@@ -66065,6 +69968,7 @@ export default Object.freeze({
     FfiConverterTypeMessageType,
     FfiConverterTypeMsgLikeContent,
     FfiConverterTypeMsgLikeKind,
+    FfiConverterTypeMutualRooms,
     FfiConverterTypeNoticeMessageContent,
     FfiConverterTypeNotificationClient,
     FfiConverterTypeNotificationClientTimeouts,
@@ -66101,6 +70005,7 @@ export default Object.freeze({
     FfiConverterTypePowerLevelChanges,
     FfiConverterTypePowerLevels,
     FfiConverterTypePredecessorRoom,
+    FfiConverterTypePresenceInfo,
     FfiConverterTypePresenceState,
     FfiConverterTypeProfileDetails,
     FfiConverterTypePublicRoomJoinRule,
@@ -66121,7 +70026,11 @@ export default Object.freeze({
     FfiConverterTypeRecoveryState,
     FfiConverterTypeRelationType,
     FfiConverterTypeRequestConfig,
+    FfiConverterTypeRequestConfigOverride,
     FfiConverterTypeResolvedRoomAlias,
+    FfiConverterTypeRetentionConfiguration,
+    FfiConverterTypeRetentionLifetimeLimits,
+    FfiConverterTypeRetentionLimits,
     FfiConverterTypeRoom,
     FfiConverterTypeRoomAccountDataEvent,
     FfiConverterTypeRoomDescription,
@@ -66131,6 +70040,7 @@ export default Object.freeze({
     FfiConverterTypeRoomHero,
     FfiConverterTypeRoomHistoryVisibility,
     FfiConverterTypeRoomInfo,
+    FfiConverterTypeRoomKeyImportSummary,
     FfiConverterTypeRoomList,
     FfiConverterTypeRoomListDynamicEntriesController,
     FfiConverterTypeRoomListEntriesDynamicFilterKind,
@@ -66148,6 +70058,7 @@ export default Object.freeze({
     FfiConverterTypeRoomMembersIterator,
     FfiConverterTypeRoomMessageEventContentWithoutRelation,
     FfiConverterTypeRoomMessageEventMessageType,
+    FfiConverterTypeRoomMessageLikeEvent,
     FfiConverterTypeRoomNotificationMode,
     FfiConverterTypeRoomNotificationSettings,
     FfiConverterTypeRoomPowerLevels,
@@ -66155,6 +70066,7 @@ export default Object.freeze({
     FfiConverterTypeRoomPreset,
     FfiConverterTypeRoomPreview,
     FfiConverterTypeRoomPreviewInfo,
+    FfiConverterTypeRoomRetentionPolicy,
     FfiConverterTypeRoomSendQueueUpdate,
     FfiConverterTypeRoomStateEvent,
     FfiConverterTypeRoomType,
@@ -66167,6 +70079,7 @@ export default Object.freeze({
     FfiConverterTypeRuleset,
     FfiConverterTypeSearchUsersResults,
     FfiConverterTypeSecretStorageEncryptionAlgorithm,
+    FfiConverterTypeSecretStorageKey,
     FfiConverterTypeSecretStorageV1AesHmacSha2Properties,
     FfiConverterTypeSecretsBundleWithUserId,
     FfiConverterTypeSendAttachmentJoinHandle,
@@ -66231,6 +70144,7 @@ export default Object.freeze({
     FfiConverterTypeTracingFileConfiguration,
     FfiConverterTypeTransmissionProgress,
     FfiConverterTypeTweak,
+    FfiConverterTypeUiaaCrossSigningResetInfo,
     FfiConverterTypeUnableToDecryptInfo,
     FfiConverterTypeUnreadNotificationsCount,
     FfiConverterTypeUnstableAudioDetailsContent,

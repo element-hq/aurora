@@ -617,7 +617,7 @@ export enum QrCodeCreationError_Tags {
  */
 export const QrCodeCreationError = (() => {
     /**
-     * The base URL of the homeserver needs to be at most [`u16::MAX`] bytes
+     * The base URL of the homeserver needs to be at most [`u8::MAX`] bytes
      * long, otherwise it doesn't fit into the QR code.
      */
     class TooLongBaseUrl extends UniffiError {
@@ -645,7 +645,7 @@ export const QrCodeCreationError = (() => {
         }
     }
     /**
-     * The rendezvous ID of the channel needs to be at most [`u16::MAX`] bytes
+     * The rendezvous ID of the channel needs to be at most [`u8::MAX`] bytes
      * long, otherwise it doesn't fit into the QR code.
      */
     class TooLongRendezvousId extends UniffiError {
@@ -899,7 +899,11 @@ export enum UtdCause {
      *
      * Expected message to user: "You need to verify this device".
      */
-    HistoricalMessageAndDeviceIsUnverified
+    HistoricalMessageAndDeviceIsUnverified,
+    /**
+     * This event is malformed in some way.
+     */
+    Malformed
 }
 
 const FfiConverterTypeUtdCause = (() => {
@@ -916,6 +920,7 @@ const FfiConverterTypeUtdCause = (() => {
                 case 7: return UtdCause.WithheldForUnverifiedOrInsecureDevice;
                 case 8: return UtdCause.WithheldBySender;
                 case 9: return UtdCause.HistoricalMessageAndDeviceIsUnverified;
+                case 10: return UtdCause.Malformed;
                 default: throw new UniffiInternalError.UnexpectedEnumCase();
             }
         }
@@ -930,6 +935,7 @@ const FfiConverterTypeUtdCause = (() => {
                 case UtdCause.WithheldForUnverifiedOrInsecureDevice: return c.writeI32(7);
                 case UtdCause.WithheldBySender: return c.writeI32(8);
                 case UtdCause.HistoricalMessageAndDeviceIsUnverified: return c.writeI32(9);
+                case UtdCause.Malformed: return c.writeI32(10);
             }
         }
         allocationSize(value: TypeName): number {

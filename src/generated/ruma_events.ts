@@ -12999,6 +12999,7 @@ export enum ToDeviceEventType_Tags {
     RoomEncrypted = "RoomEncrypted",
     SecretRequest = "SecretRequest",
     SecretSend = "SecretSend",
+    SecretPush = "SecretPush",
     Custom = "Custom"
 }
 /**
@@ -14132,6 +14133,76 @@ export const ToDeviceEventType = (() => {
 
     }
 
+    type SecretPush__interface = {
+        tag: ToDeviceEventType_Tags.SecretPush
+    };
+    /**
+     * m.secret.push
+     *
+     * This variant uses the unstable type `io.element.msc4385.secret.push`.
+     *
+     * This variant can also be deserialized from the `m.secret.push` type.
+     */
+    class SecretPush_ extends UniffiEnum implements SecretPush__interface {
+        /**
+         * @private
+         * This field is private and should not be used, use `tag` instead.
+         */
+        readonly [uniffiTypeNameSymbol] = "ToDeviceEventType";
+        readonly tag = ToDeviceEventType_Tags.SecretPush;
+        constructor() {
+            super("ToDeviceEventType", "SecretPush");
+        }
+
+        static new(): SecretPush_ {
+            return new SecretPush_();
+        }
+
+        static instanceOf(obj: any): obj is SecretPush_ {
+            return obj.tag === ToDeviceEventType_Tags.SecretPush;
+        }
+        toString(): string { const self_ = this as unknown as ToDeviceEventType;
+            
+    const __rb: Uint8Array = uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_ruma_events_fn_method_todeviceeventtype_uniffi_trait_display(
+                FfiConverterTypeToDeviceEventType.lower(self_, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+    try {
+        return FfiConverterString.lift(__rb);
+    } finally {
+        nativeModule().rustbuffer_free(__rb);
+    }
+        }
+        equals(other: ToDeviceEventType): boolean { const self_ = this as unknown as ToDeviceEventType;
+            
+    return FfiConverterBool.lift(uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_ruma_events_fn_method_todeviceeventtype_uniffi_trait_eq_eq(
+                FfiConverterTypeToDeviceEventType.lower(self_, nativeModule().rustbuffer_alloc),
+        FfiConverterTypeToDeviceEventType.lower(other, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    ));
+        }
+        hashCode(): bigint { const self_ = this as unknown as ToDeviceEventType;
+            
+    return FfiConverterUInt64.lift(uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_ruma_events_fn_method_todeviceeventtype_uniffi_trait_hash(
+                FfiConverterTypeToDeviceEventType.lower(self_, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    ));
+        }
+
+    }
+
     type Custom__interface = {
         tag: ToDeviceEventType_Tags.Custom;
         inner: 
@@ -14231,6 +14302,7 @@ Readonly<
   RoomEncrypted: RoomEncrypted_, 
   SecretRequest: SecretRequest_, 
   SecretSend: SecretSend_, 
+  SecretPush: SecretPush_, 
   Custom: Custom_
     });
 
@@ -14243,7 +14315,7 @@ Readonly<
  * documented variant here, use its string representation, obtained through `.to_string()`.
  */
 export type ToDeviceEventType = InstanceType<
-    typeof ToDeviceEventType['Dummy' | 'RoomKey' | 'RoomKeyBundle' | 'RoomKeyRequest' | 'RoomKeyWithheld' | 'ForwardedRoomKey' | 'KeyVerificationRequest' | 'KeyVerificationReady' | 'KeyVerificationStart' | 'KeyVerificationCancel' | 'KeyVerificationAccept' | 'KeyVerificationKey' | 'KeyVerificationMac' | 'KeyVerificationDone' | 'RoomEncrypted' | 'SecretRequest' | 'SecretSend' | 'Custom']
+    typeof ToDeviceEventType['Dummy' | 'RoomKey' | 'RoomKeyBundle' | 'RoomKeyRequest' | 'RoomKeyWithheld' | 'ForwardedRoomKey' | 'KeyVerificationRequest' | 'KeyVerificationReady' | 'KeyVerificationStart' | 'KeyVerificationCancel' | 'KeyVerificationAccept' | 'KeyVerificationKey' | 'KeyVerificationMac' | 'KeyVerificationDone' | 'RoomEncrypted' | 'SecretRequest' | 'SecretSend' | 'SecretPush' | 'Custom']
 >;
 
 // FfiConverter for enum ToDeviceEventType
@@ -14269,7 +14341,8 @@ const FfiConverterTypeToDeviceEventType = (() => {
                 case 15: return new ToDeviceEventType.RoomEncrypted();
                 case 16: return new ToDeviceEventType.SecretRequest();
                 case 17: return new ToDeviceEventType.SecretSend();
-                case 18: return new ToDeviceEventType.Custom(FfiConverterTypePrivOwnedStr.readFromCursor(c));
+                case 18: return new ToDeviceEventType.SecretPush();
+                case 19: return new ToDeviceEventType.Custom(FfiConverterTypePrivOwnedStr.readFromCursor(c));
                 default: throw new UniffiInternalError.UnexpectedEnumCase();
             }
         }
@@ -14343,8 +14416,12 @@ const FfiConverterTypeToDeviceEventType = (() => {
                     c.writeI32(17);
                     return;
                 }
-                case ToDeviceEventType_Tags.Custom: {
+                case ToDeviceEventType_Tags.SecretPush: {
                     c.writeI32(18);
+                    return;
+                }
+                case ToDeviceEventType_Tags.Custom: {
+                    c.writeI32(19);
                     const inner = value.inner;
                     FfiConverterTypePrivOwnedStr.writeIntoCursor(inner[0], c);
                     return;
@@ -14405,6 +14482,9 @@ const FfiConverterTypeToDeviceEventType = (() => {
                     return 4;
                 }
                 case ToDeviceEventType_Tags.SecretSend: {
+                    return 4;
+                }
+                case ToDeviceEventType_Tags.SecretPush: {
                     return 4;
                 }
                 case ToDeviceEventType_Tags.Custom: {
