@@ -157,7 +157,7 @@ async function boot(setStatusRaw: (s: string) => void): Promise<{ client: Client
         if (RoomListLoadingState.Loaded.instanceOf(state)) { resolve(); stateStream.cancel(); }
     });
     if (arch !== "lepton") {
-        await crossSign(client).catch((e) => console.warn("cross-signing:", errStr(e)));
+        await crossSign(client).catch((e) => { console.warn("cross-signing:", errStr(e)); window.dispatchEvent(new CustomEvent("rust-error", { detail: `recovery not set up: ${errStr(e)}` })); });
         const resync = () => (anyClient.photonResync as () => Promise<void>)().catch((e) => console.warn(errStr(e)));
         void resync();
         setInterval(resync, 60_000);
@@ -174,14 +174,26 @@ async function boot(setStatusRaw: (s: string) => void): Promise<{ client: Client
  */
 async function crossSign(client: ClientInterface): Promise<void> {
     const enc = client.encryption();
-    for (let i = 0; i < 80 && enc.recoveryState() === RecoveryState.Unknown; i++) await new Promise((r) => setTimeout(r, 250));
-    const state = enc.recoveryState();
-    if (state === RecoveryState.Disabled) {
-        await enc.enableRecovery(false, SecretStorageKey.newFromPassphrase("cyclotron"), { onUpdate: () => {} });
-        console.info("recovery enabled");
-    } else if (enc.verificationState() !== VerificationState.Verified) {
-        await enc.recover("cyclotron");
-        console.info("recovered: device cross-signed");
+    // A few goes: the state may not be known yet on a busy machine, and a
+    // failure here leaves a user who can make no room (no succession key).
+    for (let go = 0; ; go++) {
+        try {
+            for (let i = 0; i < 80 && enc.recoveryState() === RecoveryState.Unknown; i++) await new Promise((r) => setTimeout(r, 250));
+            const state = enc.recoveryState();
+            if (state === RecoveryState.Unknown) throw new Error("recovery state unknown");
+            if (state === RecoveryState.Disabled) {
+                await enc.enableRecovery(false, SecretStorageKey.newFromPassphrase("cyclotron"), { onUpdate: () => {} });
+                console.info("recovery enabled");
+            } else if (enc.verificationState() !== VerificationState.Verified) {
+                await enc.recover("cyclotron");
+                console.info("recovered: device cross-signed");
+            }
+            return;
+        } catch (e) {
+            if (go >= 4) throw e;
+            console.warn("cross-signing, trying again:", errStr(e));
+            await new Promise((r) => setTimeout(r, 3000));
+        }
     }
 }
 
@@ -394,7 +406,7 @@ function Pane() {
                 ))}
                 {joined && <button type="button" onClick={run("leave", () => room!.leave())}>leave</button>}
             </div>
-            {error && <div className="cy_error" title="click to dismiss" onClick={() => setError(undefined)}>{error}</div>}
+            {error && <div className="cy_error" style={{ userSelect: "text", cursor: "text" }}><button style={{ float: "right" }} title="dismiss" onClick={() => setError(undefined)}>×</button>{error}</div>}
             {vm ? <div className="cy_room"><Room vm={vm} /></div> : <div className="cy_empty">{client ? "no room: start one, or wait for an invite" : status === "logged out" ? "logged out" : ""}</div>}
         </div>
     );
