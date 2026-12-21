@@ -34,7 +34,10 @@ export const Client: React.FC<ClientProps> = ({ onAddAccount }) => {
                 </nav>
                 <nav className="mx_RoomList">
                     <RoomListSearch />
-                    <RoomListHeader clientViewModel={clientViewModel} />
+                    <RoomListHeader
+                        clientViewModel={clientViewModel}
+                        roomList={roomListViewModel}
+                    />
                     <RoomListView vm={roomListViewModel} />
                 </nav>
                 {roomViewModel ? (

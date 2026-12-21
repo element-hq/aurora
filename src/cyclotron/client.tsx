@@ -33,7 +33,9 @@ import {
     type RoomInterface,
     type Session,
 } from "../index.web";
-import { useViewModel } from "@element-hq/web-shared-components";
+import { I18nContext, useViewModel } from "@element-hq/web-shared-components";
+import { TooltipProvider } from "@vector-im/compound-web";
+import { createI18nApi } from "../utils/i18nApi";
 import MemberListView from "../MemberList/MemberListView";
 import { RoomViewModel } from "../Room/RoomViewModel";
 import { Composer } from "../Timeline/Composer";
@@ -253,12 +255,12 @@ async function members(room: RoomInterface) {
 }
 
 /** Aurora's room view without its header: the pane's bar already names the room. */
-function Room({ vm }: { vm: RoomViewModel }) {
+function Room({ vm, client }: { vm: RoomViewModel; client: ClientInterface }) {
     const { timelineViewModel, memberListViewModel, invited } = useViewModel(vm);
     return (
         <>
             <main className="mx_MainPanel">
-                <Timeline timelineViewModel={timelineViewModel} />
+                <Timeline timelineViewModel={timelineViewModel} client={client} />
                 {invited ? (
                     <div className="mx_InviteBanner">
                         Invited. <button type="button" onClick={() => void vm.join()}>Accept invite</button>
@@ -267,7 +269,7 @@ function Room({ vm }: { vm: RoomViewModel }) {
                     <Composer timelineViewModel={timelineViewModel} />
                 )}
             </main>
-            <MemberListView vm={memberListViewModel} />
+            <MemberListView vm={memberListViewModel} client={client} />
         </>
     );
 }
@@ -331,7 +333,7 @@ function Pane() {
                     vm?.dispose?.();
                     setRoom(r);
                     setRoomKey(key);
-                    setVm(r ? new RoomViewModel({ room: r }) : undefined);
+                    setVm(r ? new RoomViewModel({ room: r, client }) : undefined);
                 }
                 let ms: { userId: string; membership: string }[] = [];
                 let exported: { dag?: unknown; mls?: unknown } = {};
@@ -414,7 +416,7 @@ function Pane() {
                 {joined && <button type="button" onClick={run("leave", () => room!.leave())}>leave</button>}
             </div>
             {error && <div className="cy_error" style={{ userSelect: "text", cursor: "text" }}><button style={{ float: "right" }} title="dismiss" onClick={() => setError(undefined)}>×</button>{error}</div>}
-            {vm ? <div className="cy_room"><Room vm={vm} /></div> : <div className="cy_empty">{client ? "no room: start one, or wait for an invite" : status === "logged out" ? "logged out" : ""}</div>}
+            {vm && client ? <div className="cy_room"><Room vm={vm} client={client} /></div> : <div className="cy_empty">{client ? "no room: start one, or wait for an invite" : status === "logged out" ? "logged out" : ""}</div>}
         </div>
     );
 }
@@ -428,4 +430,12 @@ try {
 } catch (e) {
     console.warn("initPlatform failed:", e);
 }
-ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(<Pane />);
+// (The shared timeline's strings, and its tooltips: as App.tsx gives the main app.)
+const i18nApi = await createI18nApi();
+ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
+    <I18nContext.Provider value={i18nApi}>
+        <TooltipProvider>
+            <Pane />
+        </TooltipProvider>
+    </I18nContext.Provider>,
+);

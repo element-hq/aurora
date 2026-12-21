@@ -23,13 +23,19 @@ export const RoomView: React.FC<RoomViewProps> = ({ roomViewModel }) => {
         memberListViewModel,
         roomHeaderViewModel,
         invited,
+        roomId,
+        client,
     } = useViewModel(roomViewModel);
 
     return (
         <>
             <main className="mx_MainPanel">
                 <RoomHeaderView roomHeaderViewModel={roomHeaderViewModel} />
-                <Timeline timelineViewModel={timelineViewModel} />
+                <Timeline
+                    key={roomId}
+                    timelineViewModel={timelineViewModel}
+                    client={client}
+                />
                 {invited ? (
                     <div className="mx_InviteBanner">
                         You've been invited to this photon room.{" "}
@@ -44,7 +50,7 @@ export const RoomView: React.FC<RoomViewProps> = ({ roomViewModel }) => {
                     <Composer timelineViewModel={timelineViewModel} />
                 )}
             </main>
-            <MemberListView vm={memberListViewModel} />
+            <MemberListView vm={memberListViewModel} client={client} />
         </>
     );
 };

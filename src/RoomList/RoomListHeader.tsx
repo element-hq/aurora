@@ -11,14 +11,19 @@ import {
 } from "@element-hq/web-shared-components";
 import type { ClientViewModel } from "../ClientViewModel";
 import { RoomListHeaderViewModel } from "./RoomListHeaderViewModel";
+import type { RoomListViewViewModel } from "./RoomListViewViewModel";
+
+interface RoomListHeaderProps {
+    clientViewModel: ClientViewModel;
+    roomList: RoomListViewViewModel;
+}
 
 export function RoomListHeader({
     clientViewModel,
-}: {
-    clientViewModel: ClientViewModel;
-}) {
+    roomList,
+}: RoomListHeaderProps) {
     const vm = useCreateAutoDisposedViewModel(
-        () => new RoomListHeaderViewModel(clientViewModel),
+        () => new RoomListHeaderViewModel({ clientViewModel, roomList }),
     );
 
     return <RoomListHeaderView vm={vm} />;
