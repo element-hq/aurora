@@ -288,13 +288,13 @@ export type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListServiceSyncIndicato
   uniffi_clone: UniffiCallbackInterfaceCloneMatrixSdkFfiRoomListServiceSyncIndicatorListener;
   on_update: UniffiCallbackInterfaceMatrixSdkFfiRoomListServiceSyncIndicatorListenerMethod0;
 };
-type UniffiCallbackInterfaceMatrixSdkFfiRoomMembersChangesListenerMethod0 = (uniffiHandle: bigint) => UniffiResult<void>;
-type UniffiCallbackInterfaceCloneMatrixSdkFfiRoomMembersChangesListener = (handle: bigint) => UniffiResult<void>;
-type UniffiCallbackInterfaceFreeMatrixSdkFfiRoomMembersChangesListener = (handle: bigint) => void;
-export type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomMembersChangesListener = {
-  uniffi_free: UniffiCallbackInterfaceFreeMatrixSdkFfiRoomMembersChangesListener;
-  uniffi_clone: UniffiCallbackInterfaceCloneMatrixSdkFfiRoomMembersChangesListener;
-  on_change: UniffiCallbackInterfaceMatrixSdkFfiRoomMembersChangesListenerMethod0;
+type UniffiCallbackInterfaceMatrixSdkFfiRoomMembersUpdatesListenerMethod0 = (uniffiHandle: bigint) => UniffiResult<void>;
+type UniffiCallbackInterfaceCloneMatrixSdkFfiRoomMembersUpdatesListener = (handle: bigint) => UniffiResult<void>;
+type UniffiCallbackInterfaceFreeMatrixSdkFfiRoomMembersUpdatesListener = (handle: bigint) => void;
+export type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomMembersUpdatesListener = {
+  uniffi_free: UniffiCallbackInterfaceFreeMatrixSdkFfiRoomMembersUpdatesListener;
+  uniffi_clone: UniffiCallbackInterfaceCloneMatrixSdkFfiRoomMembersUpdatesListener;
+  on_update: UniffiCallbackInterfaceMatrixSdkFfiRoomMembersUpdatesListenerMethod0;
 };
 type UniffiCallbackInterfaceMatrixSdkFfiRoomMessageLikeEventsListenerMethod0 = (uniffiHandle: bigint, event: Uint8Array) => UniffiResult<void>;
 type UniffiCallbackInterfaceCloneMatrixSdkFfiRoomMessageLikeEventsListener = (handle: bigint) => UniffiResult<void>;

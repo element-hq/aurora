@@ -6,5 +6,5 @@ rust:
 web:
   workspace: true
   manifestPath: rust_modules/matrix-rust-sdk/bindings/wasm/Cargo.toml
-  features: ["js", "indexeddb", "experimental-photon", "experimental-fermion", "experimental-hadron", "experimental-axion"]
+  features: ["js", "indexeddb", "experimental-photon", "experimental-fermion", "experimental-hadron", "experimental-axion", "experimental-hadron-pq"]
   defaultFeatures: false

@@ -548,6 +548,10 @@ export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room_with(): number;
 
+export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_delivery(): number;
+
+export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_delivery_version(): number;
+
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_device_group(): number;
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable(): number;
@@ -1072,6 +1076,8 @@ export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_direct(): num
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_encrypted(): number;
 
+export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_photon(): number;
+
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_public(): number;
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_send_queue_enabled(): number;
@@ -1127,6 +1133,8 @@ export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_members_no_sync(
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_membership(): number;
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_own_user_id(): number;
+
+export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_photon_key_agreement(): number;
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_predecessor_room(): number;
 
@@ -1194,7 +1202,7 @@ export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_ide
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_knock_requests(): number;
 
-export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_members_changes(): number;
+export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_members_updates(): number;
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_message_like_events(): number;
 
@@ -1290,11 +1298,11 @@ export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_roomlistservicestatel
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_roomlistservicesyncindicatorlistener_on_update(): number;
 
-export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_roommemberschangeslistener_on_change(): number;
-
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_roommembersiterator_len(): number;
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_roommembersiterator_next_chunk(): number;
+
+export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_roommembersupdateslistener_on_update(): number;
 
 export function ubrn_uniffi_matrix_sdk_ffi_checksum_method_roommessageeventcontentwithoutrelation_with_mentions(): number;
 
@@ -2040,7 +2048,7 @@ export function ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roomlistservi
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roomlistservicesyncindicatorlistener(vtable: any): void;
 
-export function ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roommemberschangeslistener(vtable: any): void;
+export function ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roommembersupdateslistener(vtable: any): void;
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roommessagelikeeventslistener(vtable: any): void;
 
@@ -2255,6 +2263,10 @@ export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_create_axion_
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_create_room(ptr: bigint, name: Uint8Array | number[]): bigint;
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_create_room_with(ptr: bigint, name: Uint8Array | number[], vanilla_mls: number): bigint;
+
+export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_delivery(ptr: bigint, event_id: Uint8Array | number[], f_status_: RustCallStatus): Uint8Array;
+
+export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_delivery_version(ptr: bigint, f_status_: RustCallStatus): bigint;
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_device_group(ptr: bigint): bigint;
 
@@ -2740,6 +2752,8 @@ export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_is_direct(ptr: bigint)
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_is_encrypted(ptr: bigint): bigint;
 
+export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_is_photon(ptr: bigint, f_status_: RustCallStatus): number;
+
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_is_public(ptr: bigint, f_status_: RustCallStatus): Uint8Array;
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_is_send_queue_enabled(ptr: bigint, f_status_: RustCallStatus): number;
@@ -2795,6 +2809,8 @@ export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_members_no_sync(ptr: b
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_membership(ptr: bigint, f_status_: RustCallStatus): Uint8Array;
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_own_user_id(ptr: bigint, f_status_: RustCallStatus): Uint8Array;
+
+export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_photon_key_agreement(ptr: bigint, f_status_: RustCallStatus): Uint8Array;
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_predecessor_room(ptr: bigint, f_status_: RustCallStatus): Uint8Array;
 
@@ -2862,7 +2878,7 @@ export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_identity_
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_knock_requests(ptr: bigint, listener: bigint): bigint;
 
-export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_members_changes(ptr: bigint, listener: bigint, f_status_: RustCallStatus): bigint;
+export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_members_updates(ptr: bigint, listener: bigint, f_status_: RustCallStatus): bigint;
 
 export function ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_message_like_events(ptr: bigint, event_type: Uint8Array | number[], listener: bigint, f_status_: RustCallStatus): bigint;
 
@@ -3362,10 +3378,9 @@ export interface InitOutput {
     readonly __wbg_foreignfuturecompletef64_free: (a: number, b: number) => void;
     readonly __wbg_foreignfuturecompletei16_free: (a: number, b: number) => void;
     readonly __wbg_foreignfuturecompletei32_free: (a: number, b: number) => void;
-    readonly ffi_matrix_sdk_common_uniffi_contract_version: () => number;
     readonly __wbg_foreignfuturecompletei64_free: (a: number, b: number) => void;
-    readonly ffi_matrix_sdk_contentscanner_uniffi_contract_version: () => number;
     readonly __wbg_foreignfuturecompletei8_free: (a: number, b: number) => void;
+    readonly ffi_matrix_sdk_common_uniffi_contract_version: () => number;
     readonly __wbg_foreignfuturecompleterustbuffer_free: (a: number, b: number) => void;
     readonly __wbg_foreignfuturecompleteu16_free: (a: number, b: number) => void;
     readonly __wbg_foreignfuturecompleteu32_free: (a: number, b: number) => void;
@@ -3373,13 +3388,18 @@ export interface InitOutput {
     readonly __wbg_foreignfuturecompleteu8_free: (a: number, b: number) => void;
     readonly __wbg_foreignfuturecompletevoid_free: (a: number, b: number) => void;
     readonly __wbg_get_rustcallstatus_code: (a: number) => number;
-    readonly __wbg_intounderlyingbytesource_free: (a: number, b: number) => void;
     readonly ffi_matrix_sdk_base_uniffi_contract_version: () => number;
+    readonly __wbg_intounderlyingbytesource_free: (a: number, b: number) => void;
     readonly __wbg_intounderlyingsink_free: (a: number, b: number) => void;
-    readonly ffi_matrix_sdk_ui_uniffi_contract_version: () => number;
     readonly __wbg_intounderlyingsource_free: (a: number, b: number) => void;
     readonly __wbg_rustcallstatus_free: (a: number, b: number) => void;
     readonly __wbg_set_rustcallstatus_code: (a: number, b: number) => void;
+    readonly ffi_matrix_sdk_ui_uniffi_contract_version: () => number;
+    readonly foreignfuturecompletef32_call: (a: number, b: number, c: bigint, d: any) => void;
+    readonly ffi_matrix_sdk_contentscanner_uniffi_contract_version: () => number;
+    readonly foreignfuturecompletef64_call: (a: number, b: number, c: bigint, d: any) => void;
+    readonly foreignfuturecompletei16_call: (a: number, b: number, c: bigint, d: any) => void;
+    readonly foreignfuturecompletei32_call: (a: number, b: number, c: bigint, d: any) => void;
     readonly ffi_ruma_events_uniffi_contract_version: () => number;
     readonly uniffi_ruma_events_fn_free_privatestring: (a: bigint, b: number) => void;
     readonly uniffi_ruma_events_fn_clone_privatestring: (a: bigint, b: number) => bigint;
@@ -3425,10 +3445,6 @@ export interface InitOutput {
     readonly uniffi_ruma_events_fn_method_roomaccountdataeventtype_uniffi_trait_display: (a: number, b: number, c: number) => void;
     readonly uniffi_ruma_events_checksum_func_global_account_data_event_type_from_string: () => number;
     readonly uniffi_ruma_events_fn_method_globalaccountdataeventtype_uniffi_trait_display: (a: number, b: number, c: number) => void;
-    readonly foreignfuturecompletef32_call: (a: number, b: number, c: bigint, d: any) => void;
-    readonly foreignfuturecompletef64_call: (a: number, b: number, c: bigint, d: any) => void;
-    readonly foreignfuturecompletei16_call: (a: number, b: number, c: bigint, d: any) => void;
-    readonly foreignfuturecompletei32_call: (a: number, b: number, c: bigint, d: any) => void;
     readonly foreignfuturecompletei64_call: (a: number, b: number, c: bigint, d: any) => void;
     readonly foreignfuturecompletei8_call: (a: number, b: number, c: bigint, d: any) => void;
     readonly foreignfuturecompleterustbuffer_call: (a: number, b: number, c: bigint, d: any) => void;
@@ -3470,13 +3486,6 @@ export interface InitOutput {
     readonly ubrn_ffi_matrix_sdk_ffi_rust_future_complete_f64: (a: bigint, b: number) => number;
     readonly ubrn_ffi_matrix_sdk_ffi_rust_future_complete_i16: (a: bigint, b: number) => number;
     readonly ubrn_ffi_matrix_sdk_ffi_rust_future_complete_i32: (a: bigint, b: number) => number;
-    readonly ffi_matrix_sdk_crypto_uniffi_contract_version: () => number;
-    readonly uniffi_matrix_sdk_crypto_fn_free_backupsecrets: (a: bigint, b: number) => void;
-    readonly uniffi_matrix_sdk_crypto_fn_free_secretsbundle: (a: bigint, b: number) => void;
-    readonly uniffi_matrix_sdk_crypto_fn_clone_backupsecrets: (a: bigint, b: number) => bigint;
-    readonly uniffi_matrix_sdk_crypto_fn_clone_secretsbundle: (a: bigint, b: number) => bigint;
-    readonly uniffi_matrix_sdk_crypto_fn_free_crosssigningsecrets: (a: bigint, b: number) => void;
-    readonly uniffi_matrix_sdk_crypto_fn_clone_crosssigningsecrets: (a: bigint, b: number) => bigint;
     readonly ubrn_ffi_matrix_sdk_ffi_rust_future_complete_i64: (a: bigint, b: number) => bigint;
     readonly ubrn_ffi_matrix_sdk_ffi_rust_future_complete_i8: (a: bigint, b: number) => number;
     readonly ubrn_ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer: (a: bigint, b: number) => [number, number];
@@ -3484,6 +3493,9 @@ export interface InitOutput {
     readonly ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u32: (a: bigint, b: number) => number;
     readonly ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u64: (a: bigint, b: number) => bigint;
     readonly ubrn_ffi_matrix_sdk_ffi_rust_future_complete_u8: (a: bigint, b: number) => number;
+    readonly ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void: (a: bigint, b: number) => void;
+    readonly ubrn_ffi_matrix_sdk_ffi_rust_future_free_f32: (a: bigint) => void;
+    readonly ubrn_ffi_matrix_sdk_ffi_rust_future_free_f64: (a: bigint) => void;
     readonly uniffi_matrix_sdk_ffi_checksum_method_sessionverificationcontroller_accept_verification_request: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_sessionverificationcontroller_request_device_verification: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_notificationsettings_restore_default_room_notification_mode: () => number;
@@ -3636,6 +3648,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_fn_method_client_sync_v2: (a: bigint, b: number, c: bigint, d: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_user_id: (a: number, b: bigint, c: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_method_room_is_direct: (a: bigint) => bigint;
+    readonly uniffi_matrix_sdk_ffi_fn_method_room_is_photon: (a: bigint, b: number) => number;
     readonly uniffi_matrix_sdk_ffi_fn_method_room_is_public: (a: number, b: bigint, c: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_method_room_kick_user: (a: bigint, b: number, c: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_room_room_info: (a: bigint) => bigint;
@@ -3785,6 +3798,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_sync_v2: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_user_id: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_room_is_direct: () => number;
+    readonly uniffi_matrix_sdk_ffi_checksum_method_room_is_photon: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_room_is_public: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_room_kick_user: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_room_room_info: () => number;
@@ -3866,6 +3880,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_fn_method_client_get_url_preview: (a: bigint, b: number, c: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_join_room_by_id: (a: bigint, b: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_optimize_stores: (a: bigint) => bigint;
+    readonly uniffi_matrix_sdk_ffi_fn_method_client_photon_delivery: (a: number, b: bigint, c: number, d: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_restore_session: (a: bigint, b: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_set_user_status: (a: bigint, b: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_start_sso_login: (a: bigint, b: number, c: number) => bigint;
@@ -4035,6 +4050,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_fn_method_room_clear_composer_draft: (a: bigint, b: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_room_has_active_room_call: (a: bigint, b: number) => number;
     readonly uniffi_matrix_sdk_ffi_fn_method_room_joined_members_count: (a: bigint, b: number) => bigint;
+    readonly uniffi_matrix_sdk_ffi_fn_method_room_photon_key_agreement: (a: number, b: bigint, c: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_method_room_send_state_event_raw: (a: bigint, b: number, c: number, d: number, e: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_roomlistservice_all_rooms: (a: bigint) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_syncservicebuilder_finish: (a: bigint) => bigint;
@@ -4137,6 +4153,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_get_url_preview: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_join_room_by_id: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_optimize_stores: () => number;
+    readonly uniffi_matrix_sdk_ffi_checksum_method_client_photon_delivery: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_restore_session: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_set_user_status: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_start_sso_login: () => number;
@@ -4269,6 +4286,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_fn_method_client_homeserver_capabilities: (a: bigint, b: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_is_room_alias_available: (a: bigint, b: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_photon_create_room_with: (a: bigint, b: number, c: number) => bigint;
+    readonly uniffi_matrix_sdk_ffi_fn_method_client_photon_delivery_version: (a: bigint, b: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_client_retention_configuration: (a: bigint) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_homeservercapabilities_refresh: (a: bigint) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_room_apply_power_level_changes: (a: bigint, b: number) => bigint;
@@ -4304,6 +4322,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_checksum_method_room_clear_composer_draft: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_room_has_active_room_call: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_room_joined_members_count: () => number;
+    readonly uniffi_matrix_sdk_ffi_checksum_method_room_photon_key_agreement: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_room_send_state_event_raw: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_roomlistservice_all_rooms: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_syncservicebuilder_finish: () => number;
@@ -4414,7 +4433,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_fn_method_encryption_recover_and_fix_backup: (a: bigint, b: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_notificationsettings_set_delegate: (a: bigint, b: number, c: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_method_room_mark_as_fully_read_unchecked: (a: bigint, b: number) => bigint;
-    readonly uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_members_changes: (a: bigint, b: bigint, c: number) => bigint;
+    readonly uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_members_updates: (a: bigint, b: bigint, c: number) => bigint;
     readonly uniffi_matrix_sdk_ffi_fn_method_roompowerlevels_can_own_user_kick: (a: bigint, b: number) => number;
     readonly uniffi_matrix_sdk_ffi_fn_method_roompowerlevels_user_power_levels: (a: number, b: bigint, c: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_method_syncservicebuilder_with_share_pos: (a: bigint, b: number, c: number) => bigint;
@@ -4508,6 +4527,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_homeserver_capabilities: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_is_room_alias_available: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room_with: () => number;
+    readonly uniffi_matrix_sdk_ffi_checksum_method_client_photon_delivery_version: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_client_retention_configuration: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_homeservercapabilities_refresh: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_room_apply_power_level_changes: () => number;
@@ -4636,7 +4656,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_checksum_method_notificationsettings_set_delegate: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_qrloginprogresslistener_on_update: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_room_mark_as_fully_read_unchecked: () => number;
-    readonly uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_members_changes: () => number;
+    readonly uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_members_updates: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_roomaccountdatalistener_on_change: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_roomlistentrieslistener_on_update: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_roompowerlevels_can_own_user_kick: () => number;
@@ -4685,7 +4705,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_checksum_method_useridentity_withdraw_verification: () => number;
     readonly uniffi_matrix_sdk_ffi_fn_init_callback_vtable_effectiveretentionlistener: (a: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_init_callback_vtable_mediapreviewconfiglistener: (a: number) => void;
-    readonly uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roommemberschangeslistener: (a: number) => void;
+    readonly uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roommembersupdateslistener: (a: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_init_callback_vtable_sendqueueroomerrorlistener: (a: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spaceroomlistspacelistener: (a: number) => void;
     readonly uniffi_matrix_sdk_ffi_fn_init_callback_vtable_widgetcapabilitiesprovider: (a: number) => void;
@@ -4753,7 +4773,7 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_checksum_method_passwordstrengthestimator_thresholds: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_room_active_human_member_ids_no_sync: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_send_queue_updates: () => number;
-    readonly uniffi_matrix_sdk_ffi_checksum_method_roommemberschangeslistener_on_change: () => number;
+    readonly uniffi_matrix_sdk_ffi_checksum_method_roommembersupdateslistener_on_update: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_sessionverificationemoji_description: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_spaceroomlistspacelistener_on_update: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_spaceservice_joined_parents_of_child: () => number;
@@ -5020,9 +5040,6 @@ export interface InitOutput {
     readonly uniffi_matrix_sdk_ffi_checksum_method_sessionverificationcontroller_request_user_verification: () => number;
     readonly uniffi_matrix_sdk_ffi_checksum_method_threadlistservice_subscribe_to_pagination_state_updates: () => number;
     readonly uniffi_matrix_sdk_ffi_fn_method_sessionverificationcontroller_acknowledge_verification_request: (a: bigint, b: number, c: number) => bigint;
-    readonly ubrn_ffi_matrix_sdk_ffi_rust_future_complete_void: (a: bigint, b: number) => void;
-    readonly ubrn_ffi_matrix_sdk_ffi_rust_future_free_f32: (a: bigint) => void;
-    readonly ubrn_ffi_matrix_sdk_ffi_rust_future_free_f64: (a: bigint) => void;
     readonly ubrn_ffi_matrix_sdk_ffi_rust_future_free_i16: (a: bigint) => void;
     readonly ubrn_ffi_matrix_sdk_ffi_rust_future_free_i32: (a: bigint) => void;
     readonly ubrn_ffi_matrix_sdk_ffi_rust_future_free_i64: (a: bigint) => void;
@@ -5187,6 +5204,8 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_axion_only_room: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room_with: () => number;
+    readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_delivery: () => number;
+    readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_delivery_version: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_device_group: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_mls: () => number;
@@ -5449,6 +5468,7 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_inviter: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_direct: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_encrypted: () => number;
+    readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_photon: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_public: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_send_queue_enabled: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_space: () => number;
@@ -5477,6 +5497,7 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_members_no_sync: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_membership: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_own_user_id: () => number;
+    readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_photon_key_agreement: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_predecessor_room: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_preview_room: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_publish_room_alias_in_room_directory: () => number;
@@ -5510,7 +5531,7 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_effective_retention: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_identity_status_changes: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_knock_requests: () => number;
-    readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_members_changes: () => number;
+    readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_members_updates: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_message_like_events: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_room_info_updates: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_send_queue_updates: () => number;
@@ -5558,9 +5579,9 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_roomlistservice_sync_indicator: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_roomlistservicestatelistener_on_update: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_roomlistservicesyncindicatorlistener_on_update: () => number;
-    readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_roommemberschangeslistener_on_change: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_roommembersiterator_len: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_roommembersiterator_next_chunk: () => number;
+    readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_roommembersupdateslistener_on_update: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_roommessageeventcontentwithoutrelation_with_mentions: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_roommessagelikeeventslistener_on_event: () => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_checksum_method_roompowerlevels_can_own_user_ban: () => number;
@@ -5933,7 +5954,7 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roomlistloadingstatelistener: (a: any) => void;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roomlistservicestatelistener: (a: any) => void;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roomlistservicesyncindicatorlistener: (a: any) => void;
-    readonly ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roommemberschangeslistener: (a: any) => void;
+    readonly ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roommembersupdateslistener: (a: any) => void;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roommessagelikeeventslistener: (a: any) => void;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roomstateeventslistener: (a: any) => void;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_sendqueuelistener: (a: any) => void;
@@ -6041,6 +6062,8 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_create_axion_only_room: (a: bigint, b: number, c: number) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_create_room: (a: bigint, b: number, c: number) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_create_room_with: (a: bigint, b: number, c: number, d: number) => bigint;
+    readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_delivery: (a: bigint, b: number, c: number, d: number) => [number, number];
+    readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_delivery_version: (a: bigint, b: number) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_device_group: (a: bigint) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_enable: (a: bigint, b: number) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_export_mls: (a: bigint, b: number, c: number) => bigint;
@@ -6283,6 +6306,7 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_inviter: (a: bigint) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_is_direct: (a: bigint) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_is_encrypted: (a: bigint) => bigint;
+    readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_is_photon: (a: bigint, b: number) => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_is_public: (a: bigint, b: number) => [number, number];
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_is_send_queue_enabled: (a: bigint, b: number) => number;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_is_space: (a: bigint, b: number) => number;
@@ -6311,6 +6335,7 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_members_no_sync: (a: bigint) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_membership: (a: bigint, b: number) => [number, number];
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_own_user_id: (a: bigint, b: number) => [number, number];
+    readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_photon_key_agreement: (a: bigint, b: number) => [number, number];
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_predecessor_room: (a: bigint, b: number) => [number, number];
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_preview_room: (a: bigint, b: number, c: number) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_publish_room_alias_in_room_directory: (a: bigint, b: number, c: number) => bigint;
@@ -6344,7 +6369,7 @@ export interface InitOutput {
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_effective_retention: (a: bigint, b: bigint, c: number) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_identity_status_changes: (a: bigint, b: bigint) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_knock_requests: (a: bigint, b: bigint) => bigint;
-    readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_members_changes: (a: bigint, b: bigint, c: number) => bigint;
+    readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_members_updates: (a: bigint, b: bigint, c: number) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_message_like_events: (a: bigint, b: number, c: number, d: bigint, e: number) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_room_info_updates: (a: bigint, b: bigint, c: number) => bigint;
     readonly ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_send_queue_updates: (a: bigint, b: bigint) => bigint;
@@ -6559,18 +6584,25 @@ export interface InitOutput {
     readonly ubrn_uniffi_ruma_events_fn_func_global_account_data_event_type_from_string: (a: number, b: number, c: number) => [number, number];
     readonly ubrn_uniffi_ruma_events_fn_func_message_like_event_type_from_string: (a: number, b: number, c: number) => [number, number];
     readonly ubrn_uniffi_ruma_events_fn_func_room_account_data_event_type_from_string: (a: number, b: number, c: number) => [number, number];
+    readonly ffi_matrix_sdk_crypto_uniffi_contract_version: () => number;
+    readonly uniffi_matrix_sdk_crypto_fn_free_backupsecrets: (a: bigint, b: number) => void;
+    readonly uniffi_matrix_sdk_crypto_fn_free_secretsbundle: (a: bigint, b: number) => void;
+    readonly uniffi_matrix_sdk_crypto_fn_clone_backupsecrets: (a: bigint, b: number) => bigint;
+    readonly uniffi_matrix_sdk_crypto_fn_clone_secretsbundle: (a: bigint, b: number) => bigint;
+    readonly uniffi_matrix_sdk_crypto_fn_free_crosssigningsecrets: (a: bigint, b: number) => void;
+    readonly uniffi_matrix_sdk_crypto_fn_clone_crosssigningsecrets: (a: bigint, b: number) => bigint;
     readonly ubrn_uniffi_ruma_events_fn_func_state_event_type_from_string: (a: number, b: number, c: number) => [number, number];
     readonly ubrn_uniffi_ruma_events_fn_func_timeline_event_type_from_string: (a: number, b: number, c: number) => [number, number];
     readonly ubrn_uniffi_ruma_events_fn_func_to_device_event_type_from_string: (a: number, b: number, c: number) => [number, number];
     readonly ubrn_uniffi_ruma_events_fn_method_ephemeralroomeventtype_uniffi_trait_display: (a: number, b: number, c: number) => [number, number];
     readonly ubrn_uniffi_ruma_events_fn_method_ephemeralroomeventtype_uniffi_trait_eq_eq: (a: number, b: number, c: number, d: number, e: number) => number;
+    readonly ubrn_uniffi_ruma_events_fn_method_ephemeralroomeventtype_uniffi_trait_eq_ne: (a: number, b: number, c: number, d: number, e: number) => number;
+    readonly ubrn_uniffi_ruma_events_fn_method_ephemeralroomeventtype_uniffi_trait_hash: (a: number, b: number, c: number) => bigint;
     readonly ffi_matrix_sdk_uniffi_contract_version: () => number;
     readonly uniffi_matrix_sdk_fn_free_oauthauthorizationdata: (a: bigint, b: number) => void;
     readonly uniffi_matrix_sdk_fn_clone_oauthauthorizationdata: (a: bigint, b: number) => bigint;
     readonly uniffi_matrix_sdk_fn_method_oauthauthorizationdata_login_url: (a: number, b: bigint, c: number) => void;
     readonly uniffi_matrix_sdk_checksum_method_oauthauthorizationdata_login_url: () => number;
-    readonly ubrn_uniffi_ruma_events_fn_method_ephemeralroomeventtype_uniffi_trait_eq_ne: (a: number, b: number, c: number, d: number, e: number) => number;
-    readonly ubrn_uniffi_ruma_events_fn_method_ephemeralroomeventtype_uniffi_trait_hash: (a: number, b: number, c: number) => bigint;
     readonly ubrn_uniffi_ruma_events_fn_method_globalaccountdataeventtype_uniffi_trait_display: (a: number, b: number, c: number) => [number, number];
     readonly ubrn_uniffi_ruma_events_fn_method_globalaccountdataeventtype_uniffi_trait_eq_eq: (a: number, b: number, c: number, d: number, e: number) => number;
     readonly ubrn_uniffi_ruma_events_fn_method_globalaccountdataeventtype_uniffi_trait_eq_ne: (a: number, b: number, c: number, d: number, e: number) => number;
@@ -6964,15 +6996,15 @@ export interface InitOutput {
     readonly ffi_ruma_events_rustbuffer_free: (a: number, b: number) => void;
     readonly ffi_ruma_events_rustbuffer_from_bytes: (a: number, b: number, c: number) => void;
     readonly ffi_ruma_events_rustbuffer_reserve: (a: number, b: number, c: bigint, d: number) => void;
-    readonly wasm_bindgen__convert__closures_____invoke__h3d1711e89d7a3935: (a: number, b: number, c: any) => [number, number];
     readonly wasm_bindgen__convert__closures_____invoke__h4097fe711435cf5b: (a: number, b: number, c: any) => [number, number];
     readonly wasm_bindgen__convert__closures_____invoke__h49e02e54317b861c: (a: number, b: number, c: any, d: any) => void;
-    readonly wasm_bindgen__convert__closures_____invoke__h05d4dec5e5eb122c: (a: number, b: number, c: any) => void;
+    readonly wasm_bindgen__convert__closures_____invoke__hf9b1392cb4ed55fd: (a: number, b: number, c: any) => [number, number];
+    readonly wasm_bindgen__convert__closures_____invoke__h0babff3f62551a3e: (a: number, b: number, c: any) => void;
     readonly wasm_bindgen__convert__closures_____invoke__h5aa4e62ed6ecaae3: (a: number, b: number, c: any) => void;
     readonly wasm_bindgen__convert__closures_____invoke__h429452df1a55e065: (a: number, b: number) => number;
     readonly wasm_bindgen__convert__closures_____invoke__h1706e7fa5b33c2e1: (a: number, b: number) => void;
-    readonly wasm_bindgen__convert__closures_____invoke__h68771ff3f791305e: (a: number, b: number) => void;
-    readonly wasm_bindgen__convert__closures_____invoke__hd475f36f0be1192e: (a: number, b: number) => void;
+    readonly wasm_bindgen__convert__closures_____invoke__h6b691ac0895d47be: (a: number, b: number) => void;
+    readonly wasm_bindgen__convert__closures_____invoke__ha913e2110ce011b9: (a: number, b: number) => void;
     readonly __wbindgen_malloc: (a: number, b: number) => number;
     readonly __wbindgen_realloc: (a: number, b: number, c: number, d: number) => number;
     readonly __wbindgen_free: (a: number, b: number, c: number) => void;

@@ -4,7 +4,7 @@
 /* eslint-disable */
 // @ts-nocheck
 import * as wasmBundle from "./wasm-bindgen/index.js";
-import { type UniffiRustFutureContinuationCallback, type UniffiForeignFutureDroppedCallback, type UniffiForeignFutureDroppedCallbackStruct, type UniffiVTableCallbackInterfaceMatrixSdkFfiAccountDataListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiBackupStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiBackupSteadyStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiBeaconInfoListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiCallDeclineListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiClientDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiClientSessionDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiDehydratedDeviceEventListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiDuplicateKeyUploadErrorListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiEffectiveRetentionListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiEnableRecoveryProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiFullyReadEventIdListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiGeneratedQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiGrantGeneratedQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiGrantQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiIdentityStatusChangeListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiIgnoredUsersListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiInvitePermissionListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiKnockRequestsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiLiveLocationsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiMediaPreviewConfigListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiNotificationSettingsDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiPaginationStatusListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiProfileListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiProgressWatcher, type UniffiVTableCallbackInterfaceMatrixSdkFfiQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRecoveryStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomAccountDataListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomDirectorySearchEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomInfoListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListLoadingStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListServiceStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListServiceSyncIndicatorListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomMembersChangesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomMessageLikeEventsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomStateEventsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSendQueueListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSendQueueRoomErrorListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSendQueueRoomUpdateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSessionVerificationControllerDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceRoomListEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceRoomListPaginationStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceRoomListSpaceListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceServiceJoinedSpacesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceServiceSpaceFiltersListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSyncListenerV2, type UniffiVTableCallbackInterfaceMatrixSdkFfiSyncNotificationListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSyncServiceStateObserver, type UniffiVTableCallbackInterfaceMatrixSdkFfiThreadListEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiThreadListPaginationStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiTimelineListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiToDeviceMessageListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiTotalUnreadNotificationsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiTypingNotificationsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiUnableToDecryptDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiVerificationStateListener, type UniffiForeignFutureResultRustBuffer, type UniffiForeignFutureCompleterustBuffer, type UniffiVTableCallbackInterfaceMatrixSdkFfiWidgetCapabilitiesProvider,
+import { type UniffiRustFutureContinuationCallback, type UniffiForeignFutureDroppedCallback, type UniffiForeignFutureDroppedCallbackStruct, type UniffiVTableCallbackInterfaceMatrixSdkFfiAccountDataListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiBackupStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiBackupSteadyStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiBeaconInfoListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiCallDeclineListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiClientDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiClientSessionDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiDehydratedDeviceEventListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiDuplicateKeyUploadErrorListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiEffectiveRetentionListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiEnableRecoveryProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiFullyReadEventIdListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiGeneratedQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiGrantGeneratedQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiGrantQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiIdentityStatusChangeListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiIgnoredUsersListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiInvitePermissionListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiKnockRequestsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiLiveLocationsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiMediaPreviewConfigListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiNotificationSettingsDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiPaginationStatusListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiProfileListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiProgressWatcher, type UniffiVTableCallbackInterfaceMatrixSdkFfiQrLoginProgressListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRecoveryStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomAccountDataListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomDirectorySearchEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomInfoListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListLoadingStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListServiceStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomListServiceSyncIndicatorListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomMembersUpdatesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomMessageLikeEventsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiRoomStateEventsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSendQueueListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSendQueueRoomErrorListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSendQueueRoomUpdateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSessionVerificationControllerDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceRoomListEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceRoomListPaginationStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceRoomListSpaceListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceServiceJoinedSpacesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSpaceServiceSpaceFiltersListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSyncListenerV2, type UniffiVTableCallbackInterfaceMatrixSdkFfiSyncNotificationListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiSyncServiceStateObserver, type UniffiVTableCallbackInterfaceMatrixSdkFfiThreadListEntriesListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiThreadListPaginationStateListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiTimelineListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiToDeviceMessageListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiTotalUnreadNotificationsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiTypingNotificationsListener, type UniffiVTableCallbackInterfaceMatrixSdkFfiUnableToDecryptDelegate, type UniffiVTableCallbackInterfaceMatrixSdkFfiVerificationStateListener, type UniffiForeignFutureResultRustBuffer, type UniffiForeignFutureCompleterustBuffer, type UniffiVTableCallbackInterfaceMatrixSdkFfiWidgetCapabilitiesProvider,
 } from "./matrix_sdk_ffi-ffi";
 import { type OAuthAuthorizationDataLike, type RoomPowerLevelChanges, type ServerVendorInfo, type TileServerInfo, type VirtualElementCallWidgetConfig, type VirtualElementCallWidgetProperties, BackupDownloadStrategy, PaginationStatus, QrCodeLoginSupport, RoomKeyImportError, RoomMemberRole, SearchBackfillStrategy,
 } from "./matrix_sdk";
@@ -18575,6 +18575,73 @@ const FfiConverterTypePatternedPushRule = (() => {
     return new FFIConverter();
 })();
 
+/**
+ * Who an event of ours has reached: each user it is for is in one of the
+ * four.
+ */
+export type PhotonDelivery = {
+    /**
+     * A device of theirs took it from this one directly.
+     */
+    direct: Array<string>,
+    /**
+     * Our homeserver took a copy for them.
+     */
+    server: Array<string>,
+    /**
+     * They hold it, given by another member.
+     */
+    relayed: Array<string>,
+    /**
+     * Nothing has taken it for them yet.
+     */
+    pending: Array<string>
+}
+
+/**
+ * Generated factory for {@link PhotonDelivery} record objects.
+ */
+export const PhotonDelivery = (() => {
+    const defaults = () => ({
+    });
+    const create = (() => {
+        return uniffiCreateRecord<PhotonDelivery, ReturnType<typeof defaults>>(defaults);
+    })();
+    return Object.freeze({
+        create,
+        new: create,
+        defaults: () => Object.freeze(defaults()) as Partial<PhotonDelivery>,
+    });
+})();
+
+const FfiConverterTypePhotonDelivery = (() => {
+    type TypeName = PhotonDelivery;
+    class FFIConverter extends AbstractFfiConverterByteArray<TypeName> {
+        readFromCursor(c: Cursor): TypeName {
+            return {
+                direct: FfiConverterSequenceString.readFromCursor(c), 
+                server: FfiConverterSequenceString.readFromCursor(c), 
+                relayed: FfiConverterSequenceString.readFromCursor(c), 
+                pending: FfiConverterSequenceString.readFromCursor(c)
+            };
+        }
+        writeIntoCursor(value: TypeName, c: Cursor): void {
+            FfiConverterSequenceString.writeIntoCursor(value.direct, c);
+            FfiConverterSequenceString.writeIntoCursor(value.server, c);
+            FfiConverterSequenceString.writeIntoCursor(value.relayed, c);
+            FfiConverterSequenceString.writeIntoCursor(value.pending, c);
+        }
+        allocationSize(value: TypeName): number {
+            return FfiConverterSequenceString.allocationSize(value.direct) +
+             FfiConverterSequenceString.allocationSize(value.server) +
+             FfiConverterSequenceString.allocationSize(value.relayed) +
+             FfiConverterSequenceString.allocationSize(value.pending);
+            
+        }
+    };
+    return new FFIConverter();
+})();
+
 export type PollData = {
     question: string,
     answers: Array<string>,
@@ -29243,28 +29310,28 @@ const FfiConverterTypeKnockRequestsListener = new FfiConverterCallback<KnockRequ
 
 
 /**
- * A listener for the changes of a room's members, registered with
- * [`Room::subscribe_to_members_changes`].
+ * A listener for the updates of a room's members, registered with
+ * [`Room::subscribe_to_members_updates`].
  */
-export interface RoomMembersChangesListener {
+export interface RoomMembersUpdatesListener {
     
-    onChange(): void;
+    onUpdate(): void;
 }
 
 
 
 // Put the implementation in a struct so we don't pollute the top-level namespace
-const uniffiCallbackInterfaceRoomMembersChangesListener: { vtable: any; register: () => void; } = {
+const uniffiCallbackInterfaceRoomMembersUpdatesListener: { vtable: any; register: () => void; } = {
     // Create the VTable using a series of closures.
     // ts automatically converts these into C callback functions.
     vtable: {
-        on_change: (
+        on_update: (
             uniffiHandle: bigint,) => {
             const uniffiMakeCall = 
             ()
             : void => {
-                const jsCallback = FfiConverterTypeRoomMembersChangesListener.lift(uniffiHandle);
-                return jsCallback.onChange(
+                const jsCallback = FfiConverterTypeRoomMembersUpdatesListener.lift(uniffiHandle);
+                return jsCallback.onUpdate(
                 )
             };
             const uniffiResult = UniffiResult.ready<void>();
@@ -29283,20 +29350,20 @@ const uniffiCallbackInterfaceRoomMembersChangesListener: { vtable: any; register
         },
         uniffi_free: (uniffiHandle: UniffiHandle): void => {
             // this will throw a stale handle error if the handle isn't found.
-            FfiConverterTypeRoomMembersChangesListener.drop(uniffiHandle);
+            FfiConverterTypeRoomMembersUpdatesListener.drop(uniffiHandle);
         },
         uniffi_clone: (uniffiHandle: UniffiHandle): UniffiHandle => {
-            return FfiConverterTypeRoomMembersChangesListener.clone(uniffiHandle);
+            return FfiConverterTypeRoomMembersUpdatesListener.clone(uniffiHandle);
         }
     },
-    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roommemberschangeslistener(
-            uniffiCallbackInterfaceRoomMembersChangesListener.vtable
+    register: () => {nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_init_callback_vtable_roommembersupdateslistener(
+            uniffiCallbackInterfaceRoomMembersUpdatesListener.vtable
         );
     },
 };
 
 // FfiConverter protocol for callback interfaces
-const FfiConverterTypeRoomMembersChangesListener = new FfiConverterCallback<RoomMembersChangesListener>();
+const FfiConverterTypeRoomMembersUpdatesListener = new FfiConverterCallback<RoomMembersUpdatesListener>();
 
 
 /**
@@ -34591,6 +34658,11 @@ export interface RoomLike {
  */
     isEncrypted(asyncOpts_?: { signal: AbortSignal }): Promise<boolean>;
 /**
+ * Whether this is a photon room: held by its members' devices, not by
+ * a homeserver.
+ */
+    isPhoton(): boolean;
+/**
  * Whether the room can be publicly joined or not, based on its join rule.
  *
  * Can return `None` if the join rule state event is missing.
@@ -34709,6 +34781,12 @@ export interface RoomLike {
  */
     membership(): Membership;
     ownUserId(): string;
+/**
+ * The key agreement this build's MLS groups use, for telling the user
+ * how a photon room is encrypted; `None` for any other room, and in a
+ * build without fermion.
+ */
+    photonKeyAgreement(): string | undefined;
 /**
  * If this room is the successor of a tombstoned room, return the
  * “reference” to the predecessor room.
@@ -34991,7 +35069,7 @@ export interface RoomLike {
  */
     subscribeToKnockRequests(listener: KnockRequestsListener, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<TaskHandleLike>;
 /**
- * Subscribe to changes of this room's members.
+ * Subscribe to the updates of this room's members.
  *
  * The listener is called whenever something happened that may change the
  * members returned by [`Room::members_no_sync`]:
@@ -34999,7 +35077,8 @@ export interface RoomLike {
  * - an `m.room.member` state event is received in a sync response,
  * - an `m.room.power_levels` state event is received in a sync response,
  * as it changes the members' power levels and roles,
- * - the global profile of one of the members changes.
+ * - the global profile of one of the members changes,
+ * - the whole list of members is reloaded from the homeserver.
  *
  * The listener carries no payload: the members should be reloaded with
  * [`Room::members_no_sync`] when it is called. A reload may find that
@@ -35010,7 +35089,7 @@ export interface RoomLike {
  *
  * Use the returned [`TaskHandle`] to cancel the subscription.
  */
-    subscribeToMembersChanges(listener: RoomMembersChangesListener): TaskHandleLike;
+    subscribeToMembersUpdates(listener: RoomMembersUpdatesListener): TaskHandleLike;
 /**
  * Subscribe to the message-like events of the given type in this room.
  *
@@ -35948,6 +36027,21 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * Whether this is a photon room: held by its members' devices, not by
+ * a homeserver.
+ */
+    isPhoton(): boolean {
+    return FfiConverterBool.lift(uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_is_photon(
+                uniffiTypeRoomObjectFactory.clonePointer(this),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    ));
+    }
+    
+/**
  * Whether the room can be publicly joined or not, based on its join rule.
  *
  * Can return `None` if the join rule state event is missing.
@@ -36734,6 +36828,27 @@ private constructor(pointer: UniffiHandle) {
     );
     try {
         return FfiConverterString.lift(__rb);
+    } finally {
+        nativeModule().rustbuffer_free(__rb);
+    }
+    }
+    
+/**
+ * The key agreement this build's MLS groups use, for telling the user
+ * how a photon room is encrypted; `None` for any other room, and in a
+ * build without fermion.
+ */
+    photonKeyAgreement(): string | undefined {
+    const __rb: Uint8Array = uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_photon_key_agreement(
+                uniffiTypeRoomObjectFactory.clonePointer(this),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+    try {
+        return FfiConverterOptionalString.lift(__rb);
     } finally {
         nativeModule().rustbuffer_free(__rb);
     }
@@ -37739,7 +37854,7 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
- * Subscribe to changes of this room's members.
+ * Subscribe to the updates of this room's members.
  *
  * The listener is called whenever something happened that may change the
  * members returned by [`Room::members_no_sync`]:
@@ -37747,7 +37862,8 @@ private constructor(pointer: UniffiHandle) {
  * - an `m.room.member` state event is received in a sync response,
  * - an `m.room.power_levels` state event is received in a sync response,
  * as it changes the members' power levels and roles,
- * - the global profile of one of the members changes.
+ * - the global profile of one of the members changes,
+ * - the whole list of members is reloaded from the homeserver.
  *
  * The listener carries no payload: the members should be reloaded with
  * [`Room::members_no_sync`] when it is called. A reload may find that
@@ -37758,12 +37874,12 @@ private constructor(pointer: UniffiHandle) {
  *
  * Use the returned [`TaskHandle`] to cancel the subscription.
  */
-    subscribeToMembersChanges(listener: RoomMembersChangesListener): TaskHandleLike {
+    subscribeToMembersUpdates(listener: RoomMembersUpdatesListener): TaskHandleLike {
     return FfiConverterTypeTaskHandle.lift(uniffiCaller.rustCall(
             /*caller:*/ (callStatus) => {
-                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_members_changes(
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_room_subscribe_to_members_updates(
                 uniffiTypeRoomObjectFactory.clonePointer(this),
-        FfiConverterTypeRoomMembersChangesListener.lower(listener, nativeModule().rustbuffer_alloc),
+        FfiConverterTypeRoomMembersUpdatesListener.lower(listener, nativeModule().rustbuffer_alloc),
                 callStatus);
             },
             /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
@@ -61212,6 +61328,15 @@ export interface ClientLike {
  */
     photonCreateRoomWith(name: string | undefined, vanillaMls: boolean, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<string>;
 /**
+ * Where an event this device sent in a photon room has got to, by
+ * user. `None` for any other event.
+ */
+    photonDelivery(eventId: string): PhotonDelivery | undefined;
+/**
+ * A number that changes whenever a [`Self::photon_delivery`] does.
+ */
+    photonDeliveryVersion(): bigint;
+/**
  * Debugging: the room whose MLS group holds this user's devices (its
  * tree is drawn with [`Self::photon_export_mls`]). `None` before the
  * device has one, and in a build without hadron.
@@ -61224,6 +61349,11 @@ export interface ClientLike {
  * With `require_cross_signed_devices`, also sets up cross-signing if the
  * account has none yet (which needs no interactive auth for a first
  * upload), since photon then only talks to cross-signed devices.
+ *
+ * Returns once the handlers are in place. What needs the server
+ * (cross-signing, publishing KeyPackages) goes on in the background,
+ * so a slow or absent network does not hold the app's start up; a
+ * failure is logged, and [`Self::photon_resync`] publishes again.
  */
     photonEnable(requireCrossSignedDevices: boolean, asyncOpts_?: { signal: AbortSignal }) /*throws*/: Promise<void>;
 /**
@@ -64212,6 +64342,41 @@ private constructor(pointer: UniffiHandle) {
     }
     
 /**
+ * Where an event this device sent in a photon room has got to, by
+ * user. `None` for any other event.
+ */
+    photonDelivery(eventId: string): PhotonDelivery | undefined {
+    const __rb: Uint8Array = uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_delivery(
+                uniffiTypeClientObjectFactory.clonePointer(this),
+        FfiConverterString.lower(eventId, nativeModule().rustbuffer_alloc),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    );
+    try {
+        return FfiConverterOptionalTypePhotonDelivery.lift(__rb);
+    } finally {
+        nativeModule().rustbuffer_free(__rb);
+    }
+    }
+    
+/**
+ * A number that changes whenever a [`Self::photon_delivery`] does.
+ */
+    photonDeliveryVersion(): bigint {
+    return FfiConverterUInt64.lift(uniffiCaller.rustCall(
+            /*caller:*/ (callStatus) => {
+                return nativeModule().ubrn_uniffi_matrix_sdk_ffi_fn_method_client_photon_delivery_version(
+                uniffiTypeClientObjectFactory.clonePointer(this),
+                callStatus);
+            },
+            /*liftString:*/ FfiConverterString.lift.bind(FfiConverterString),
+    ));
+    }
+    
+/**
  * Debugging: the room whose MLS group holds this user's devices (its
  * tree is drawn with [`Self::photon_export_mls`]). `None` before the
  * device has one, and in a build without hadron.
@@ -64256,6 +64421,11 @@ private constructor(pointer: UniffiHandle) {
  * With `require_cross_signed_devices`, also sets up cross-signing if the
  * account has none yet (which needs no interactive auth for a first
  * upload), since photon then only talks to cross-signed devices.
+ *
+ * Returns once the handlers are in place. What needs the server
+ * (cross-signing, publishing KeyPackages) goes on in the background,
+ * so a slow or absent network does not hold the app's start up; a
+ * failure is logged, and [`Self::photon_resync`] publishes again.
  */
     async photonEnable(requireCrossSignedDevices: boolean, asyncOpts_?: { signal: AbortSignal }): Promise<void> /*throws*/ {
     return await uniffiRustCallAsync(
@@ -67876,6 +68046,9 @@ const FfiConverterSequenceTypeNotificationItemsRequest = new FfiConverterArray(F
 // FfiConverter for Map<string, BatchNotificationResult>
 const FfiConverterMapStringTypeBatchNotificationResult = new FfiConverterMap(FfiConverterString, FfiConverterTypeBatchNotificationResult);
 
+// FfiConverter for PhotonDelivery | undefined
+const FfiConverterOptionalTypePhotonDelivery = new FfiConverterOptional(FfiConverterTypePhotonDelivery);
+
 // FfiConverter for ResolvedRoomAlias | undefined
 const FfiConverterOptionalTypeResolvedRoomAlias = new FfiConverterOptional(FfiConverterTypeResolvedRoomAlias);
 
@@ -68252,10 +68425,16 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room_with() !== 49673) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_create_room_with");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_delivery() !== 10983) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_delivery");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_delivery_version() !== 42220) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_delivery_version");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_device_group() !== 35223) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_device_group");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable() !== 51723) {
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable() !== 65012) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_client_photon_enable");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_client_photon_export_mls() !== 24650) {
@@ -68993,6 +69172,9 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_encrypted() !== 37204) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_is_encrypted");
     }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_photon() !== 23798) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_is_photon");
+    }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_is_public() !== 31529) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_is_public");
     }
@@ -69076,6 +69258,9 @@ function uniffiEnsureInitialized() {
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_own_user_id() !== 32346) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_own_user_id");
+    }
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_photon_key_agreement() !== 48303) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_photon_key_agreement");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_predecessor_room() !== 21931) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_predecessor_room");
@@ -69176,8 +69361,8 @@ function uniffiEnsureInitialized() {
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_knock_requests() !== 2463) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_knock_requests");
     }
-    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_members_changes() !== 37885) {
-        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_members_changes");
+    if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_members_updates() !== 29406) {
+        throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_members_updates");
     }
     if (nativeModule().ubrn_uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_message_like_events() !== 52086) {
         throw new UniffiInternalError.ApiChecksumMismatch("uniffi_matrix_sdk_ffi_checksum_method_room_subscribe_to_message_like_events");
@@ -69793,7 +69978,7 @@ function uniffiEnsureInitialized() {
     uniffiCallbackInterfaceEffectiveRetentionListener.register();
     uniffiCallbackInterfaceIdentityStatusChangeListener.register();
     uniffiCallbackInterfaceKnockRequestsListener.register();
-    uniffiCallbackInterfaceRoomMembersChangesListener.register();
+    uniffiCallbackInterfaceRoomMembersUpdatesListener.register();
     uniffiCallbackInterfaceRoomMessageLikeEventsListener.register();
     uniffiCallbackInterfaceRoomInfoListener.register();
     uniffiCallbackInterfaceSendQueueListener.register();
@@ -69998,6 +70183,7 @@ export default Object.freeze({
     FfiConverterTypePasswordStrengthThresholds,
     FfiConverterTypePasswordStrengthWarning,
     FfiConverterTypePatternedPushRule,
+    FfiConverterTypePhotonDelivery,
     FfiConverterTypePollAnswer,
     FfiConverterTypePollData,
     FfiConverterTypePollKind,
