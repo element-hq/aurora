@@ -1,7 +1,7 @@
 name: Aurora Deploy
 on:
   # No push trigger: production deploys of the shared netlify site
-  # (aurora-tachyon) come from the dmls-tachyon branch only. PRs still
+  # (aurora-tachyon) come from the tachyon branch only. PRs still
   # get preview deploys (pr<N> alias).
   pull_request:
   workflow_dispatch: {}
