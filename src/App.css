@@ -303,7 +303,11 @@ body {
 .cy_empty { padding: 12px; }
 .cyclotron .mx_BaseCard_header { display: none !important; }
 .cyclotron .mx_Epoch { color: #eda100; font-family: monospace; font-size: 10px; float: right; margin: 2px 8px 0 8px; }
-.cyclotron .mx_EventId { color: #8b90a0; font-family: monospace; font-size: 10px; }
+.cyclotron .mx_EventId { color: #8b90a0; font-family: monospace; font-size: 10px; float: none; margin: 0; }
+/* The epoch and event id on each message, in the main app: small, to the right, out of the text's way. */
+.mx_Epoch, .mx_EventId { font-family: monospace; font-size: 10px; float: right; margin: 2px 0 0 8px; opacity: 0.7; user-select: none; }
+.mx_Epoch { color: #eda100; }
+.mx_EventId { color: #8b90a0; }
 .cyclotron .mx_Timestamp { white-space: nowrap; }
 /* The emoji picker for reacting to a message, positioned next to the button that opened it */
 .mx_ReactionPicker {
