@@ -58,6 +58,9 @@ const PANE = params.get("pane") ?? USER;
 /** Whether this pane is logged out: it was told to log out, or it starts
  * that way (a second device) and has not been told to log in. */
 const OUT_KEY = "cyclotron-out";
+/** When this pane last logged in, to tell a session made after a wipe began
+ * from one the wipe killed. */
+const LOGIN_AT_KEY = "cyclotron-login-at";
 const loggedOut = () => (localStorage.getItem(OUT_KEY) ?? (params.get("start") === "out" ? "1" : "0")) === "1";
 
 type Arch = "photon" | "boson" | "hadron" | "lepton";
@@ -132,6 +135,7 @@ async function boot(setStatusRaw: (s: string) => void): Promise<{ client: Client
         await built.client.login(USER, "secret", "cyclotron", undefined);
         validateNativeSlidingSync(built.client);
         store.save(built.client.session(), built.passphrase, built.storeId);
+        localStorage.setItem(LOGIN_AT_KEY, String(Date.now()));
         client = built.client;
     }
     setStatus("cross-signing");
@@ -359,7 +363,10 @@ function Pane() {
     useEffect(() => {
         const onMsg = (m: MessageEvent) => {
             if (m.data?.cmd === "focus") setFocus(m.data.roomId || undefined);
-            if (m.data?.cmd === "forget") forgetAll();
+            // A pane that saw the wipe for itself has already logged in to the
+            // clean server: forgetting that session would leave the account
+            // with a device that made its cross-signing keys and is gone.
+            if (m.data?.cmd === "forget" && !(Number(localStorage.getItem(LOGIN_AT_KEY)) > (m.data.since ?? Infinity))) forgetAll();
             // Logging in again is a new device: nothing of the old one is kept.
             if (m.data?.cmd === "login" && loggedOut()) forgetAll(false);
             if (m.data?.cmd === "logout" && !loggedOut()) {
