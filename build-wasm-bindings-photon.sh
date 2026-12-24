@@ -1,6 +1,7 @@
 #!/bin/bash
-# Build the aurora WASM bindings against the LOCAL photon SDK worktree
-# (../matrix-rust-sdk-photon-wasm), per ubrn.config.yaml (rust.directory).
+# Build the aurora WASM bindings against the SDK checkout at
+# rust_modules/matrix-rust-sdk, per ubrn.config.yaml (rust.directory). The
+# README says how to get it.
 #
 # Unlike build-wasm-bindings.sh this does NOT clone/reset/unshallow/patch - the
 # local branch already pins uniffi 0.31 and carries photon. It DOES
@@ -16,8 +17,8 @@ if ! command -v clang >/dev/null 2>&1 && command -v clang-19 >/dev/null 2>&1; th
 fi
 
 SDK="rust_modules/matrix-rust-sdk"
-# $SDK is a worktree of matrix-rust-sdk-private on branch matthew/photon-wasm
-# (ubrn can't resolve paths outside the project). Its ruma is ../ruma-uniffi-0.31.
+# $SDK is matrix-rust-sdk-tachyon on branch matthew/tachyon-wasm (ubrn can't
+# resolve paths outside the project). Its ruma is ../ruma-0.18-uniffi-0.31.
 [ -d "$SDK" ] || { echo "Missing $SDK: see README"; exit 1; }
 SDK_CARGO="$SDK/Cargo.toml"
 NS="matrix_sdk matrix_sdk_base matrix_sdk_common matrix_sdk_crypto matrix_sdk_ffi matrix_sdk_ui"

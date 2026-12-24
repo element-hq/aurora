@@ -1,4 +1,4 @@
-# Builds against the LOCAL photon SDK worktree at rust_modules/matrix-rust-sdk
+# Builds against the SDK checkout at rust_modules/matrix-rust-sdk
 # (see build-wasm-bindings-photon.sh).
 rust:
   directory: rust_modules/matrix-rust-sdk
