@@ -30,21 +30,21 @@ add_member() {
 }
 
 echo "==> Step 1: Clean generated bindings + any prior wasm crate..."
-yarn ubrn:clean || true
+pnpm ubrn:clean || true
 rm -rf "$SDK/bindings/wasm"
 remove_member
 
 echo "==> Step 2: Scaffold the bindings/wasm crate (Cargo.toml + lib.rs + index.web.ts)..."
-yarn ubrn generate web wasm-crate --config ubrn.config.yaml $NS
+pnpm exec ubrn generate web wasm-crate --config ubrn.config.yaml $NS
 
 echo "==> Step 3: Add bindings/wasm to the SDK workspace members..."
 add_member
 
 echo "==> Step 4: First build pass (generates binding modules; may fail before they exist)..."
-yarn ubrn:web:build || echo "    (first pass failed as expected - binding modules now generated)"
+pnpm ubrn:web:build || echo "    (first pass failed as expected - binding modules now generated)"
 
 echo "==> Step 5: Second build pass (compiles with complete sources)..."
-yarn ubrn:web:build
+pnpm ubrn:web:build
 
 echo "==> Step 6: Fix index.web.ts wasm import (append ?url)..."
 [ -f src/index.web.ts ] && { sed -i.bak -E "s/index_bg\\.wasm/index_bg.wasm?url/" src/index.web.ts && rm -f src/index.web.ts.bak; }
